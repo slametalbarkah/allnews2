@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-28T20:23:41+07:00",
+  "total_articles": 2691,
+  "by_category": {
+    "General": 2206,
+    "AI & Tech": 197,
+    "Hardware & Chips": 35,
+    "Business & Policy": 121,
+    "EV & Auto": 50,
+    "Gadgets": 82
+  },
+  "top_sources": {
+    "Co": 113,
+    "Cbssports": 65,
+    "Sciencedaily": 49,
+    "CNBC": 39,
+    "TechCrunch": 17,
+    "Tomshardware": 15,
+    "Fool": 15,
+    "Football365": 15,
+    "Insideevs": 15,
+    "Cinemablend": 15,
+    "Searchenginejournal": 15,
+    "Foreignpolicy": 15,
+    "Foxnews": 15,
+    "Moneycrashers": 15,
+    "Earth": 15
+  }
+}

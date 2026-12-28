@@ -1,0 +1,368 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Global News Desk - English JSON Feed",
+  "home_page_url": "https://slametalbarkah.github.io/allnews2/",
+  "feed_url": "https://slametalbarkah.github.io/allnews2/feed.json",
+  "items": [
+    {
+      "id": "2493",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/practical-vulnerability-patterns-for-tcs-hackquest-round-2-secure-2493.html",
+      "title": "Practical Vulnerability Patterns for TCS HackQuest Round 2 & Secure Coding",
+      "content_text": "Preparing for TCS HackQuest Season 11 Round 2? Instead of memorising dozens of cybersecurity tools, focus on understanding how vulnerabilities work, how to investigate them, and how developers can fix them. A suspicious network packet, an invisible Unicode character, or a QR code containing unexpected input can reveal more than it first appears. Here are five cybersecurity vulnerability patterns worth practising. Note: These are independent educational practice scenarios, not confirmed TCS HackQ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd1rct6ir3pqmf9ondcu2.jpg",
+      "date_published": "2026-12-28T20:17:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2495",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html",
+      "title": "Measuring AI usage is not the same as publishing it to a PR",
+      "content_text": "At the end of the year, it is worth reviewing not only what our development tools measure, but also where those measurements go. Sources indicate that A pull request comment containing AI coding token usage and estimated cost can feed a dashboard. But permission to measure something does not imply permission to make it visible to everyone who can read the pull request. spec-lane PR #97, merged on December 24, makes that distinction explicit in its finish skill. Previously, publishing a usage sna",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F32p2rkshv66q9q63srtm.png",
+      "date_published": "2026-12-28T20:17:44+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2500",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html",
+      "title": "Verified Agentic Development After Ten Months: Evidence-Driven Governance for AI Coding Agents, and the Nanobot Swarm Approach",
+      "content_text": "In February 2026, the first real commit to Verified Agentic Development (VAD) was a README titled \"Musings on how software development needs to evolve.\" Ten months later, VAD is a local-first control plane that sits between your coding agents and your release decision, and asks for proof instead of promises. This article covers why we started, what is actually in the repository today (including the atomic specialist orchestration merged in PR #10 on 24 December), why it is worth trying, and how ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1cp91rju6g515f10otn4.png",
+      "date_published": "2026-12-28T20:17:29+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2509",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/a-merged-pull-request-is-not-a-local-completion-record-2509.html",
+      "title": "A merged pull request is not a local completion record",
+      "content_text": "Merge a pull request in the GitHub browser and close the tab. The code is now on the target branch. According to recent reports, but a coding-agent workflow may still have some local housekeeping to do: collecting usage from session logs, recording the end of the task, or preparing evidence for a final report. Merging in a browser does not start that work on your laptop. That is the problem addressed by spec-lane PR #96, merged on December 24, 2026 and included in v0.17.0. It adds an optional co",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpl0nbx2pgrel2k8tqzio.png",
+      "date_published": "2026-12-28T20:16:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2512",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-matched-675-identical-cars-on-two-german-sites-my-first-answer--2512.html",
+      "title": "I matched 675 \"identical\" cars on two German sites. My first answer was wrong",
+      "content_text": "Industry observers note that I wanted to know which German car site is cheaper. So I took ads for the same cars from two of them, mobile.de and AutoScout24, and compared the prices. Industry observers note that first result: 22% of the \"same\" cars had different prices. One Volkswagen was €10,590 on one site and €26,912 on the other. A great headline. It was also wrong. Those were two different Volkswagens. According to recent reports, 56,101 car ads from Germany, collected on 26–28 December 2026",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjykjcilhqc61oyw2msbp.png",
+      "date_published": "2026-12-28T20:16:27+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2517",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-2517.html",
+      "title": "Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36",
+      "content_text": "Written by Tim Green, narrated by AI. Listen to the full episode here. 🎙️ Season 1, Episode 36 | Duration: 17:10. In a recent development, you wrote a patch on Monday. A colleague spotted a race condition on Tuesday. On Wednesday you reverted the whole thing. How much of that week's work would you expect to find in the next release? Now imagine someone offers to buy the repository for AI training. The most valuable part of your week might be the argument you had on Tuesday. This episode uses AI ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsdh4n2k779zme9azir6n.png",
+      "date_published": "2026-12-28T20:16:14+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2527",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html",
+      "title": "Gemini Now Refuses to Break Cryptography",
+      "content_text": "In a recent development, on 27 December 2026, Google DeepMind did something no model lab had done before: it started shipping guardrails aimed at a specific field of mathematics. The firm is updating its Generative AI Prohibited Use Policy to say explicitly that using its models to reduce the security of widely used cryptography is prohibited, and it has begun rolling out safeguards on its latest Gemini models - named in the post as Carbon and Neon - to stop them being used to break widely used ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fai-gs.net%2Fimages%2Fblog%2Fgemini-cryptanalysis-safeguards-feature.jpg",
+      "date_published": "2026-12-28T20:15:45+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2533",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html",
+      "title": "How to Build a Reusable DAX User-Defined Function in Power BI",
+      "content_text": "Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing. DAX User-Defined Functions (UDFs)—generally available in Power BI Desktop and Power BI Service since the June 2026 release (requiring semantic model compatibility level 1702 or higher)—let you define a parameterized function once and call it from mea",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png",
+      "date_published": "2026-12-28T20:15:39+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "278",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html",
+      "title": "Arsenal Make Bid for Vasco Defender Breno Sales in £13m Deal",
+      "content_text": "Arsenal still have a bid on the table for a young talent they believe could be the next Gabriel Magalhaes. The Gunners remain in a strong position at the top of the Premier League, four points clear of Manchester City, but there is a pretty solid chance City will suffer a points deduction at some point during the season. Industry observers note that but there is a feeling that Arsenal have gone backwards this season, and they failed to impress again during a draw with Crystal Palace on Sunday. T",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-09-dec-2026-09-26-pm-3128.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T20:15:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "276",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/deal-off-romano-provides-update-on-man-utds-move-for-calvin-basse-276.html",
+      "title": "Deal Off: Romano Provides Update on Man Utd's Move For Calvin Bassey",
+      "content_text": "Manchester United are intent on signing an experienced defender in the January transfer window to aid Mauricio Pochettino's side in their pursuit of safety. The Red Devils finally kept their first clean sheet of the Premier League season on Sunday when they overcame Nottingham Forest at Old Trafford. However, this improved defensive showing doesn't change the fact that the north-west outfit have one of the worst defensive records in the league and are in desperate need of reinforcements in this ",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-08-dec-2026-09-37-pm-744.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T20:15:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "275",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/worse-than-merino-tzolis-was-awful-for-arsenal-against-crystal-pa-275.html",
+      "title": "Worse than Merino: Tzolis Was Awful For Arsenal Against Crystal Palace",
+      "content_text": "Mikel Merino endured a challenging night on Sunday when Arsenal were held to a draw by Crystal Palace at Selhurst Park. According to recent reports, the Gunners monopolised possession in the first half of the clash in South London, but failed to generate many clear-cut openings from this dominance. Mikel Arteta's men did eventually take the lead against the run of play in the 71st minute when Kai Havertz expertly slotted past Dean Henderson following an exquisite pass from Martin Odegaard. The g",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/10/mixcollage-14-oct-2026-04-05-pm-334.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T20:15:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2169",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana-2169.html",
+      "title": "Wall Street Breakfast Podcast: U.S. Strikes Cuba's Port Of Havana",
+      "content_text": "Grafissimo/iStock via Getty Images. Grafissimo/iStock via Getty Images. Listen below or on the go on Apple Podcasts and Spotify! Trump announces strikes on Cuba as defense stocks rise and Caribbean cruise operators fall. (0:16) Chip stocks fall as Trump lets export controls advance, including a ban on advanced Nvidia chips. (1:35) Trump takes aim at the Fed and calls for the worldâs lowest interest rates. (2:24). Welcome to Seeking Alpha's Wall Street Breakfast. No fluff, just what's moving ma",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2267280526/image_2267280526.jpg?io=getty-c-og",
+      "date_published": "2026-12-28T20:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1238",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/trump-warns-congresss-chip-export-bill-makes-a-chinese-attack-on--1238.html",
+      "title": "Trump warns Congress's chip export bill makes a Chinese attack on Taiwan 'inevitable'",
+      "content_text": "Industry observers note that president Donald Trump warned lawmakers in a message that a bill curbing semiconductor sales abroad would render a Chinese strike on Taiwan \"inevitable,\" according to Axios. The message stated the bill could end in World War III. Trump said Sunday on Truth Social that he would not sign the bill. \"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" he wrote, acco",
+      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/president-donald-trump-speaks-with-u-s-military-service-1200x630.jpg",
+      "date_published": "2026-12-28T20:13:56+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "2173",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/2026-has-been-one-long-strange-journey-for-investors-2173.html",
+      "title": "2026 Has Been One Long Strange Journey For Investors",
+      "content_text": "cherdchai chawienghong/iStock via Getty Images. cherdchai chawienghong/iStock via Getty Images. Recent findings suggest that I am hoping that the Seeking Alpha community is having a joyous holiday season spent with friends and family. It is hard to believe that we have less than a week until 2026 comes to. In a recent development, analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no aims to initiate any such positions within ",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2127493686/image_2127493686.jpg?io=getty-c-og",
+      "date_published": "2026-12-28T20:11:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2616",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+      "content_text": "SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on top of each other, which is packaged next to an AI GPU to handle data at high speeds. The latest part is the 8-high version, that is, eight DRAM dies for 32GB, rather than the 12-high 48GB stacks both companies initially sampled, as supply remains",
+      "image": "https://cdn.mos.cms.futurecdn.net/sZBobHh4rpNFeMmd9cSdPZ-1600-80.png",
+      "date_published": "2026-12-28T20:10:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "392",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/prediction-ipswich-vs-chelsea-392.html",
+      "title": "Prediction: Ipswich vs Chelsea",
+      "content_text": "Competition: Premier League, Matchweek 18\nDate: Wednesday, December 30, 2026\nKickoff: 8:15 PM GMT / 9:15 PM CET\nVenue: Portman Road, Ipswich. Verdict: Both teams to score: No\nBest odds: 31/25 (2.24)\nBookmaker: 1xBet. Industry observers note that on December 30, 2024, Christian Walton tipped a Cole Palmer shot onto the crossbar to help Ipswich Town beat Chelsea 2-0 at Portman Road. It would be 726 days before Ipswich kept another Premier League clean sheet. It has been revealed that that wait fin",
+      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/Ipswich_vs_Chelsea_Prediction_30_December_2026.webp",
+      "date_published": "2026-12-28T20:09:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "644",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-bett-644.html",
+      "title": "MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?",
+      "content_text": "By Ryan Vanzo – Dec 28, 2026 at 8:08AM EST. 10 stocks we like better than USA Rare Earth ›. Rare-earth stocks had a whiplash week. MP Materials (MP +3.69%) and USA Rare Earth (USAR +4.72%) jumped on reports that China was weighing upcoming export limits. Then Washington and Beijing extended their trade truce, and the rally cooled. That push and pull captures the whole sector heading into 2027. Both stocks ride the same policy tailwind, but they're very different bets. MP is a producing business ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbfa59cf59d401ab92d02d81c3052f7d3860e49c6-5616x3744.jpg&w=1200&op=resize",
+      "date_published": "2026-12-28T20:08:01+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "197",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/barcelona-star-wants-to-join-liverpool-over-man-utd-in-january-as-197.html",
+      "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+      "content_text": "Alejandro Balde is prepared to snub Manchester United in order to join Liverpool in January, but Barcelona are fighting to keep the left-back, despite his limited minutes this season. The 23-year-old was heavily linked with moves to Anfield and Old Trafford over the summer, and Man Utd and Liverpool remain open to signing a new left-back. We covered reports earlier today which claimed that Liverpool are preparing a loan deal with an option to buy for Balde, similar to Ronald Araujo’s last summer",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/28130157/Three-Images-Collage-Andoni-Iraola-Hansi-Flick-Mauricio-Pochettino-1-1.jpg",
+      "date_published": "2026-12-28T20:07:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "281",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/lecce-unveil-emotional-calabro-i-dont-need-a-gps-to-get-here-281.html",
+      "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
+      "content_text": "New Lecce coach Antonio Calabro was unveiled at a press conference on Monday: ‘For the first time in my coaching career, I don’t need a GPS to get to the stadium. Calabro terminated his contract with Serie B side Padova last week to be appointed as Lecce’s new coach. Born in Galatina, barely 20km from Lecce, Calabro has signed a contract until 2028. “For the first time since I started doing this job, I don’t need a GPS to get to the stadium. I’m emotional, and I won’t hide it. I want to thank th",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/parma-calcio-v-carpi-fc-serie-b.jpg",
+      "date_published": "2026-12-28T20:06:50+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "431",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/derby-county-must-keep-one-eye-on-leeds-united-birmingham-city-tr-431.html",
+      "title": "Derby County must keep one eye on Leeds United, Birmingham City transfer saga",
+      "content_text": "Bethany Patrick is a football writer based in Manchester, UK. In a recent development, she has written for Football League World since January 2024, covering transfer news, club developments and player analysis. Her work includes an exclusive interview with former Sheffield Wednesday and England international Chris Waddle. She has also covered the Championship play-offs for From The Spot, and contributes to Sheffield Wednesday publications Everywhere and Nowhere and The Wednesday Week. Beyond jo",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/patrick-roberts-birmingham-city-1.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T20:06:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1030",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-aptera-solar-ev-went-on-a-road-trip-heres-how-much-it-charged-1030.html",
+      "title": "The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself",
+      "content_text": "It has been revealed that on a hot summer’s day, you’ll happily spend ten minutes driving around a car park looking for a tree to park under. If you drive an Aptera, though, you may want to bring a chainsaw to maximize its solar range potential. Sources indicate that jack Scarlett from Top Gear Tech discovered just how much of a nuisance trees can be when he took the solar-powered three-wheeler on an overnight camping trip into the Southern California desert. Stopping in the shade of a palm tree",
+      "image": "https://cdn.motor1.com/images/mgl/eoWkBN/s1/aptera-tg-drive.jpg",
+      "date_published": "2026-12-28T20:05:16+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "850",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/people-have-the-wrong-idea-about-striptease-and-i-think-it-deserv-850.html",
+      "title": "People Have The Wrong Idea About Striptease, And I Think It Deserves Another Look",
+      "content_text": "In back-to-back years, Hollywood released two very high-profile movies about exotic dancers. 1996’s Striptease, starring Demi Moore, came hot on the heels of 1995’s Showgirls. I think this actually hurt the former’s chances at box office success, because the two were tied together in the media. Striptease also made headlines because Moore was reportedly paid $12.5 million for the role, mostly connecting it to her decision to appear nude in the movie. The movie then marketed itself heavily as a t",
+      "image": "https://cdn.mos.cms.futurecdn.net/wRAFDsrKie9dfL4Ui43dX4-2000-80.jpg",
+      "date_published": "2026-12-28T20:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1454",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-border-officers-see-when-they-scan-your-passpo-1454.html",
+      "title": "Industry News: What Border Officers See When They Scan Your Passport",
+      "content_text": "A border officer may have how you paid for your ticket, who your travel companions are, and the changes you made to your airline reservation. They get those from the airline. Then you hand over your passport and that reveals more information. What border officers can see depends on the country and its information sharing agreements. And not all available information gets displayed on the screen when you first present yourself. Your Passport Chip Doesn’t Carry Much Information\nThe chip in a U.S. ",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2018/04/kiosk.jpg",
+      "date_published": "2026-12-28T20:04:23+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "384",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-target-yildiz-nusa-boost-man-utd-strik-384.html",
+      "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
+      "content_text": "Recent findings suggest that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham stepping up their efforts to strengthen their squads. Arsenal are said to be ready to battle Paris Saint-Germain for the signing of Kenan Yildiz, while also being tipped to reignite their interest in Vinicius Junior. The Gunners are also set to step up talks over a deal for Antonio Nusa, with his agent said to be flying to London. Man Utd have not ",
+      "image": "https://static.standard.co.uk/2026/12/28/8/23/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2026-12-28T20:02:10+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1878",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/fired-tenured-professors-emotional-distress-verdict-against-unive-1878.html",
+      "title": "Fired Tenured Professor's Emotional Distress Verdict Against University Affirmed",
+      "content_text": "Sources indicate that from Paxton v. Pacific Univ., decided Wednesday by Oregon Court of Appeals Judge Ortega, joined by Judges Joyce and Hellman:. Industry observers note that plaintiff, a tenured professor who had worked at the university since 2005, filed a complaint against defendant and others during the pendency of the university's Title IX investigation of plaintiff's conduct. That investigation began in October 2020, following student complaints about statements that plaintiff made durin",
+      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
+      "date_published": "2026-12-28T20:01:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2351",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/our-5-most-read-car-stories-of-2026-2351.html",
+      "title": "Our 5 Most-Read Car Stories of 2026",
+      "content_text": "Recent findings suggest that the smallest Porsche in this roundup can still carry two people. To build it, Hedley Studios scanned original 550 Spyders and dug through Porsche’s archives, working out how to keep the proportions of the 1950s racer at 80% of its original size. It was the car Design Milk readers read about most this year. The rest of the list offers a few different ways to rethink a familiar vehicle. Ford looked to the fabric of a Filson jacket for its Bronco, Slate designed a truck",
+      "image": "https://design-milk.com/images/2026/10/garage-italia-fiat.png",
+      "date_published": "2026-12-28T20:00:57+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "5",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html",
+      "title": "Tech Report: 2026 was the year that AI changed security forever",
+      "content_text": "Recent findings suggest that the biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. In a recent development, muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI se",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "date_published": "2026-12-28T20:00:38+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1772",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html",
+      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+      "content_text": "According to recent reports, trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. That’s where I landed after checking six articles the site published in November and December 2026 against their footnotes, Alphabet’s third-quarter results, Google Ads help pages, and the outside research the articles cite. The writers and speakers include Google’s VP of AI and marketing strategy, its managing di",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fact-check-ppc.webp",
+      "date_published": "2026-12-28T20:00:34+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1814",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-inaccurate-identity-data-who-pays-the-price-1814.html",
+      "title": "Tech Report: Inaccurate Identity Data: Who Pays The Price",
+      "content_text": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is the extent of the financial exposure and who ultimately bears the cost when that data is wrong? Industry observers note that when identity data is inaccurate, advertisers are paying for audiences they may not reach. The financial implications extend beyond wasted media spend to m",
+      "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/IntentIQ_Roy-Shkedi_headshot.jpg",
+      "date_published": "2026-12-28T20:00:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2096",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/starting-thru-hiking-in-her-60s-and-hiking-the-tour-du-mont-blanc-2096.html",
+      "title": "Starting Thru-Hiking in Her 60s and Hiking the Tour du Mont Blanc with Family with Shirley “Flower Power” Eigenbrot (BPR #389)",
+      "content_text": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined by Shirley “Flower Power” Eigenbrot, a Brit who got into thru-hiking in her late 60s and celebrated turning 70 by hiking the Tour du Mont Blanc with her family. She is joined by her son and John Muir Trail hiking partner, Owen, former editor, blogger at The Trek and Backpacker Radio guest! In this one, Shirley tells us how it took a shipwreck off the California coast for her future husband to fina",
+      "image": "https://thetrek.co/wp-content/uploads/2018/08/apple-podcasts-backpacker-radio.png",
+      "date_published": "2026-12-28T20:00:27+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    }
+  ]
+}

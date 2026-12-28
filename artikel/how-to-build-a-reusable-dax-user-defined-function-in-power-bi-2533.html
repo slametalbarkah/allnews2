@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Build a Reusable DAX User-Defined Function in Power BI</title>
+    <meta name="description" content="Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, mar">
+    <meta name="keywords" content="build, reusable, user, defined, function, power">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to Build a Reusable DAX User-Defined Function in Power BI">
+    <meta property="og:description" content="Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, mar">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T20:21:31+07:00">
+    <meta name="pubdate" content="2026-12-28T20:15:39+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Build a Reusable DAX User-Defined Function in Power BI", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png"], "datePublished": "2026-12-28T20:15:39+07:00", "dateModified": "2026-12-28T20:21:31+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "How to Build a Reusable DAX User-Defined Function in Power BI", "item": "https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to Build a Reusable DAX User-Defined Function in Power BI?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing. DAX User-Defined Functions (UDFs)—generally availa"}}, {"@type": "Question", "name": "What are the key details about How to Build a Reusable DAX User-Defined Function in Power BI?", "acceptedAnswer": {"@type": "Answer", "text": "In this build, you will create a reusable safe percentage-margin function (Finance.SafeMarginPct), test it in DAX Query View, persist it to the semantic model, call it from multiple measures, and inspect how it looks in TMDL for version control."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T20:15:39+07:00">
+    <meta property="article:modified_time" content="2026-12-28T20:21:31+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Build a Reusable DAX User-Defined Function in Power BI">
+    <meta name="twitter:description" content="Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, mar">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Build a Reusable DAX User-Defined Function in Power BI</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T20:15:39+07:00">28 Dec 2026, 20:15 (7 mins ago)</time> &bull; ⏱️ 4 min read (775 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to Build a Reusable DAX User-Defined Function in Power BI%20https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to Build a Reusable DAX User-Defined Function in Power BI&url=https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing.</li><li style='margin-bottom:6px;'>In this build, you will create a reusable safe percentage-margin function (Finance.SafeMarginPct), test it in DAX Query View, persist it to the semantic model, call it from multiple measures, and inspect how it looks in TMDL for version control.</li><li style='margin-bottom:6px;'>Power BI Desktop (updated to a release supporting DAX UDFs) with a semantic model at compatibility level 1702+.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to Build a Reusable DAX User-Defined Function in Power BI" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2533">Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing. DAX User-Defined Functions (UDFs)—generally available in Power BI Desktop and Power BI Service since the June 2026 release (requiring semantic model compatibility level 1702 or higher)—let you define a parameterized function once and call it from measures, calculated columns, visual calculations, or other UDFs.</p>
+<p>In this build, you will create a reusable safe percentage-margin function (Finance.SafeMarginPct), test it in DAX Query View, persist it to the semantic model, call it from multiple measures, and inspect how it looks in TMDL for version control.</p>
+<p>Power BI Desktop (updated to a release supporting DAX UDFs) with a semantic model at compatibility level 1702+.</p>
+<p>A sample star schema with a Sales fact table containing base measures such as [Net Revenue] and Total COGS.</p>
+<p>Single helpful reference placement: If you're standardizing KPI governance across workspaces or comparing licensing tiers before rolling out model changes, include one contextual link here—for example: See our CodeCreators Power BI guide for model governance notes.</p>
+<p>Step 1: Draft and Test the UDF in DAX Query View
+Open DAX Query View in Power BI Desktop. Use triple-slash comments (///) above the function so the description surfaces in IntelliSense, and use DEFINE + FUNCTION with =&gt; to separate the signature from the body:.</p>
+<p>DEFINE
+    /// Calculates gross margin percentage safely; returns BLANK when revenue is 0 or BLANK. /// @param {NUMERIC} revenue - Revenue amount or expression. /// @param {NUMERIC} cogs - Cost of goods sold amount or expression. FUNCTION Finance.SafeMarginPct = (
+        revenue : NUMERIC,
+        cogs : NUMERIC
+    ) =&gt;
+        DIVIDE ( revenue - cogs, revenue ).</p>
+<p>EVALUATE
+{
+    Finance.SafeMarginPct ( 1000, 650 ),
+    Finance.SafeMarginPct ( 1000, 0 ),
+    Finance.SafeMarginPct ( 0, 100 )
+}
+Run the query to verify outputs (0.35, 1, and BLANK()) before touching any report visuals.</p>
+<p>Step 2: Save the Function to the Semantic Model
+Once the test query behaves as expected, persist the UDF using either of these actions in DAX Query View:.</p>
+<p>Update model with changes (saves all UDFs in the query), or.</p>
+<p>Upgrade model: Add upcoming function code lens above the definition (saves just that function).</p>
+<p>After saving, expand Model explorer and confirm Finance.SafeMarginPct appears under Functions.</p>
+<p id="sec-mid-2533">Step 3: Compose Functions for Multi-Step Business Logic
+UDFs can call other UDFs, which makes it easy to layer formatting or guardrails without repeating division logic:.</p>
+<p>DEFINE
+    FUNCTION Finance.SafeMarginPct = (
+        revenue : NUMERIC,
+        cogs : NUMERIC
+    ) =&gt;
+        DIVIDE ( revenue - cogs, revenue ).</p>
+<p>EVALUATE
+{
+    Finance.FormattedMargin ( 1200, 840, 1 ),
+    Finance.FormattedMargin ( 0, 500, 2 )
+}.</p>
+<p>Step 4: Reuse the UDF Inside Model Measures
+With the function saved in the model, call it like any built-in DAX function so it inherits the visual's filter context:.</p>
+<p>Code snippet
+Gross Margin % =
+Finance.SafeMarginPct ( [Net Revenue], [Total COGS] ).</p>
+<p>Gross Margin Label =
+Finance.FormattedMargin ( [Net Revenue], [Total COGS], 1 )
+Drop both measures into a table or matrix sliced by product category or month to confirm totals and subtotals match your legacy measures. If your matrices still feel sluggish once your reusable functions are in place, check out this guide on optimizing slow DAX formulas in Power BI for data model and VertiPaq tuning tips.</p>
+<p>Step 5: Inspect and Version It in TMDL View
+If you use Power BI Projects (PBIP) and Git, open TMDL view (or inspect functions.tmdl in your semantic model's definition folder):.</p>
+<p>createOrReplace
+    /// Calculates gross margin percentage safely; returns BLANK when revenue is 0 or BLANK. function 'Finance.SafeMarginPct' = (
+            revenue : NUMERIC,
+            cogs : NUMERIC
+        ) =&gt; DIVIDE ( revenue - cogs, revenue )
+Code reviewers can now see exact formula changes in pull requests instead of diffing sprawling JSON or hunting across dozens of measures.</p>
+<p>It has been revealed that eager (VAL) vs. lazy (EXPR) evaluation: Default value parameters evaluate once before the body runs; EXPR parameters defer evaluation to where they are referenced inside the function (critical when controlling filter or row context inside CALCULATE or iterators).</p>
+<p>Calculated columns need consistent scalar types: If you call a UDF in a calculated column and branches could return mixed types, wrap or cast with CONVERT.</p>
+<p>Visual calculations scope limits: UDFs used in visual calculations can only operate on fields already present in that visual.</p>
+<p id="sec-end-2533">Current constraints to keep in mind: Recursive functions, function overloading, and explicit return-type annotations are not supported, and object-level security does not automatically transfer from a secured measure into a function.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-when-everyone-can-build-with-ai-who-gets-to-decide-677.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: When Everyone Can Build With AI, Who Gets To Decide?</a></li><li><a href="dave-filoni-wants-to-build-more-stories-set-in-the-latest-republi-984.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Dave Filoni wants to &quot;build&quot; more stories set in the Latest Republic era</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/masooma_haider/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-55ic" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="gemini-now-refuses-to-break-cryptography-2527.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2527. Gemini Now Refuses to Break Cryptography</a></div>
+        <div><a href="arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #278. Arsenal Make Bid for Vasco Defender Breno Sales in £13m &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="princeton-scientists-build-a-computer-with-living-brain-cells-tha-2680.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2680. Princeton scientists build a computer with living brain cells that could transform AI
+        </a>
+        
+        <a href="latest-update-portable-commodore-64-laptop-returns-with-genuine-4-2662.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2662. Latest Update: Portable Commodore 64 "laptop" returns with genuine 40-year-old hardware — new Portable 64 video series indicates the process of gutting and modifying C64 around a USB power bank
+        </a>
+        
+        <a href="asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027--2660.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2660. Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions
+        </a>
+        
+        <a href="ai-sped-up-the-build-how-can-accessibility-testing-keep-up-2405.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2405. AI Sped Up The Build: How Can Accessibility Testing Keep Up?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="practical-vulnerability-patterns-for-tcs-hackquest-round-2-secure-2493.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2493. Practical Vulnerability Patterns for TCS HackQuest Round 2 &amp; Secure Coding</a></li><li style="margin-bottom:5px;"><a href="measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2495. Measuring AI usage is not the same as publishing it to a PR</a></li><li style="margin-bottom:5px;"><a href="verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2500. Verified Agentic Development After Ten Months: Evidence-Driven Governance for AI Coding Agents, and the Nanobot Swarm Approach</a></li><li style="margin-bottom:5px;"><a href="a-merged-pull-request-is-not-a-local-completion-record-2509.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2509. A merged pull request is not a local completion record</a></li><li style="margin-bottom:5px;"><a href="i-matched-675-identical-cars-on-two-german-sites-my-first-answer--2512.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2512. I matched 675 &quot;identical&quot; cars on two German sites. My first answer was wrong</a></li><li style="margin-bottom:5px;"><a href="your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-2517.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2517. Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36</a></li><li style="margin-bottom:5px;"><a href="gemini-now-refuses-to-break-cryptography-2527.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2527. Gemini Now Refuses to Break Cryptography</a></li><li style="margin-bottom:5px;"><a href="how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2533. How to Build a Reusable DAX User-Defined Function in Power BI</a></li><li style="margin-bottom:5px;"><a href="arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #278. Arsenal Make Bid for Vasco Defender Breno Sales in £13m Deal</a></li><li style="margin-bottom:5px;"><a href="deal-off-romano-provides-update-on-man-utds-move-for-calvin-basse-276.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #276. Deal Off: Romano Provides Update on Man Utd&#x27;s Move For Calvin Bassey</a></li><li style="margin-bottom:5px;"><a href="worse-than-merino-tzolis-was-awful-for-arsenal-against-crystal-pa-275.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #275. Worse than Merino: Tzolis Was Awful For Arsenal Against Crystal Palace</a></li><li style="margin-bottom:5px;"><a href="wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana-2169.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2169. Wall Street Breakfast Podcast: U.S. Strikes Cuba&#x27;s Port Of Havana</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

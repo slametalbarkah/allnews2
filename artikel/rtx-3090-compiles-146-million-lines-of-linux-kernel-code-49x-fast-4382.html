@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU</title>
+    <meta name="description" content="In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Deve">
+    <meta name="keywords" content="compiles, million, lines, linux, kernel, code">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU">
+    <meta property="og:description" content="In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Deve">
+    <meta property="og:image" content="https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-2560-80.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T21:38:34+07:00">
+    <meta name="pubdate" content="2026-12-29T18:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU", "image": ["https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-2560-80.jpg"], "datePublished": "2026-12-29T18:00:00+07:00", "dateModified": "2026-12-29T21:38:34+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews2/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://slametalbarkah.github.io/allnews2/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU", "item": "https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Developer Kristian Klemon must have been fed up with waiting, too, as he developed gpucc. This CUDA-based C compiler runs entirely on the GPU, with p"}}, {"@type": "Question", "name": "What are the key details about RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD?", "acceptedAnswer": {"@type": "Answer", "text": "He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 cores allocated to the test. When compiling the SMP version of the Linux 6.12.6 kernel — a total of 1.46 million lines of code — the graphics card tore through it in only 0."}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-29T18:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-29T21:38:34+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU">
+    <meta name="twitter:description" content="In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Deve">
+    <meta name="twitter:image" content="https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-2560-80.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU</h1>
+        <div class="meta-line">🌐 Source: <strong>Tomshardware</strong> &bull; 📅 <time datetime="2026-12-29T18:00:00+07:00">29 Dec 2026, 18:00 (3 hours ago)</time> &bull; ⏱️ 4 min read (771 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU%20https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU&url=https://slametalbarkah.github.io/allnews2/artikel/rtx-3090-compiles-146-million-lines-of-linux-kernel-code-49x-fast-4382.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration.</li><li style='margin-bottom:6px;'>He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 cores allocated to the test.</li><li style='margin-bottom:6px;'>Besides the compilation proper, gpucc also handles pre- and post-flight tasks like preprocessing, lexing, parsing, and the creation of ELF64 object files ready for linking.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4382"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4382"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4382"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU" loading="lazy" src="https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-2560-80.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4382">In a recent development, even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Developer Kristian Klemon must have been fed up with waiting, too, as he developed gpucc. This CUDA-based C compiler runs entirely on the GPU, with pretty insane preliminary speedups ranging from 35x to 61x.</p>
+<p>He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 cores allocated to the test. When compiling the SMP version of the Linux 6.12.6 kernel — a total of 1.46 million lines of code — the graphics card tore through it in only 0.56 seconds, compared to 27.6s for the CPU. Other compilation tests like SQLite yielded even more impressive results, up to 61x.</p>
+<p>Besides the compilation proper, gpucc also handles pre- and post-flight tasks like preprocessing, lexing, parsing, and the creation of ELF64 object files ready for linking. The author says that apart from handling inline assembly code, the host CPU doesn't do much beyond copying the source code to VRAM, launching the CUDA work, and copying the generated object files back.</p>
+<p>Recent findings suggest that there are, however, a handful of catches, as you'd expect for both a nascent project and for figures that sound too good to be true. First, the gpucc can only at the moment compile standard C code with no optimizations, with resulting binaries slower even than gcc with optimization level 0 — the standard is level 2, and most techies push that switch further when gunning for maximum speed. That means that for the time being, the executables created by gpucc run somewhere between 2.5x and 7.2x slower than expected.</p>
+<p>Recent findings suggest that second, the specific benchmark in question here is strictly the compilation time, minus linking and other work. The casual usage of the "compiling" verb actually means "preprocess, compile, assemble, and link." For now, gpucc only speeds up the first three of those steps, although it does generate the resulting object (.o) files in VRAM and saves them to disk.</p>
+<p>That means that for some software projects, particularly those with lots of small files or that pull in large multipart libraries, the linking work can actually be the longest portion. Therefore, while gpucc can definitely help, it won't necessarily be a silver bullet for those scenarios. The most common development scenario is to produce a bug fix across one or two files and re-link the binary, meaning that the time spent waiting may well be mostly post-compile, too.</p>
+<p id="sec-mid-4382">According to recent reports, the full benchmarks are nonetheless impressive as-is right now — keep in mind the above distinction about timings when reading through them. The gpucc executable comes in two forms: standalone and daemon. In daemon mode, the compiler stays ready to roll in the GPU's VRAM, thereby avoiding the long CUDA initialization delay.</p>
+<p>Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.</p>
+<p>The project is definitely interesting, but it's an open question if a full-featured GPU compiler with optimization steps can still perform this fast. The baseline massive speedups come by way of GPU parallelization, but broadly speaking, CUDA cores are only fast when they execute highly uniform code.</p>
+<p>Recent findings suggest that when a compiler executes optimizations, though, it tends to require a lot of back-and-forth shuffling and generated branching that won't necessarily lend itself well to a GPU's highly parallelized structure. Slowdowns may occur when specific cores are going through particularly messy paths and end up leaving parts of the GPU idle.</p>
+<p>Having said all that, it's the age of AI-assisted code, and both human and clanker expertise in CUDA are at an all-time high, so the aforementioned glitch may well be solvable with enough clever engineering. The GPUcc roadmap includes optimization levels and GPU-native linking among its targets, so heavy-duty C programmers would do well to keep an eye on the project.</p>
+<p>Industry observers note that download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</p>
+<p id="sec-end-4382">Sources indicate that bruno Ferreira is a contributing writer for Tom's Hardware. He has decades of experience with PC hardware and assorted sundries, alongside a career as a developer. He's obsessed with detail and has a tendency to ramble on the topics he loves. When not doing that, he's usually playing games, or at live music reveals and festivals.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-honda-fuel-pump-lawsuit-settlement-could-extend-war-3189.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles</a></li><li><a href="solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-3242.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Solana apps earned more than Ethereum apps in Christmas week even as owners paid $8 million less</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="volkswagen-revives-the-up-nameplate-for-its-tiniest-electric-city-4047.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4047. Volkswagen Revives the Up Nameplate for Its Tiniest Ele</a></div>
+        <div><a href="industry-news-article-feeding-enterprise-knowledge-into-rag-syste-4347.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4347. Industry News: Article: Feeding Enterprise Knowledge In &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="early-linux-75-benchmarks-deliver-up-to-35-gains-on-amd-strix-hal-3635.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3635. Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo
+        </a>
+        
+        <a href="solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-3242.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3242. Solana apps earned more than Ethereum apps in Christmas week even as owners paid $8 million less
+        </a>
+        
+        <a href="industry-news-honda-fuel-pump-lawsuit-settlement-could-extend-war-3189.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3189. Industry News: Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles
+        </a>
+        
+        <a href="tech-report-hochul-commits-more-than-55-million-to-gambling-treat-2597.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2597. Tech Report: Hochul commits more than $55 million to gambling treatment days after signing statement law
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return-4345.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4345. Pausing on India VIX spikes lowered my backtest&#x27;s yearly return</a></li><li style="margin-bottom:5px;"><a href="trycatch-not-catching-async-errors-you-hung-up-too-soon-4346.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4346. try/catch Not Catching Async Errors? You Hung Up Too Soon</a></li><li style="margin-bottom:5px;"><a href="testing-web-performance-without-fooling-yourself-4349.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4349. Testing Web Performance Without Fooling Yourself</a></li><li style="margin-bottom:5px;"><a href="latest-update-i-built-secret-check-a-small-github-action-that-cat-4352.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4352. Latest Update: I built secret-check: a small GitHub Action that catches leaked keys in pull requests</a></li><li style="margin-bottom:5px;"><a href="breaking-whats-fresh-in-the-cloudinary-product-gallery-v2-and-a-f-4354.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4354. Breaking: What&#x27;s Fresh in the Cloudinary Product Gallery v2, and a First Look at the 2.1 Accessibility Beta</a></li><li style="margin-bottom:5px;"><a href="breaking-where-payment-fees-actually-come-from-a-map-for-engineer-4356.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4356. Breaking: Where Payment Fees Actually Come From: A Map for Engineers Who Touch Checkout</a></li><li style="margin-bottom:5px;"><a href="pochettino-wants-six-january-signings-to-transform-man-utd-as-bud-3729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3729. Pochettino wants six January signings to transform Man Utd as budget increased to £150m</a></li><li style="margin-bottom:5px;"><a href="why-does-mlflow-return-empty-spans-a-typescript-reproduction-4357.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4357. Why Does MLflow Return Empty Spans? A TypeScript Reproduction</a></li><li style="margin-bottom:5px;"><a href="rakuten-upcoming-member-bonus-50-referral-offer-how-to-maximize-i-4172.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4172. Rakuten Upcoming Member Bonus: $50 Referral Offer &amp; How To Maximize It</a></li><li style="margin-bottom:5px;"><a href="i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-4359.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4359. I Turned 16 Static 3D Clay PNGs Into 64 Transparent Animated GIFs With Python — Every File Under Slack&#x27;s 128 KB Limit</a></li><li style="margin-bottom:5px;"><a href="17-best-apple-deals-to-shop-before-the-latest-year-macbooks-airpo-3929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3929. 17 best Apple deals to shop before the latest year — MacBooks, AirPods, iPads and accessories from $15</a></li><li style="margin-bottom:5px;"><a href="axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-4361.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4361. AXEC Cyber Security Weekly #7: Active Exploitation Is Moving From Edge Devices Into AI Control Planes</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

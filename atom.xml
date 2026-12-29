@@ -3,216 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnews2/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnews2/"/>
-  <updated>2026-12-29T14:40:44Z</updated>
+  <updated>2026-12-29T23:14:17Z</updated>
   <id>https://slametalbarkah.github.io/allnews2/</id>
   <entry>
-    <title>Pausing on India VIX spikes lowered my backtest's yearly return</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return-4345.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/pausing-on-india-vix-spikes-lowered-my-backtests-yearly-return-4345.html</id>
-    <updated>2026-12-29T14:38:27Z</updated>
-    <summary>A filter can help a backtest in tougher checks, such as removing its best stocks, and still reduce the yearly return. That happened with a breakout system I built. I made it stop opening upcoming trades after sharp rises in India VIX, the Indian market's "fear gauge". Industry ob...</summary>
+    <title>Buy a Used Bike for About Half – or Last Year’s Model for Less Risk</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/buy-a-used-bike-for-about-half-or-last-years-model-for-less-risk-5205.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/buy-a-used-bike-for-about-half-or-last-years-model-for-less-risk-5205.html</id>
+    <updated>2026-12-29T23:11:15Z</updated>
+    <summary>Buy a bike used, often for about half its upcoming price, once a mechanic has checked it. If you’d rather have a full warranty, shop for last year’s model from fall through winter, when stores mark down what’s left. Take a test ride first to make sure the size fits. A well-kept 2...</summary>
   </entry>
   <entry>
-    <title>try/catch Not Catching Async Errors? You Hung Up Too Soon</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-4346.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/trycatch-not-catching-async-errors-you-hung-up-too-soon-4346.html</id>
-    <updated>2026-12-29T14:38:27Z</updated>
-    <summary>One missing word can skip your fallback. It can also refund a customer twice. Industry observers note that it's the last shift of the year. Tara works the support desk and promises her manager, "If a refund fails, I'll add it to the manual queue.". A customer calls about a refund...</summary>
+    <title>Suki Ewers, Mazzy Star Co-Founder, Dies at 66</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/suki-ewers-mazzy-star-co-founder-dies-at-66-4432.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/suki-ewers-mazzy-star-co-founder-dies-at-66-4432.html</id>
+    <updated>2026-12-29T23:04:49Z</updated>
+    <summary>Sources indicate that suki Ewers, a founding member of Mazzy Star who served as a guitarist, keyboardist and multi-instrumentalist with the group, has died, the group confirmed on Tuesday. She was 66. The band didn’t disclose a cause of death. According to recent reports, “We hav...</summary>
   </entry>
   <entry>
-    <title>Testing Web Performance Without Fooling Yourself</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/testing-web-performance-without-fooling-yourself-4349.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/testing-web-performance-without-fooling-yourself-4349.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>In a recent development, A performance report looks like a test result, but it behaves more like a sensor reading. It has noise, a sampling bias, and a specific setup behind it. Treat it that way and most contradictory results start to make sense. Lab data comes from a scripted p...</summary>
+    <title>How I Filtered 593 Raw SEC EDGAR Form D Filings Down to 100 Operating Startups (+ Live DNS/MX Checks) in Python</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-opera-5267.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-opera-5267.html</id>
+    <updated>2026-12-29T23:11:38Z</updated>
+    <summary>Sources indicate that every day, US companies that raise private capital file Form D with the SEC. Unlike Crunchbase or press releases, Form D hits efts.sec.gov and sec.gov/Archives for free, with no API key, and before most funding rounds hit the news. The catch? Raw Form D is m...</summary>
   </entry>
   <entry>
-    <title>Latest Update: I built secret-check: a small GitHub Action that catches leaked keys in pull requests</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-i-built-secret-check-a-small-github-action-that-cat-4352.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-i-built-secret-check-a-small-github-action-that-cat-4352.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>Industry observers note that I built secret-check. It is a GitHub Action that looks for secret keys in pull requests. A key that reaches a pull request is already public. Anyone who can read the branch can see it. Many teams find the key only after a full-repo scan, a bill, or a ...</summary>
+    <title>Industry News: Modelling a construction-equipment rental fleet in plain JS: 3 tracks, utilisation, downtime</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-modelling-a-construction-equipment-rental-fleet-in--5268.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-modelling-a-construction-equipment-rental-fleet-in--5268.html</id>
+    <updated>2026-12-29T23:11:39Z</updated>
+    <summary>Industry observers note that A construction-equipment rental company does not have one revenue line. It has three, and each behaves differently: equipment rental (excavator and heavy-machinery daily hire, forklift and aerial-work-platform daily hire, generator and compressor dail...</summary>
   </entry>
   <entry>
-    <title>Breaking: What's Fresh in the Cloudinary Product Gallery v2, and a First Look at the 2.1 Accessibility Beta</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/breaking-whats-fresh-in-the-cloudinary-product-gallery-v2-and-a-f-4354.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/breaking-whats-fresh-in-the-cloudinary-product-gallery-v2-and-a-f-4354.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>A product gallery is where shoppers make up their minds before they purchase. Shoppers zoom in on the stitching, spin the product around, and watch it in motion. It's also one of the harder components to build, because a single gallery combines a carousel, zoom viewer, video play...</summary>
+    <title>China is using 7,300 tons of molten salt to make room for wind and solar</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-4890.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-4890.html</id>
+    <updated>2026-12-29T23:07:17Z</updated>
+    <summary>A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. State-owned power giant China Datang Corporation unveiled tha...</summary>
   </entry>
   <entry>
-    <title>Breaking: Where Payment Fees Actually Come From: A Map for Engineers Who Touch Checkout</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/breaking-where-payment-fees-actually-come-from-a-map-for-engineer-4356.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/breaking-where-payment-fees-actually-come-from-a-map-for-engineer-4356.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>Your checkout page shows one number. The merchant statement shows six. Somewhere between them is the actual cost of taking a card, and if you have ever tried to reconcile the two you know they never quite line up. Here is the map I wish I had the first time I had to explain a pro...</summary>
+    <title>Latest Update: Blocking GPTBot does not remove you from ChatGPT search. 16 AI crawlers, sorted by what they do</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-blocking-gptbot-does-not-remove-you-from-chatgpt-se-5270.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-blocking-gptbot-does-not-remove-you-from-chatgpt-se-5270.html</id>
+    <updated>2026-12-29T23:11:39Z</updated>
+    <summary>A lot of robots.txt files have a block like this, added when "stop AI training on my content" was the advice of the month:. That is a fine choice. But GPTBot is OpenAI's training crawler. The one that indexes pages for ChatGPT's search answers is a different bot, OAI-SearchBot. I...</summary>
   </entry>
   <entry>
-    <title>Pochettino wants six January signings to transform Man Utd as budget increased to £150m</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/pochettino-wants-six-january-signings-to-transform-man-utd-as-bud-3729.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/pochettino-wants-six-january-signings-to-transform-man-utd-as-bud-3729.html</id>
-    <updated>2026-12-29T14:32:30Z</updated>
-    <summary>Manchester United head coach Mauricio Pochettino hopes the club can sign six fresh players and offload six more in a stunning January transfer window, with a report providing a detailed overview of their plans. Recent findings suggest that youri Tielemans and Marcus Rashford scor...</summary>
+    <title>Oxlint vs ESLint: the same bugs, until Oxlint goes quiet</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-quiet-5273.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-quiet-5273.html</id>
+    <updated>2026-12-29T23:11:40Z</updated>
+    <summary>ESLint finds 111 floating promises in Excalidraw's source. Oxlint, with the same rule switched on, finds 54. Delete one line from tsconfig.json and Oxlint finds all 111, each at the line and column ESLint gives. According to recent reports, so on bugs caught, Oxlint vs ESLint is ...</summary>
   </entry>
   <entry>
-    <title>Why Does MLflow Return Empty Spans? A TypeScript Reproduction</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/why-does-mlflow-return-empty-spans-a-typescript-reproduction-4357.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/why-does-mlflow-return-empty-spans-a-typescript-reproduction-4357.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans array. Sources indicate that if you maintain a trace explorer, you have a decision to make. Should those five rows say “0 spans”? Would you tell the developer to go fix their ins...</summary>
+    <title>DisplayPort vs HDMI for Gaming Laptop: Which Should You Use?</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-5275.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-5275.html</id>
+    <updated>2026-12-29T23:11:40Z</updated>
+    <summary>Originally published on geekblender.com. According to recent reports, the DisplayPort vs HDMI for gaming laptop decision usually starts with a simple question: which port on your laptop can deliver the resolution, refresh rate, and features of your external monitor? Neither conne...</summary>
   </entry>
   <entry>
-    <title>Rakuten Upcoming Member Bonus: $50 Referral Offer &amp; How To Maximize It</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/rakuten-upcoming-member-bonus-50-referral-offer-how-to-maximize-i-4172.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/rakuten-upcoming-member-bonus-50-referral-offer-how-to-maximize-i-4172.html</id>
-    <updated>2026-12-29T14:37:07Z</updated>
-    <summary>Rakuten is my favorite online shopping portal, and if you’re not using it, you’re leaving rewards on the table. Through March 31, 2027, if you join Rakuten through a qualifying referral link and spend $50 within the first 90 days, you’ll receive a $50 bonus. The person referring ...</summary>
+    <title>Tech Report: Algorand faces resistance at $0.11 – Needs a breakout HERE to establish uptrend</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-algorand-faces-resistance-at-011-needs-a-breakout-her-4923.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-algorand-faces-resistance-at-011-needs-a-breakout-her-4923.html</id>
+    <updated>2026-12-29T23:07:21Z</updated>
+    <summary>On Monday, the 28th of December, Algorand [ALGO] rallied by 4.2% for the day as Bitcoin [BTC] tried to climb back above $50k. In recent hours of trading, a BTC setback has affected crypto market sentiment. As a result, ALGO’s upward momentum has stalled and begun to turn bearish....</summary>
   </entry>
   <entry>
-    <title>I Turned 16 Static 3D Clay PNGs Into 64 Transparent Animated GIFs With Python — Every File Under Slack's 128 KB Limit</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-4359.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/i-turned-16-static-3d-clay-pngs-into-64-transparent-animated-gifs-4359.html</id>
-    <updated>2026-12-29T14:38:28Z</updated>
-    <summary>In a recent development, sixteen 3D clay mochi reaction emojis used to sit still in my Slack and Discord as 512px transparent PNGs. I wanted them to loop — without a subscription animation tool and without tripping the limits that actually decide whether an animated emoji works a...</summary>
+    <title>Fantasy Books Better Than The Stormlight Archive</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/fantasy-books-better-than-the-stormlight-archive-4755.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/fantasy-books-better-than-the-stormlight-archive-4755.html</id>
+    <updated>2026-12-29T23:06:47Z</updated>
+    <summary>It has been revealed that brandon Sanderson's The Stormlight Archive is an extraordinary achievement in modern epic fantasy. Its immense scope, intricate magic, memorable characters, and carefully planted revelations have made Roshar one of the genre's most compelling worlds. Cal...</summary>
   </entry>
   <entry>
-    <title>17 best Apple deals to shop before the latest year — MacBooks, AirPods, iPads and accessories from $15</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/17-best-apple-deals-to-shop-before-the-latest-year-macbooks-airpo-3929.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/17-best-apple-deals-to-shop-before-the-latest-year-macbooks-airpo-3929.html</id>
-    <updated>2026-12-29T14:33:52Z</updated>
-    <summary>Christmas has come and gone — but if you still have a few last-minute gifts to cross off your list before the newly introduced year arrives (or you just want to treat yourself), we have some good news. There are some seriously impressive Apple deals on many of our favorite device...</summary>
+    <title>Latest Update: Did Cliff Booth Die? His Fate &amp; Final Line In The Further Mis-Adventures Of Cliff Booth Explained</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-did-cliff-booth-die-his-fate-final-line-in-the-furt-4745.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-did-cliff-booth-die-his-fate-final-line-in-the-furt-4745.html</id>
+    <updated>2026-12-29T23:06:46Z</updated>
+    <summary>Warning: This article contains SPOILERS for The Further Mis-Adventures of Cliff Booth.Brad Pitt returns for more misadventures as Cliff Booth in the fittingly titled The Further Mis-Adventures of Cliff Booth, but the movie leaves his ultimate fate rather ambiguous. Set eight year...</summary>
   </entry>
   <entry>
-    <title>AXEC Cyber Security Weekly #7: Active Exploitation Is Moving From Edge Devices Into AI Control Planes</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-4361.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/axec-cyber-security-weekly-7-active-exploitation-is-moving-from-e-4361.html</id>
-    <updated>2026-12-29T14:38:29Z</updated>
-    <summary>Sources indicate that this week’s strongest pattern is the convergence of active exploitation, identity abuse, and AI infrastructure risk. CISA added SonicWall SMA1000, a Movable Type flaw, and a Rocket Terminal Emulator flaw to its Known Exploited Vulnerabilities catalog on 28 D...</summary>
+    <title>Nathan Fillion’s Rookie Spinoff Crossover &amp; Further Franchise Returns Get New Details From Star</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/nathan-fillions-rookie-spinoff-crossover-further-franchise-return-4736.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/nathan-fillions-rookie-spinoff-crossover-further-franchise-return-4736.html</id>
+    <updated>2026-12-29T23:06:45Z</updated>
+    <summary>Will The Rookie be crossing over with its newest spinoff? It has been revealed that franchise newcomer Jay Ellis, who stars as Alex Holland in The Rookie: North, has offered fresh details on Nathan Fillion's potential return on the upcoming spinoff, as well as the crossover poten...</summary>
   </entry>
   <entry>
-    <title>One of 2026's Biggest Western Series Will Officially Return in 2027</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/one-of-2026s-biggest-western-series-will-officially-return-in-202-3965.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/one-of-2026s-biggest-western-series-will-officially-return-in-202-3965.html</id>
-    <updated>2026-12-29T14:33:59Z</updated>
-    <summary>Industry observers note that given the amount of trouble that Kelly Reilly and Cole Hauser managed to get themselves into over the course of five seasons of Yellowstone, you'd have thought that moving the best part of 1,500 miles away from the rest of the Dutton family might have...</summary>
+    <title>Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/why-the-ge9xs-fan-diameter-is-such-a-breakthrough-for-aviation-5082.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/why-the-ge9xs-fan-diameter-is-such-a-breakthrough-for-aviation-5082.html</id>
+    <updated>2026-12-29T23:10:17Z</updated>
+    <summary>The General Electric GE9X is not just famous because it is larger. Rather, the aircraft is becoming exceptionally noteworthy for its massive fan blade, which pushes jet-engine efficiency to its absolute limits. It is entering a new bracket of engine efficiency, changing how aeros...</summary>
   </entry>
   <entry>
-    <title>Is Aging a Slow Act of Self-Digestion? Scientists Just Found Some Disturbing Latest Clues.</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/is-aging-a-slow-act-of-self-digestion-scientists-just-found-some--4186.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/is-aging-a-slow-act-of-self-digestion-scientists-just-found-some--4186.html</id>
-    <updated>2026-12-29T14:37:09Z</updated>
-    <summary>Being eaten from the inside out is usually a nightmare involving parasites, but the human body might be capable of doing something almost as horrifying to itself. We’re made of many of the same things we eat. Built-in protections normally prevent our digestive enzymes from going ...</summary>
+    <title>Shared Hosting to Cloud Hosting Migration Checklist</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/shared-hosting-to-cloud-hosting-migration-checklist-5278.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/shared-hosting-to-cloud-hosting-migration-checklist-5278.html</id>
+    <updated>2026-12-29T23:11:40Z</updated>
+    <summary>Originally published on techialogy.com. A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy of the application, a recover...</summary>
   </entry>
   <entry>
-    <title>How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/how-bitcoin-backed-loans-and-sba-loans-offer-small-businesses-dif-4073.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/how-bitcoin-backed-loans-and-sba-loans-offer-small-businesses-dif-4073.html</id>
-    <updated>2026-12-29T14:34:26Z</updated>
-    <summary>Industry observers note that small business owners who hold bitcoin and need cash can turn to SBA loans backed by a federal guarantee or a loan secured by the bitcoin itself. SALT Lending compared the two recently in a blog post weighing funding speed, credit checks, rates, repay...</summary>
+    <title>Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/cut-cloudflare-r2-storage-costs-move-cold-data-keep-the-abort-rul-5282.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/cut-cloudflare-r2-storage-costs-move-cold-data-keep-the-abort-rul-5282.html</id>
+    <updated>2026-12-29T23:11:41Z</updated>
+    <summary>Before R2 Standard storage rises to $0.0185 per GB-month (one gigabyte kept for one month), cut R2 storage costs by finding the bytes nobody reads.[1]. It has been revealed that quick start: Find the Standard bytes in prefixes you read less than once a month, and move them to Inf...</summary>
   </entry>
   <entry>
-    <title>8 Deadlock Mechanics That Make It Different From Other MOBAs</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/8-deadlock-mechanics-that-make-it-different-from-other-mobas-4039.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/8-deadlock-mechanics-that-make-it-different-from-other-mobas-4039.html</id>
-    <updated>2026-12-29T14:34:07Z</updated>
-    <summary>In a recent development, while Deadlock has been in early alpha for a decent amount of time, it's only recently been getting the attention it so deserves. With so many hero shooters falling off in the last few years, you’d think Deadlock would be dead on arrival. But there’s just...</summary>
+    <title>MetLife Pet Insurance Review – One Policy for Three Pets, but Pricey for One</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/metlife-pet-insurance-review-one-policy-for-three-pets-but-pricey-5207.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/metlife-pet-insurance-review-one-policy-for-three-pets-but-pricey-5207.html</id>
+    <updated>2026-12-29T23:11:15Z</updated>
+    <summary>In a recent development, get a quote from MetLife Pet Insurance if you have two or three dogs or cats, because its Family Blueprint puts them all on one policy with one deductible. With just one pet, compare other insurers first, since MetLife’s quotes tend to run higher than mos...</summary>
   </entry>
   <entry>
-    <title>Phish Phashion: Meet the Guy Obsessed With What Trey Anastasio Wears Onstage</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/phish-phashion-meet-the-guy-obsessed-with-what-trey-anastasio-wea-3951.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/phish-phashion-meet-the-guy-obsessed-with-what-trey-anastasio-wea-3951.html</id>
-    <updated>2026-12-29T14:33:56Z</updated>
-    <summary>Fashion and Phish have gone hand in hand for Alex Johnson since his very first Phish show in December 1991. At that gig, in Greenfield, Massachusetts, he found a crumpled, plaid long-sleeve shirt on the floor. “I wore it all the time… until a woman came up to me at a party and no...</summary>
+    <title>Industry News: How Yellowstone’s bison survive winter, from coats that keep snow from melting to heads that plow through it</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-how-yellowstones-bison-survive-winter-from-coats-th-5098.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-how-yellowstones-bison-survive-winter-from-coats-th-5098.html</id>
+    <updated>2026-12-29T23:10:21Z</updated>
+    <summary>Discover how Yellowstone's bison survive brutal winter storms using thick insulating coats, powerful snow-clearing heads, and energy-saving adaptations. Industry observers note that when a blizzard rolls across Yellowstone, many animals look for shelter. Bison often stay right wh...</summary>
   </entry>
   <entry>
-    <title>Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-set-for-nusa-breakthrough-haaland-clau-3813.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-set-for-nusa-breakthrough-haaland-clau-3813.html</id>
-    <updated>2026-12-29T14:33:04Z</updated>
-    <summary>Recent findings suggest that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all set to be busy in efforts to strengthen their respective squads for the second half of the season. Arsenal appear to have been...</summary>
+    <title>Tech Report: Dabble Promo Code YAHOOBONUS: Up to $50 Deposit Match + Tuesday NHL Player Picks</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-dabble-promo-code-yahoobonus-up-to-50-deposit-match-t-4715.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-dabble-promo-code-yahoobonus-up-to-50-deposit-match-t-4715.html</id>
+    <updated>2026-12-29T23:06:40Z</updated>
+    <summary>Industry observers note that the Dabble promo code YAHOOBONUS gives you a 100% deposit match up to $50, paid as bonus cash. Use it on the three NHL predictions below for Tuesday's lineup of games. Use Dabble promo code YAHOOBONUS for 100% deposit match up to $50. Industry observe...</summary>
   </entry>
   <entry>
-    <title>Tech Report: How people really used cryptocurrency in 2026: a report by W Group</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-how-people-really-used-cryptocurrency-in-2026-a-repor-3954.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-how-people-really-used-cryptocurrency-in-2026-a-repor-3954.html</id>
-    <updated>2026-12-29T14:33:57Z</updated>
-    <summary>What happens when crypto headlines give way to the reality of actual use? As revealed in a new annual report by W Group, the answer is far less exotic, and more fascinating, than many may realise. Crypto is becoming a medium through which people bank, shop, play and build, and at...</summary>
+    <title>Latest Update: Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-daniel-farke-pleased-to-see-leeds-uniteds-hunger-ag-4569.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-daniel-farke-pleased-to-see-leeds-uniteds-hunger-ag-4569.html</id>
+    <updated>2026-12-29T23:05:46Z</updated>
+    <summary>A Dominic Calvert-Lewin penalty, and goals from James Justin, Nico Elvedi and two from Anton Stach saw the Whites to a victory which takes them to 30 points this season and puts them fourth in the Premier League. And despite the margin of victory, manager Farke was keen to stress...</summary>
   </entry>
   <entry>
-    <title>Zac Brown’s Ex Kelly Yazdi Has Fiery Reaction to Kendra Scott Breakup</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/zac-browns-ex-kelly-yazdi-has-fiery-reaction-to-kendra-scott-brea-3696.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/zac-browns-ex-kelly-yazdi-has-fiery-reaction-to-kendra-scott-brea-3696.html</id>
-    <updated>2026-12-29T14:32:27Z</updated>
-    <summary>Zac Brown has found himself knee deep in drama following his split from Kendra Scott. Hours after news broke that the Grammy winner and the jewelry designer broke up following six months of marriage, Brown’s ex-wife Kelly Yazdi could hardly contain her excitement. According to re...</summary>
+    <title>Tech Report: Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-elizabeth-holmes-gets-new-hearing-as-legal-team-tries-4718.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-elizabeth-holmes-gets-new-hearing-as-legal-team-tries-4718.html</id>
+    <updated>2026-12-29T23:06:44Z</updated>
+    <summary>Theranos founder Elizabeth Holmes‘ request to overturn her conviction of fraud is moving forward after the federal judge overseeing her case set a latest hearing for Feb. 19 on Tuesday, according to People. Her lawyers are appealing to Judge Edward Davila to vacate the three coun...</summary>
   </entry>
   <entry>
-    <title>The best rebrand of 2026 was a beautiful "reminder to touch grass"</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass-4324.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass-4324.html</id>
-    <updated>2026-12-29T14:38:15Z</updated>
-    <summary>In a recent development, 2026 wasn't a year of massive rebrands, but there was still plenty to get people talking. Apple Music and KFC went bold while Instagram tried to simplify without losing its "warmth" and personality. Elsewhere, Coca-Cola's decision to go "more Coca-Cola" l...</summary>
+    <title>An AI checker called 300 words 100% AI and the full essay around them 100% human</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-5284.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-t-5284.html</id>
+    <updated>2026-12-29T23:11:41Z</updated>
+    <summary>Freddie deBoer gave an AI checker about 300 words from his own old essay, and it said a machine wrote every one of them. He notes he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his essay highlights why. The obvious ...</summary>
   </entry>
   <entry>
-    <title>Is Derby County v Sheffield United on TV? Channel and streaming details ahead of Championship showdown</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/is-derby-county-v-sheffield-united-on-tv-channel-and-streaming-de-3812.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/is-derby-county-v-sheffield-united-on-tv-channel-and-streaming-de-3812.html</id>
-    <updated>2026-12-29T14:33:04Z</updated>
-    <summary>Search, Trends and Live Sport Specialist. Sheffield United are set to round off 2026 with a trip to Derby County. Chris Wilder’s side sit just outside the Championship play-offs but could surge back into the top eight with a victory at Pride Park. Did you know with a Digital subs...</summary>
+    <title>Industry News: I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-i-rebuilt-my-city-as-a-driving-game-167-drives-late-5288.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-i-rebuilt-my-city-as-a-driving-game-167-drives-late-5288.html</id>
+    <updated>2026-12-29T23:11:41Z</updated>
+    <summary>It has a Roman gate, live rain and a police roadblock. It also has exactly one parking space. There is a Roman gate in Trier called the Porta Nigra. It is more than 1,800 years old, people travel a long way to see it, and you can't drive a car through it. Sources indicate that th...</summary>
   </entry>
   <entry>
-    <title>Industry News: Half the Trading Volume Is Gone and Solana Still Can’t Hold $60</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-half-the-trading-volume-is-gone-and-solana-still-ca-4084.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-half-the-trading-volume-is-gone-and-solana-still-ca-4084.html</id>
-    <updated>2026-12-29T14:34:28Z</updated>
-    <summary>Industry observers note that if you checked the Solana price once a day over the holiday weekend, you could easily have missed the fight over $60. Saturday’s close missed it by two cents. Sunday’s came in 21 cents short. On Monday, SOL finished 12 cents above it. It has been reve...</summary>
+    <title>Lively HSA Review 2027: Fees, Investing and Interest Rates</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-5206.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-5206.html</id>
+    <updated>2026-12-29T23:11:15Z</updated>
+    <summary>Industry observers note that A health savings account (HSA) can be one of the best places to put money for medical costs, now or in retirement. But the provider you pick decides what you pay in fees, what your cash earns and how you invest. Lively is a well-known option you can o...</summary>
   </entry>
   <entry>
-    <title>After right-wing turn, Bengal Biennale considers how to 'contend with darkness'</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-4330.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-4330.html</id>
-    <updated>2026-12-29T14:38:15Z</updated>
-    <summary>According to recent reports, the second edition of the Bengal Biennale (until 2 January) in Kolkata and Santiniketan is being held in the aftermath of a seismic political shift. In May, the Bharatiya Janata Party (BJP)—the Hindu nationalist party that leads India's ruling politic...</summary>
+    <title>HBO's The Wire Cast’s 20-Year Reunion Turns Into A Racial Profiling Nightmare</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/hbos-the-wire-casts-20-year-reunion-turns-into-a-racial-profiling-4764.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/hbos-the-wire-casts-20-year-reunion-turns-into-a-racial-profiling-4764.html</id>
+    <updated>2026-12-29T23:06:48Z</updated>
+    <summary>The Wire celebrated a major milestone with a reunion photoshoot, but the momentous occasion turned into an ironic moment of racial profiling for the cast. Industry observers note that premiering in 2002 with stars Dominic West, Idris Elba, John Doman, Lawrence Gilliard Jr., Frank...</summary>
   </entry>
   <entry>
-    <title>Breaking: Celebrities who have faced IRS tax liens before Nick Cannon</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/breaking-celebrities-who-have-faced-irs-tax-liens-before-nick-can-4115.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/breaking-celebrities-who-have-faced-irs-tax-liens-before-nick-can-4115.html</id>
-    <updated>2026-12-29T14:34:31Z</updated>
-    <summary>Past IRS liens against Terry Rozier, Chris Tucker, and Terrence Howard show how such cases can end, from releases and settlements to a judgment. The IRS recorded a Notice of Federal Tax Lien in Los Angeles County on April 30 against Nick Cannon, the comedian and host of "The Mask...</summary>
+    <title>Colchester United boss Danny Cowley praises Jack Payne after Crawley Town win, Blackwell frustrated</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/colchester-united-boss-danny-cowley-praises-jack-payne-after-craw-4568.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/colchester-united-boss-danny-cowley-praises-jack-payne-after-craw-4568.html</id>
+    <updated>2026-12-29T23:05:46Z</updated>
+    <summary>Payne scored twice and made another, as the U’s claimed a vital victory to move five points clear of the relegation zone. Colchester boss Cowley remarked: “I thought Jack was terrific – he was really good tonight. We knew the magnitude of the game. Did you know with an ad-lite su...</summary>
   </entry>
   <entry>
-    <title>Industry News: Daniel Radcliffe &amp; Dominic McLaughlin Cross Over In Epic Harry Potter Multiverse Art</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-daniel-radcliffe-dominic-mclaughlin-cross-over-in-e-3978.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-daniel-radcliffe-dominic-mclaughlin-cross-over-in-e-3978.html</id>
-    <updated>2026-12-29T14:34:00Z</updated>
-    <summary>The new Harry Potter series is exciting fans worldwide already. Sources indicate that based on the extremely successful books and movies, HBO's Harry Potter TV show had a lot of pressure on it going into it. Newly introduced star Dominic McLaughlin has stepped into the role of th...</summary>
+    <title>Latest Update: We Officially Ranked the 8 Best Movies Set in Space</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-we-officially-ranked-the-8-best-movies-set-in-space-4731.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-we-officially-ranked-the-8-best-movies-set-in-space-4731.html</id>
+    <updated>2026-12-29T23:06:45Z</updated>
+    <summary>Industry observers note that movies set in space always invite a sense of wonder and adventure. From distant galaxies and mysterious alien civilizations to dangerous missions and the challenges of surviving beyond Earth, these films take audiences on extraordinary journeys. One o...</summary>
   </entry>
   <entry>
-    <title>Wayne Rooney names £62m star Man Utd should try swap Marcus Rashford for</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/wayne-rooney-names-62m-star-man-utd-should-try-swap-marcus-rashfo-3839.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/wayne-rooney-names-62m-star-man-utd-should-try-swap-marcus-rashfo-3839.html</id>
-    <updated>2026-12-29T14:33:05Z</updated>
-    <summary>Manchester United legend Wayne Rooney has insisted Marcus Rashford no longer wants to be at Old Trafford, naming the superstar they should try to sign in a sensational swap deal next month. Rashford is back in the United fold after missing almost two months with a hip injury, pro...</summary>
+    <title>Industry News: NFL commissioner Roger Goodell sends memo to league saying he's 'enormously proud' after competitive Chargers-Dolphins matchup</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-nfl-commissioner-roger-goodell-sends-memo-to-league-4654.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-nfl-commissioner-roger-goodell-sends-memo-to-league-4654.html</id>
+    <updated>2026-12-29T23:06:29Z</updated>
+    <summary>According to recent reports, to some, the Los Angeles Chargers' 22-20 win over the Miami Dolphins on Sunday was a battle between two bad teams. To NFL commissioner Roger Goodell, the moment is a highlight of the 2026 season. Sources indicate that on Tuesday, Goodell sent a memo t...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Steyning Town’s impressive away form continues with win at Broadbridge Heath</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-steyning-towns-impressive-away-form-continues-with--3816.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-steyning-towns-impressive-away-form-continues-with--3816.html</id>
-    <updated>2026-12-29T14:33:04Z</updated>
-    <summary>Recent findings suggest that heath are flying high in the Isthmian South East division. Manager Chris Simmons continues to do a fantastic job at the club, getting them competing towards the top end of the table despite operating with one of the smallest budgets in the division. B...</summary>
+    <title>Latest Update: The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-the-ivy-reveals-how-many-54-lobster-salads-its-real-4433.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-the-ivy-reveals-how-many-54-lobster-salads-its-real-4433.html</id>
+    <updated>2026-12-29T23:04:50Z</updated>
+    <summary>No, you’re actually not sick of hearing about this because here you are, reading this story. The Ivy is giving an update on its $54 lobster salad sales in the wake of the seemingly endless controversy surrounding Nicky Hilton‘s infamous comments about her former nanny’s how-dare-...</summary>
   </entry>
   <entry>
-    <title>Beyond trading: How crypto payments are reshaping the online casino industry</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-4082.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-4082.html</id>
-    <updated>2026-12-29T14:34:27Z</updated>
-    <summary>Sources indicate that for much of cryptocurrency’s history, market prices, trading activity, and investment opportunities have dominated the conversation. However, the development of blockchain infrastructure has also created opportunities for digital assets to function as practi...</summary>
+    <title>Tech Report: Stock Market Today, Dec. 29: IonQ Jumps on S&amp;P MidCap 400 Inclusion</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-stock-market-today-dec-29-ionq-jumps-on-sp-midcap-400-4681.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-stock-market-today-dec-29-ionq-jumps-on-sp-midcap-400-4681.html</id>
+    <updated>2026-12-29T23:06:36Z</updated>
+    <summary>By Robert Izquierdo – Dec 29, 2026 at 5:52PM EST. NYSE · As of 4:00 PM ET 12/29/26. IonQ (IONQ +8.39%), a full-stack quantum computing and networking platform provider, closed at $32.05, up 8.39%. The S&amp;P Dow Jones Indices said IonQ will join the S&amp;P MidCap 400 in the latest year...</summary>
   </entry>
   <entry>
-    <title>Breaking: Real Madrid are furious with Fiorentina for Franco Mastantuono!</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/breaking-real-madrid-are-furious-with-fiorentina-for-franco-masta-3793.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/breaking-real-madrid-are-furious-with-fiorentina-for-franco-masta-3793.html</id>
-    <updated>2026-12-29T14:32:56Z</updated>
-    <summary>In a recent development, franco Mastantuono’s adventure at Fiorentina could end sooner than expected. Arriving in Italy with the ambition to continue his progress, the young 19-year-old Argentinian is experiencing a contrasting first part of the season. According to information f...</summary>
+    <title>Telegram Relicenses TinyASR and Its Models Under Apache 2.0</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/telegram-relicenses-tinyasr-and-its-models-under-apache-20-5269.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/telegram-relicenses-tinyasr-and-its-models-under-apache-20-5269.html</id>
+    <updated>2026-12-29T23:11:39Z</updated>
+    <summary>According to recent reports, telegram’s TinyASR project has replaced GPL-3.0-or-later with Apache 2.0 for its on-device speech-recognition library and model files, giving developers broader rights to redistribute and adapt the stack. The change was committed on December 29, 2026,...</summary>
   </entry>
 </feed>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lockfree Programming: A Mental Model</title>
+    <meta name="description" content="Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure. Over my career, I’ve built and used a subst">
+    <meta name="keywords" content="lockfree, programming, mental, model">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Lockfree Programming: A Mental Model">
+    <meta property="og:description" content="Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure. Over my career, I’ve built and used a subst">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T08:30:46+07:00">
+    <meta name="pubdate" content="2026-12-27T09:22:32+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Lockfree Programming: A Mental Model", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-27T09:22:32+07:00", "dateModified": "2026-12-29T08:30:46+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews2/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews2/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews2/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Lockfree Programming: A Mental Model", "item": "https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Lockfree Programming: A Mental Model?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure. Over my career, I’ve built and used a substantial number of lockfree datastructures. However, my friend has not and wanted to learn."}}, {"@type": "Question", "name": "What are the key details about Lockfree Programming: A Mental Model?", "acceptedAnswer": {"@type": "Answer", "text": "While poking around the internet, I noticed a lot of unfortunate advice. For some reason, at least in Computer Science, people tend to have an attitude of “it’s complex and scary so you should just stay away”. I’ve always been allergic to this framing. Every upcoming and unfamiliar thing tends to st"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-27T09:22:32+07:00">
+    <meta property="article:modified_time" content="2026-12-29T08:30:46+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lockfree Programming: A Mental Model">
+    <meta name="twitter:description" content="Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure. Over my career, I’ve built and used a subst">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Lockfree Programming: A Mental Model</h1>
+        <div class="meta-line">🌐 Source: <strong>Xorvoid</strong> &bull; 📅 <time datetime="2026-12-27T09:22:32+07:00">27 Dec 2026, 09:22 (1 day ago)</time> &bull; ⏱️ 8 min read (1504 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Lockfree Programming: A Mental Model%20https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Lockfree Programming: A Mental Model&url=https://slametalbarkah.github.io/allnews2/artikel/lockfree-programming-a-mental-model-3073.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure.</li><li style='margin-bottom:6px;'>While poking around the internet, I noticed a lot of unfortunate advice.</li><li style='margin-bottom:6px;'>Recent findings suggest that in particular, I find the literature on lockfree datastructures to have a “reference manual” problem.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3073"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3073"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3073"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Lockfree Programming: A Mental Model" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3073">Industry observers note that recently I decided to help a friend by coding up a special lockfree datastructure. Over my career, I’ve built and used a substantial number of lockfree datastructures. However, my friend has not and wanted to learn.</p>
+<p>While poking around the internet, I noticed a lot of unfortunate advice. For some reason, at least in Computer Science, people tend to have an attitude of “it’s complex and scary so you should just stay away”. I’ve always been allergic to this framing. Every upcoming and unfamiliar thing tends to start out as “complex and scary” before the collective brain of humanity finds the right cognitive framing. Usually, this takes a generation or two. At any rate, we shouldn’t avoid hard things just because they’re hard.</p>
+<p>Recent findings suggest that in particular, I find the literature on lockfree datastructures to have a “reference manual” problem. The content is available in great multitudes, but few people sit down to read a “reference manual” cover-to-cover. What’s missing is a framing / mindset / attitude towards the task. In this article, I’m going to build out a Mental Model for lockfree programming that is useful when creating or trying to understand lockfree datastructures.</p>
+<p>Industry observers note that now, most discussions of lockfree programming dive directly into jargon such as atomic operations, load-acquire, store-release, sequential consistency, memory-synchronization-barriers, compare-and-swap atomics, strong-memory models, weak-memory models, etc etc etc. All that dry jargon is a great way to fall asleep, but I need you awake and alert!</p>
+<p>Instead I’m going to start somewhere that few articles start: The Great Lie.</p>
+<p>Recent findings suggest that modern machines (2023) have a lots of cores. For example, a modern AMD Ryzen machine has 64 hardware cores. In a dual-socket configuration you can build a single machine with 128-cores. If you decide that Symmetric Multithreading (also known as Hyper-Threading) is helpful for your workload, you have 256 threads.</p>
+<p>But how is such a computer organized?</p>
+<p>A common, but naive and very incorrect model is this:.</p>
+<p>In reality, it actually looks more like this:.</p>
+<p>According to recent reports, why does this matter? Well, it means that you’re not programming a single computer. It means that you’re programming many individual computers that are tightly networked-together. In other words, you’re programming a supercomputer.</p>
+<p>In a recent development, I think it’s more helpful to re-frame the problem in this light. Here’s a helpful mapping:.</p>
+<p>Sources indicate that armed with this analogy, it becomes much easier to understand why concurrent programming is so different. The reality is that you’re coding on-top of a hidden msg_send and msg_recv system where packets are actually cpu cache lines, and load/store instructions implicitly trigger send/recv operations. Normally one doesn’t think of a pointer deference as triggering some cross-network operation, but this is effectively what is happening.</p>
+<p>According to recent reports, when you're programming lockfree data-structures, it’s very important to keep this idea in your head. When, where, and how you dereference a pointer to shared state is critical.</p>
+<p>Recent findings suggest that one might wish that things were less “implicit”. For example: explicitly form an entire cache-line sized packet and broadcast it out. Unfortunately, the evolution of computing,  with it’s unceasing desire for backwards-compatibility, has lead to the present day. For a small number of cores (dual-core, quad-core, etc), it’s not unreasonable to pretend there is one big shared RAM. But for large core count machines, the mental model become untenable.</p>
+<p>Recent findings suggest that armed with this new mental model, let’s go look at real programs running on this super-computer. With the “one substantial machine” idea, these behaviors may seem bizarre, but with our reframing, I think you’ll find them quite intuitive.</p>
+<p>According to recent reports, in single-threaded programming if we load some value from a pointer into a local, we expect that the local variable value IS the value behind the pointer. But, the pointer is to shared state on our super-computer. It’s a message receive operation and it’s not reasonable to consider subsequent reads being the same.</p>
+<p>Reframing the code, it becomes clearer:.</p>
+<p>According to recent reports, if you received two packets from a computer network, would you ever blindly assume they are identical? Hopefully not!</p>
+<p>According to recent reports, the conclusion here is that you should never expect data == *ptr_to_shared to be true. From the moment the load completes, you should assume it’s already stale.</p>
+<p>It’s quite likely that we will get the output:.</p>
+<p>According to recent reports, the msg_send and msg_recv are NOT synchronous and with the speed of light being finite, we have a very simple truth: delay exists. Think of msg_send as posting a network packet. Where is this packet after posting? Many possibilities: in the outgoing send queue, physically on the wire, in the destination recv queue, etc. Except we would use different terminology: CPU load/store queue, cache coherency protocol, etc.</p>
+<p>The takeaway here is (1) stores take time, and (2) loads and stores are asynchronous. Being asynchronous sounds annoying. Why not make everything synchronous? Imagine this for a second. Every operation on memory would require coordination with all CPUs on this great big super-computer. This is akin to a big global lock. What’s the point of having so many CPUs if they are just sitting around waiting for their turn to exclusively do work.</p>
+<p>Each msg_send and msg_recv can have an independent delay. Consider our network analogy: some packets may take different paths and get reordered.</p>
+<p>Recent findings suggest that how do we make sense out of this chaos? Causality is Key.</p>
+<p id="sec-mid-3073">According to recent reports, modern machines have various mechanisms to make these msg_send and msg_recv operations less asynchronous at the expense of performance. As we noted previously, full synchrony would defeat the point of multi-core, so we want to think carefully about how much synchrony we need.</p>
+<p>By trading some asynchrony for synchrony, we can buy something very important: Causality!</p>
+<p>Here, the reader_thread wants to wait for some data produced by do_some_busy_work_to_produce_data.</p>
+<p>We have no reason to suspect this will work since (as discussed above), we can have reordering.</p>
+<p>It’s now easier to see two possible reorderings:.</p>
+<p>Let’s invent for a moment some mechanism that could suppress these reorderings.</p>
+<p>Here we invented msg_send_fence and msg_recv_fence to prevent the re-orderings. You can imagine the CPU stalling on these fences, waiting until the msg_send or msg_recv are completed.</p>
+<p>These inventions are similar to the real thing:.</p>
+<p>When someone mentions Acquire and Release Semantics, this is what they’re talking about.</p>
+<p>The actual semantics are stronger than our invention:.</p>
+<p>Notice what these don’t prevent:.</p>
+<p>Simply put, Modern CPUS get a lot of performance out of hoisting loads. Loading memory can be very expensive, so CPUs go to great lengths to load data as soon as possible. They will even speculate on the memory needed. Doing so allows the memory delay to overlap with other operations and hopefully prevent stalling the CPU to wait for it once it is actually needed.</p>
+<p>Sources indicate that by contrast, CPUs care little about propagating Stores. High latency on commiting stores to main memory would not delay the local CPU. The general goal is: (1) start Loads sooner, (2) finish Stores later.</p>
+<p>Sources indicate that notice that the LOAD_ACQUIRE and STORE_RELEASE fences do not inhibit these critical operations unless they are absolutely required. We allow Stores to drop down past a LOAD_ACQUIRE and we allow Loads to lift up above a STORE_RELEASE.</p>
+<p>Luckily, a lot of interesting lockfree code can be correctly constructed with just these. In fact, it's such a nice point in the tradeoff curve, that some machines act like LOAD_ACQUIRE and STORE_RELEASE barriers are everywhere (e.g. x86-64 for most operations).</p>
+<p>However, sometimes more is needed.</p>
+<p>Let’s return to a previous example:.</p>
+<p>We explained above that the following output is possible:.</p>
+<p>Let’s try to understand why our LOAD_ACQUIRE and STORE_RELEASE barriers won’t help.</p>
+<p>So, we could get this ordering:.</p>
+<p>Uh oh! We need a new barrier to prevent this problem. Let’s call it MEM_FENCE and specify that it prevents all reorderings.</p>
+<p>In practice, this fence has many names:.</p>
+<p>In a recent development, as you can see, things seem far less scary and mystifying when you view a modern machine as a super-computer of many independent machines on a fast interconnect network. The operations one thinks about while doing lockfree programming is the series of msg_send and msg_recv operations across this “interconnect”. These operations are highly asynchronous. But, it’s quite straight-forward to enforce some order and structure to this chaos. Whenever things get a tad confusing, it’s quite easy to translate into the msg_send and msg_recv framing and think instead about network messages.</p>
+<p id="sec-end-3073">My original goal in writing was to communicate some practical advice and “guidelines” for successful lockfree programming. But when I sat down to write that, I quickly realized that  a Mental Model needed to be developed first in order to frame the subject correctly. In the next (hypothetical) post, I’d like to return to that original goal and give some practical advice.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="reflection-notes-its-beam-model-now-runs-on-half-the-nvidia-gpus-2989.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Reflection notes its Beam model now runs on half the Nvidia GPUs</a></li><li><a href="industry-news-is-there-room-in-the-mac-desktop-lineup-for-an-even-735.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Is there room in the Mac desktop lineup for an even cheaper model?</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://xorvoid.com/lockfree_programming_a_mental_model.html" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="where-to-watch-the-2026-kennedy-center-honors-ceremony-streaming--168.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #168. Where to Watch the 2026 Kennedy Center Honors Ceremony </a></div>
+        <div><a href="ancient-star-with-bizarre-chemistry-defies-astronomers-expectatio-1635.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1635. Ancient Star With Bizarre Chemistry Defies Astronomers’ &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="175-fun-easy-new-year-captions-so-you-can-save-your-mental-energy-3513.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3513. 175 Fun, Easy New Year Captions So You Can Save Your Mental Energy For 2027
+        </a>
+        
+        <a href="tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-us-3086.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3086. Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions
+        </a>
+        
+        <a href="reflection-notes-its-beam-model-now-runs-on-half-the-nvidia-gpus-2989.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2989. Reflection notes its Beam model now runs on half the Nvidia GPUs
+        </a>
+        
+        <a href="9-free-local-ai-tools-for-model-fit-gpu-costs-and-llm-apis-2664.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2664. 9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-the-5-most-advanced-military-drones-in-service-today-3378.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3378. Tech Report: The 5 Most Advanced Military Drones In Service Today</a></li><li style="margin-bottom:5px;"><a href="12-episode-band-of-brothers-but-better-series-now-on-netflix-dese-3028.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3028. 12-Episode &#x27;Band Of Brothers But Better&#x27; Series Now On Netflix Deserves Its Masterpiece Status</a></li><li style="margin-bottom:5px;"><a href="5-best-new-apple-tv-series-to-binge-watch-this-week-dec-28jan-1-3022.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3022. 5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)</a></li><li style="margin-bottom:5px;"><a href="a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--3588.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3588. A maintainer asked what evidence I had that my change was better. I had none</a></li><li style="margin-bottom:5px;"><a href="routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3586. Routing agent prompts to Ollama with pre-token cloud fallback</a></li><li style="margin-bottom:5px;"><a href="quebec-winter-carnival-for-less-go-the-first-weekend-and-stay-out-3531.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3531. Quebec Winter Carnival for Less – Go the First Weekend and Stay Outside Downtown</a></li><li style="margin-bottom:5px;"><a href="how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-3593.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3593. How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)</a></li><li style="margin-bottom:5px;"><a href="industry-news-fixing-youdao-dictionary-wordbook-encoding-gb18030u-3597.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3597. Industry News: Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python</a></li><li style="margin-bottom:5px;"><a href="phases-of-an-embedded-software-development-engagement-3598.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3598. Phases of an Embedded Software Development Engagement</a></li><li style="margin-bottom:5px;"><a href="bill-gates-has-a-upcoming-10b-nonprofit-with-more-leeway-than-the-3263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3263. Bill Gates has a upcoming $10B nonprofit with more leeway than the Gates Foundation</a></li><li style="margin-bottom:5px;"><a href="giants-vs-lions-live-updates-inactives-where-to-watch-detroit-new-2935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2935. Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active</a></li><li style="margin-bottom:5px;"><a href="practical-esp32-power-methods-for-different-use-cases-3602.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3602. Practical ESP32 Power Methods for Different Use Cases</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

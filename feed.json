@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews2/feed.json",
   "items": [
     {
-      "id": "2493",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/practical-vulnerability-patterns-for-tcs-hackquest-round-2-secure-2493.html",
-      "title": "Practical Vulnerability Patterns for TCS HackQuest Round 2 & Secure Coding",
-      "content_text": "Preparing for TCS HackQuest Season 11 Round 2? Instead of memorising dozens of cybersecurity tools, focus on understanding how vulnerabilities work, how to investigate them, and how developers can fix them. A suspicious network packet, an invisible Unicode character, or a QR code containing unexpected input can reveal more than it first appears. Here are five cybersecurity vulnerability patterns worth practising. Note: These are independent educational practice scenarios, not confirmed TCS HackQ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd1rct6ir3pqmf9ondcu2.jpg",
-      "date_published": "2026-12-28T20:17:49+07:00",
+      "id": "3378",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-the-5-most-advanced-military-drones-in-service-today-3378.html",
+      "title": "Tech Report: The 5 Most Advanced Military Drones In Service Today",
+      "content_text": "Industry observers note that uncrewed Aircraft, or drones, have been steadily growing larger and more capable for decades. Today, there is a wide range of Unmanned Combat Air Vehicles, (UCAVs) that range in size and complexity to accomplish a long list of missions for militaries around the world. These drones range in price from $1 million to over $100 million. The simplest models use piston-powered propeller engines to survey the battlefield and provide air support. The most 'exquisite' example",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/military-drones.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:30:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2495",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html",
-      "title": "Measuring AI usage is not the same as publishing it to a PR",
-      "content_text": "At the end of the year, it is worth reviewing not only what our development tools measure, but also where those measurements go. Sources indicate that A pull request comment containing AI coding token usage and estimated cost can feed a dashboard. But permission to measure something does not imply permission to make it visible to everyone who can read the pull request. spec-lane PR #97, merged on December 24, makes that distinction explicit in its finish skill. Previously, publishing a usage sna",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F32p2rkshv66q9q63srtm.png",
-      "date_published": "2026-12-28T20:17:44+07:00",
+      "id": "3028",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/12-episode-band-of-brothers-but-better-series-now-on-netflix-dese-3028.html",
+      "title": "12-Episode 'Band Of Brothers But Better' Series Now On Netflix Deserves Its Masterpiece Status",
+      "content_text": "Recent findings suggest that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psychology with her love of monster movies to give more insight into what makes the best ones. You may have read her Screen Rant lists and features covering horror, sci-fi, and fantasy, or read her Amazon Top 10 book, \"Movie M",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/rogue-heroes-still.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3022",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/5-best-new-apple-tv-series-to-binge-watch-this-week-dec-28jan-1-3022.html",
+      "title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
+      "content_text": "According to recent reports, the 5 best Apple TV indicates to binge-watch this week, December 28, 2026–January 1, 2027, include two gripping crime thrillers and a hit sports comedy. Apple TV has delivered a fantastic slate of fresh releases this year, including hit new series like Widow's Bay and popular returning favorites such as Slow Horses and Shrinking. The streamer now offers five binge-worthy new series to end 2026 on a high note. According to recent reports, screenRant's #1 new show to b",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-31.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "3588",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--3588.html",
+      "title": "A maintainer asked what evidence I had that my change was better. I had none",
+      "content_text": "In a recent development, in August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns full span details:. Prefer a small, targeted set of span IDs; requesting an entire trace's spans produces a large response. The second was for the tool that returns the outline of a trace. I added that it leaves out t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Froshansingh.systems%2Fblog%2Fdevto-cover9.png%3Fv%3Dd9d92bc7",
+      "date_published": "2026-12-29T08:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3586",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html",
+      "title": "Routing agent prompts to Ollama with pre-token cloud fallback",
+      "content_text": "Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to local Ollama and OpenAI-compatible servers (LM Studio, vLLM, llama.cpp --server) while drawing hard lines around fallback timing, compaction deadlines, concurrency queues, and approval-gated model mutations. This post i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FPerryLink%2Fperrylink-devto-covers%2Fmain%2Fcovers%2Fbatch-01%2F08-dsh-local-ai.png",
+      "date_published": "2026-12-29T08:30:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "2500",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html",
-      "title": "Verified Agentic Development After Ten Months: Evidence-Driven Governance for AI Coding Agents, and the Nanobot Swarm Approach",
-      "content_text": "In February 2026, the first real commit to Verified Agentic Development (VAD) was a README titled \"Musings on how software development needs to evolve.\" Ten months later, VAD is a local-first control plane that sits between your coding agents and your release decision, and asks for proof instead of promises. This article covers why we started, what is actually in the repository today (including the atomic specialist orchestration merged in PR #10 on 24 December), why it is worth trying, and how ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1cp91rju6g515f10otn4.png",
-      "date_published": "2026-12-28T20:17:29+07:00",
+      "id": "3531",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/quebec-winter-carnival-for-less-go-the-first-weekend-and-stay-out-3531.html",
+      "title": "Quebec Winter Carnival for Less – Go the First Weekend and Stay Outside Downtown",
+      "content_text": "In a recent development, for the Quebec Winter Carnival, book a room outside downtown, since hotels on Quebec City’s west side average about a third less in February. Go the first weekend for a night parade and the ice canoe race, both free. Each of you 13 or older needs the Effigy, the carnival’s pass, for the ice palace and concerts. Recent findings suggest that at the Quebec Winter Carnival, the hotel costs far more than the carnival. Downtown Quebec City hotels, Old Quebec’s included, averag",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/quebec-winter-carnival-red-hotel-below-ice-palace.webp",
+      "date_published": "2026-12-29T08:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3593",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-3593.html",
+      "title": "How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)",
+      "content_text": "Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exposing 52 Korean business, tax, customs, real-estate, and MFDS regulatory tools — we wanted two things:. Here is the exact, working flow we used to publish all 5 remote servers with HTTP 200 directly against the Official ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftt424h0eivbtsy8sgo5s.png",
+      "date_published": "2026-12-29T08:29:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3597",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-fixing-youdao-dictionary-wordbook-encoding-gb18030u-3597.html",
+      "title": "Industry News: Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python",
+      "content_text": "If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency Python 3 pipeline I use to detect encodings automatically, sanitize Youdao XML, deduplicate noisy wordlists, and generate clean Anki TSV / UTF-8 BOM CSV / printable A4 study sheets — plus a few cross-platform macOS/Windo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fordr1x35gja5m694wk9o.png",
+      "date_published": "2026-12-29T08:28:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3598",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/phases-of-an-embedded-software-development-engagement-3598.html",
+      "title": "Phases of an Embedded Software Development Engagement",
+      "content_text": "It has been revealed that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a comprehensive technical assessment. This stage is crucial for identifying potential risks and ensuring hardware compatibility. The output includes a risk register and a hardware compatibility review. Additionally, this phase i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzk6h9geya0rb8ybbdr7.png",
+      "date_published": "2026-12-29T08:28:27+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "2509",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/a-merged-pull-request-is-not-a-local-completion-record-2509.html",
-      "title": "A merged pull request is not a local completion record",
-      "content_text": "Merge a pull request in the GitHub browser and close the tab. The code is now on the target branch. According to recent reports, but a coding-agent workflow may still have some local housekeeping to do: collecting usage from session logs, recording the end of the task, or preparing evidence for a final report. Merging in a browser does not start that work on your laptop. That is the problem addressed by spec-lane PR #96, merged on December 24, 2026 and included in v0.17.0. It adds an optional co",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpl0nbx2pgrel2k8tqzio.png",
-      "date_published": "2026-12-28T20:16:37+07:00",
+      "id": "3263",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/bill-gates-has-a-upcoming-10b-nonprofit-with-more-leeway-than-the-3263.html",
+      "title": "Bill Gates has a upcoming $10B nonprofit with more leeway than the Gates Foundation",
+      "content_text": "by Todd Bishop on Dec 28, 2026 at 5:28 pmDecember 28, 2026 at 5:28 pm. Bill Gates put $10.2 billion last year into a latest, little-noticed nonprofit with more freedom than the Gates Foundation to lobby on behalf of the causes he cares about. Recent findings suggest that the New York Times broke the news of the group, Gates Global Philanthropy, on Monday, after its first full tax return became public last week. Formed in 2024, it’s based in Kirkland, Wash., at an address associated with Cascade,",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/08/20250404_Microsoft_205.jpg",
+      "date_published": "2026-12-29T08:28:07+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2512",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-matched-675-identical-cars-on-two-german-sites-my-first-answer--2512.html",
-      "title": "I matched 675 \"identical\" cars on two German sites. My first answer was wrong",
-      "content_text": "Industry observers note that I wanted to know which German car site is cheaper. So I took ads for the same cars from two of them, mobile.de and AutoScout24, and compared the prices. Industry observers note that first result: 22% of the \"same\" cars had different prices. One Volkswagen was €10,590 on one site and €26,912 on the other. A great headline. It was also wrong. Those were two different Volkswagens. According to recent reports, 56,101 car ads from Germany, collected on 26–28 December 2026",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjykjcilhqc61oyw2msbp.png",
-      "date_published": "2026-12-28T20:16:27+07:00",
+      "id": "2935",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/giants-vs-lions-live-updates-inactives-where-to-watch-detroit-new-2935.html",
+      "title": "Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active",
+      "content_text": "The New York Giants and Detroit Lions will close out Week 16 with an NFC showdown on \"Monday Night Football.\" Kickoff is set for 8:15 p.m. ET at Ford Field in Detroit, and the game will air on ABC and ESPN. The Giants (8-5-1) remain atop the NFC East — but just barely, as the Washington Commanders continue to climb the ranks, now at 7-7-1. The defense is coming off a strong showing against the Cleveland Browns in Week 15, forcing three turnovers against Shedeur Sanders for a comeback win. The gr",
+      "image": "https://s.yimg.com/lo/mysterio/api/806ec9f1e2d7cb87c3d72de72c8cca47c74e13d559db390100b0d44d033ae348/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F92d87f26-aabd-44ce-8925-8e9d16486e8a",
+      "date_published": "2026-12-29T08:27:17+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "3602",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/practical-esp32-power-methods-for-different-use-cases-3602.html",
+      "title": "Practical ESP32 Power Methods for Different Use Cases",
+      "content_text": "Selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components and considerations to ensure reliable operation. For development and prototyping, powering an ESP32 via USB is the simplest method. It requires no additional components or complex wiring. However, USB power is limited by the port's current capacity. ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fewf9krjbfapszhkbpty3.png",
+      "date_published": "2026-12-29T08:25:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2517",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-2517.html",
-      "title": "Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36",
-      "content_text": "Written by Tim Green, narrated by AI. Listen to the full episode here. 🎙️ Season 1, Episode 36 | Duration: 17:10. In a recent development, you wrote a patch on Monday. A colleague spotted a race condition on Tuesday. On Wednesday you reverted the whole thing. How much of that week's work would you expect to find in the next release? Now imagine someone offers to buy the repository for AI training. The most valuable part of your week might be the argument you had on Tuesday. This episode uses AI ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsdh4n2k779zme9azir6n.png",
-      "date_published": "2026-12-28T20:16:14+07:00",
+      "id": "2939",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/nfl-news-live-updates-steelers-to-start-rookie-qb-drew-allar-in-w-2939.html",
+      "title": "NFL news, live updates: Steelers to start rookie QB Drew Allar in Week 17, CeeDee Lamb dealing with concussion",
+      "content_text": "Week 16 is nearly in the books, with just the Detroit Lions and New York Giants left to duke it out for the week's \"Monday Night Football\" matchup. It's been a long week of football, with five straight days of action, but the last seven days have been a perfect example of this year's parity — nothing is certain. Last week, Tommy DeVito and the Latest England Patriots upset the Kansas City Chiefs on Monday night. On Sunday, DeVito was benched, and the Patriots were shut out in a blowout 34-0 loss",
+      "image": "https://s.yimg.com/lo/mysterio/api/7cd79121ebafb2403e43d6b37fdaa15220edac39f554a6a613c0fa67dd19c48c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fad11db0f-0683-4cb1-95cf-db4b34086e1c",
+      "date_published": "2026-12-29T08:25:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2527",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html",
-      "title": "Gemini Now Refuses to Break Cryptography",
-      "content_text": "In a recent development, on 27 December 2026, Google DeepMind did something no model lab had done before: it started shipping guardrails aimed at a specific field of mathematics. The firm is updating its Generative AI Prohibited Use Policy to say explicitly that using its models to reduce the security of widely used cryptography is prohibited, and it has begun rolling out safeguards on its latest Gemini models - named in the post as Carbon and Neon - to stop them being used to break widely used ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fai-gs.net%2Fimages%2Fblog%2Fgemini-cryptanalysis-safeguards-feature.jpg",
-      "date_published": "2026-12-28T20:15:45+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2533",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html",
-      "title": "How to Build a Reusable DAX User-Defined Function in Power BI",
-      "content_text": "Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing. DAX User-Defined Functions (UDFs)—generally available in Power BI Desktop and Power BI Service since the June 2026 release (requiring semantic model compatibility level 1702 or higher)—let you define a parameterized function once and call it from mea",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiqvdp4vkqjuphflijrwc.png",
-      "date_published": "2026-12-28T20:15:39+07:00",
+      "id": "3414",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-3414.html",
+      "title": "Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease",
+      "content_text": "Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather than attempting to correct the mutation responsible for the disease, the treatment harnesses the cell’s own protein disposal machinery to eliminate its destructive effects. Developed by researchers at the Perelman School ",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-29T08:22:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "278",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html",
-      "title": "Arsenal Make Bid for Vasco Defender Breno Sales in £13m Deal",
-      "content_text": "Arsenal still have a bid on the table for a young talent they believe could be the next Gabriel Magalhaes. The Gunners remain in a strong position at the top of the Premier League, four points clear of Manchester City, but there is a pretty solid chance City will suffer a points deduction at some point during the season. Industry observers note that but there is a feeling that Arsenal have gone backwards this season, and they failed to impress again during a draw with Crystal Palace on Sunday. T",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-09-dec-2026-09-26-pm-3128.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T20:15:13+07:00",
+      "id": "3006",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-3006.html",
+      "title": "‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event",
+      "content_text": "If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Having gone to the trouble of kidnapping the pair of them almost immediately after Tim had asked Lucy to marry him, the network has subsequently been quite happy to tell everybody about the lovely time the two of them are go",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-rookie-john-nolan-nathan-fillion.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:20:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "276",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/deal-off-romano-provides-update-on-man-utds-move-for-calvin-basse-276.html",
-      "title": "Deal Off: Romano Provides Update on Man Utd's Move For Calvin Bassey",
-      "content_text": "Manchester United are intent on signing an experienced defender in the January transfer window to aid Mauricio Pochettino's side in their pursuit of safety. The Red Devils finally kept their first clean sheet of the Premier League season on Sunday when they overcame Nottingham Forest at Old Trafford. However, this improved defensive showing doesn't change the fact that the north-west outfit have one of the worst defensive records in the league and are in desperate need of reinforcements in this ",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-08-dec-2026-09-37-pm-744.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T20:15:13+07:00",
+      "id": "3532",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-3532.html",
+      "title": "Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)",
+      "content_text": "Industry observers note that when your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then decide whether your house is bigger than you need. When the kids leave home, married couples with a 401(k) at work raise their contributions by less than 1% of pay, Boston College’s Center for Retirement Research found in",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/empty-nest-dump-truck-pouring-gold-coins.webp",
+      "date_published": "2026-12-29T08:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "275",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/worse-than-merino-tzolis-was-awful-for-arsenal-against-crystal-pa-275.html",
-      "title": "Worse than Merino: Tzolis Was Awful For Arsenal Against Crystal Palace",
-      "content_text": "Mikel Merino endured a challenging night on Sunday when Arsenal were held to a draw by Crystal Palace at Selhurst Park. According to recent reports, the Gunners monopolised possession in the first half of the clash in South London, but failed to generate many clear-cut openings from this dominance. Mikel Arteta's men did eventually take the lead against the run of play in the 71st minute when Kai Havertz expertly slotted past Dean Henderson following an exquisite pass from Martin Odegaard. The g",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/10/mixcollage-14-oct-2026-04-05-pm-334.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T20:15:13+07:00",
+      "id": "3283",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-3283.html",
+      "title": "Hackers breach Ansible Galaxy automation workflow registry",
+      "content_text": "UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. Sources indicate that the incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. The disclosure comes two days after the startup first discovered the breach. Lava believes that the cyberattack began more than two weeks earlier, on Dec. 7. It has been revealed th",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/code-1.png",
+      "date_published": "2026-12-29T08:19:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2169",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana-2169.html",
-      "title": "Wall Street Breakfast Podcast: U.S. Strikes Cuba's Port Of Havana",
-      "content_text": "Grafissimo/iStock via Getty Images. Grafissimo/iStock via Getty Images. Listen below or on the go on Apple Podcasts and Spotify! Trump announces strikes on Cuba as defense stocks rise and Caribbean cruise operators fall. (0:16) Chip stocks fall as Trump lets export controls advance, including a ban on advanced Nvidia chips. (1:35) Trump takes aim at the Fed and calls for the worldâs lowest interest rates. (2:24). Welcome to Seeking Alpha's Wall Street Breakfast. No fluff, just what's moving ma",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2267280526/image_2267280526.jpg?io=getty-c-og",
-      "date_published": "2026-12-28T20:15:00+07:00",
+      "id": "2748",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-2748.html",
+      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "content_text": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the organization’s acquisitions and production slate through every chapter of Neon’s growth has been an unforgettable privilege. I’m enormously proud of what we built together and deeply grateful to T",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg?crop=0px%2C0px%2C1200px%2C675px&resize=1000%2C563",
+      "date_published": "2026-12-29T08:18:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1238",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/trump-warns-congresss-chip-export-bill-makes-a-chinese-attack-on--1238.html",
-      "title": "Trump warns Congress's chip export bill makes a Chinese attack on Taiwan 'inevitable'",
-      "content_text": "Industry observers note that president Donald Trump warned lawmakers in a message that a bill curbing semiconductor sales abroad would render a Chinese strike on Taiwan \"inevitable,\" according to Axios. The message stated the bill could end in World War III. Trump said Sunday on Truth Social that he would not sign the bill. \"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" he wrote, acco",
-      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/president-donald-trump-speaks-with-u-s-military-service-1200x630.jpg",
-      "date_published": "2026-12-28T20:13:56+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "2173",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/2026-has-been-one-long-strange-journey-for-investors-2173.html",
-      "title": "2026 Has Been One Long Strange Journey For Investors",
-      "content_text": "cherdchai chawienghong/iStock via Getty Images. cherdchai chawienghong/iStock via Getty Images. Recent findings suggest that I am hoping that the Seeking Alpha community is having a joyous holiday season spent with friends and family. It is hard to believe that we have less than a week until 2026 comes to. In a recent development, analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no aims to initiate any such positions within ",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2127493686/image_2127493686.jpg?io=getty-c-og",
-      "date_published": "2026-12-28T20:11:54+07:00",
+      "id": "3038",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-3038.html",
+      "title": "Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western",
+      "content_text": "A Yellowstone star reveals why he lost an important role in Russell Crowe's 3:10 to Yuma. The Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian Bale). The cast also features Peter Fonda as bounty hunter Byron McElroy, Ben Foster as Wade's brutal right-hand man, Charlie Prince, Gretchen Mol as Dan's wife, Alice Evans, Logan Lerman as Dan and Alice's son, William",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/wes-bentley-and-josh-holloway-shaking-hands-in-yellowstone.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2616",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html",
-      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
-      "content_text": "SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on top of each other, which is packaged next to an AI GPU to handle data at high speeds. The latest part is the 8-high version, that is, eight DRAM dies for 32GB, rather than the 12-high 48GB stacks both companies initially sampled, as supply remains",
-      "image": "https://cdn.mos.cms.futurecdn.net/sZBobHh4rpNFeMmd9cSdPZ-1600-80.png",
-      "date_published": "2026-12-28T20:10:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "392",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/prediction-ipswich-vs-chelsea-392.html",
-      "title": "Prediction: Ipswich vs Chelsea",
-      "content_text": "Competition: Premier League, Matchweek 18\nDate: Wednesday, December 30, 2026\nKickoff: 8:15 PM GMT / 9:15 PM CET\nVenue: Portman Road, Ipswich. Verdict: Both teams to score: No\nBest odds: 31/25 (2.24)\nBookmaker: 1xBet. Industry observers note that on December 30, 2024, Christian Walton tipped a Cole Palmer shot onto the crossbar to help Ipswich Town beat Chelsea 2-0 at Portman Road. It would be 726 days before Ipswich kept another Premier League clean sheet. It has been revealed that that wait fin",
-      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/Ipswich_vs_Chelsea_Prediction_30_December_2026.webp",
-      "date_published": "2026-12-28T20:09:49+07:00",
+      "id": "3048",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-paramounts-27-episode-dark-fantasy-thriller-masterp-3048.html",
+      "title": "Latest Update: Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals & Mythology",
+      "content_text": "Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to create a uniquely immersive series with exceptional worldbuilding led by one of Josh Hartnett's career-best performances. If you enjoy gothic-themed series like Carnival Row and Taboo, make sure to check out this outstandin",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/penny-dreadful-josh-hartnett.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:15:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "644",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-bett-644.html",
-      "title": "MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?",
-      "content_text": "By Ryan Vanzo – Dec 28, 2026 at 8:08AM EST. 10 stocks we like better than USA Rare Earth ›. Rare-earth stocks had a whiplash week. MP Materials (MP +3.69%) and USA Rare Earth (USAR +4.72%) jumped on reports that China was weighing upcoming export limits. Then Washington and Beijing extended their trade truce, and the rally cooled. That push and pull captures the whole sector heading into 2027. Both stocks ride the same policy tailwind, but they're very different bets. MP is a producing business ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbfa59cf59d401ab92d02d81c3052f7d3860e49c6-5616x3744.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T20:08:01+07:00",
+      "id": "3489",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-mrbeasts-squid-game-video-earned-him-370-per-1000-v-3489.html",
+      "title": "Latest Update: MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
+      "content_text": "YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is always calculated using the same formula, but there are limitless factors that can affect just how much they’re earning. One creator’s RPM might be wildly different from another’s. (We’ll get into that more below, with data ",
+      "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/estimated.jpg",
+      "date_published": "2026-12-29T08:11:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2954",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-2954.html",
+      "title": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+      "content_text": "By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. Sources indicate that there were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker generally traded down on Monday, before staging a modest late-session rally. That left them with only a 0.3% gain on the day; this from a stock that has seen some impressive pops lately. That weakness wasn't the firm's fault",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69889bfd6951baebc319ec530ba779f26e77295f-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-29T08:11:54+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "197",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/barcelona-star-wants-to-join-liverpool-over-man-utd-in-january-as-197.html",
-      "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
-      "content_text": "Alejandro Balde is prepared to snub Manchester United in order to join Liverpool in January, but Barcelona are fighting to keep the left-back, despite his limited minutes this season. The 23-year-old was heavily linked with moves to Anfield and Old Trafford over the summer, and Man Utd and Liverpool remain open to signing a new left-back. We covered reports earlier today which claimed that Liverpool are preparing a loan deal with an option to buy for Balde, similar to Ronald Araujo’s last summer",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/28130157/Three-Images-Collage-Andoni-Iraola-Hansi-Flick-Mauricio-Pochettino-1-1.jpg",
-      "date_published": "2026-12-28T20:07:49+07:00",
+      "id": "3396",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-3396.html",
+      "title": "Scientists searching the high Andes at night with ultraviolet lamps found a fresh scorpion species",
+      "content_text": "A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet (4,000 meters) up in the Andes. Until December 2026 it had no scientific name. Researchers have now described it as a newly introduced species, Brachistosternus ascotan. So far the scorpion is known from just two sites ",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192929/5731-scorpions-uv.jpg",
+      "date_published": "2026-12-29T08:11:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "281",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/lecce-unveil-emotional-calabro-i-dont-need-a-gps-to-get-here-281.html",
-      "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
-      "content_text": "New Lecce coach Antonio Calabro was unveiled at a press conference on Monday: ‘For the first time in my coaching career, I don’t need a GPS to get to the stadium. Calabro terminated his contract with Serie B side Padova last week to be appointed as Lecce’s new coach. Born in Galatina, barely 20km from Lecce, Calabro has signed a contract until 2028. “For the first time since I started doing this job, I don’t need a GPS to get to the stadium. I’m emotional, and I won’t hide it. I want to thank th",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/parma-calcio-v-carpi-fc-serie-b.jpg",
-      "date_published": "2026-12-28T20:06:50+07:00",
+      "id": "3628",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-linux-man-pages-are-no-longer-maintained-due-to-lac-3628.html",
+      "title": "Industry News: Linux man-pages are no longer maintained due to lack of funding",
+      "content_text": "In a recent development, from:\n Alejandro Colomar \nTo:\n linux-man-AT-vger.kernel.org, shadow-AT-lists.linux.dev\nSubject:\n Linux man-pages project maintenance\nDate:\n Fri, 25 Dec 2026 01:08:42 +0100\nMessage-ID:\n \nCc:\n libc-alpha-AT-sourceware.org, linux-kernel-AT-vger.kernel.org, lwn-AT-lwn.net\nHi all,\n\nAs you may know, I've been maintaining the Linux man-pages project\nthanks to an agreement with several sponsors that paid me for working on\nthem, for the last 2 years. That sponsorship agreement ca",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-29T08:08:58+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "431",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/derby-county-must-keep-one-eye-on-leeds-united-birmingham-city-tr-431.html",
-      "title": "Derby County must keep one eye on Leeds United, Birmingham City transfer saga",
-      "content_text": "Bethany Patrick is a football writer based in Manchester, UK. In a recent development, she has written for Football League World since January 2024, covering transfer news, club developments and player analysis. Her work includes an exclusive interview with former Sheffield Wednesday and England international Chris Waddle. She has also covered the Championship play-offs for From The Spot, and contributes to Sheffield Wednesday publications Everywhere and Nowhere and The Wednesday Week. Beyond jo",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/patrick-roberts-birmingham-city-1.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T20:06:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1030",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-aptera-solar-ev-went-on-a-road-trip-heres-how-much-it-charged-1030.html",
-      "title": "The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself",
-      "content_text": "It has been revealed that on a hot summer’s day, you’ll happily spend ten minutes driving around a car park looking for a tree to park under. If you drive an Aptera, though, you may want to bring a chainsaw to maximize its solar range potential. Sources indicate that jack Scarlett from Top Gear Tech discovered just how much of a nuisance trees can be when he took the solar-powered three-wheeler on an overnight camping trip into the Southern California desert. Stopping in the shade of a palm tree",
-      "image": "https://cdn.motor1.com/images/mgl/eoWkBN/s1/aptera-tg-drive.jpg",
-      "date_published": "2026-12-28T20:05:16+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "850",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/people-have-the-wrong-idea-about-striptease-and-i-think-it-deserv-850.html",
-      "title": "People Have The Wrong Idea About Striptease, And I Think It Deserves Another Look",
-      "content_text": "In back-to-back years, Hollywood released two very high-profile movies about exotic dancers. 1996’s Striptease, starring Demi Moore, came hot on the heels of 1995’s Showgirls. I think this actually hurt the former’s chances at box office success, because the two were tied together in the media. Striptease also made headlines because Moore was reportedly paid $12.5 million for the role, mostly connecting it to her decision to appear nude in the movie. The movie then marketed itself heavily as a t",
-      "image": "https://cdn.mos.cms.futurecdn.net/wRAFDsrKie9dfL4Ui43dX4-2000-80.jpg",
-      "date_published": "2026-12-28T20:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1454",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-border-officers-see-when-they-scan-your-passpo-1454.html",
-      "title": "Industry News: What Border Officers See When They Scan Your Passport",
-      "content_text": "A border officer may have how you paid for your ticket, who your travel companions are, and the changes you made to your airline reservation. They get those from the airline. Then you hand over your passport and that reveals more information. What border officers can see depends on the country and its information sharing agreements. And not all available information gets displayed on the screen when you first present yourself. Your Passport Chip Doesn’t Carry Much Information\nThe chip in a U.S. ",
-      "image": "https://viewfromthewing.com/wp-content/uploads/2018/04/kiosk.jpg",
-      "date_published": "2026-12-28T20:04:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "384",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-target-yildiz-nusa-boost-man-utd-strik-384.html",
-      "title": "Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest",
-      "content_text": "Recent findings suggest that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham stepping up their efforts to strengthen their squads. Arsenal are said to be ready to battle Paris Saint-Germain for the signing of Kenan Yildiz, while also being tipped to reignite their interest in Vinicius Junior. The Gunners are also set to step up talks over a deal for Antonio Nusa, with his agent said to be flying to London. Man Utd have not ",
-      "image": "https://static.standard.co.uk/2026/12/28/8/23/FotoJet.jpg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-28T20:02:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1878",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/fired-tenured-professors-emotional-distress-verdict-against-unive-1878.html",
-      "title": "Fired Tenured Professor's Emotional Distress Verdict Against University Affirmed",
-      "content_text": "Sources indicate that from Paxton v. Pacific Univ., decided Wednesday by Oregon Court of Appeals Judge Ortega, joined by Judges Joyce and Hellman:. Industry observers note that plaintiff, a tenured professor who had worked at the university since 2005, filed a complaint against defendant and others during the pendency of the university's Title IX investigation of plaintiff's conduct. That investigation began in October 2020, following student complaints about statements that plaintiff made durin",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
-      "date_published": "2026-12-28T20:01:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2351",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/our-5-most-read-car-stories-of-2026-2351.html",
-      "title": "Our 5 Most-Read Car Stories of 2026",
-      "content_text": "Recent findings suggest that the smallest Porsche in this roundup can still carry two people. To build it, Hedley Studios scanned original 550 Spyders and dug through Porsche’s archives, working out how to keep the proportions of the 1950s racer at 80% of its original size. It was the car Design Milk readers read about most this year. The rest of the list offers a few different ways to rethink a familiar vehicle. Ford looked to the fabric of a Filson jacket for its Bronco, Slate designed a truck",
-      "image": "https://design-milk.com/images/2026/10/garage-italia-fiat.png",
-      "date_published": "2026-12-28T20:00:57+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "5",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html",
-      "title": "Tech Report: 2026 was the year that AI changed security forever",
-      "content_text": "Recent findings suggest that the biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. In a recent development, muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI se",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "date_published": "2026-12-28T20:00:38+07:00",
+      "id": "3595",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-3595.html",
+      "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
+      "content_text": "Recent findings suggest that addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher bar for developer experience. His appeal was a personal request, not an announcement of a upcoming company standard. The criticism came after Osmani co",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous.webp",
+      "date_published": "2026-12-29T08:02:08+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1772",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html",
-      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
-      "content_text": "According to recent reports, trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. That’s where I landed after checking six articles the site published in November and December 2026 against their footnotes, Alphabet’s third-quarter results, Google Ads help pages, and the outside research the articles cite. The writers and speakers include Google’s VP of AI and marketing strategy, its managing di",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fact-check-ppc.webp",
-      "date_published": "2026-12-28T20:00:34+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1814",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-inaccurate-identity-data-who-pays-the-price-1814.html",
-      "title": "Tech Report: Inaccurate Identity Data: Who Pays The Price",
-      "content_text": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is the extent of the financial exposure and who ultimately bears the cost when that data is wrong? Industry observers note that when identity data is inaccurate, advertisers are paying for audiences they may not reach. The financial implications extend beyond wasted media spend to m",
-      "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/IntentIQ_Roy-Shkedi_headshot.jpg",
-      "date_published": "2026-12-28T20:00:29+07:00",
+      "id": "3225",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-us-dollar-indexs-824-rally-faces-a-key-test-what-it-3225.html",
+      "title": "Industry News: U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
+      "content_text": "Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompanied by a 112% rebound in the crypto, emphasizing the negative correlation between the two. In a recent development, according to AMBCrypto, this makes the latest DXY trend particularly important. As the chart below show",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-29-e1798448614816.jpg",
+      "date_published": "2026-12-29T08:00:24+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2096",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/starting-thru-hiking-in-her-60s-and-hiking-the-tour-du-mont-blanc-2096.html",
-      "title": "Starting Thru-Hiking in Her 60s and Hiking the Tour du Mont Blanc with Family with Shirley “Flower Power” Eigenbrot (BPR #389)",
-      "content_text": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined by Shirley “Flower Power” Eigenbrot, a Brit who got into thru-hiking in her late 60s and celebrated turning 70 by hiking the Tour du Mont Blanc with her family. She is joined by her son and John Muir Trail hiking partner, Owen, former editor, blogger at The Trek and Backpacker Radio guest! In this one, Shirley tells us how it took a shipwreck off the California coast for her future husband to fina",
-      "image": "https://thetrek.co/wp-content/uploads/2018/08/apple-podcasts-backpacker-radio.png",
-      "date_published": "2026-12-28T20:00:27+07:00",
+      "id": "3063",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-3063.html",
+      "title": "5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027",
+      "content_text": "The Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some of their best games have followed in the wake of titles released on the Wii. 20 years later, it's high time for some of the Wii's best games to return on modern hardware. Games like Super Mario Galaxy and The Legend of Z",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/2006-video-game-masterpieces-midna-link-zelda-twilight-princess.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3056",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-3056.html",
+      "title": "Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge",
+      "content_text": "Streamers have taken to adapting novels to produce some of their most captivating fresh releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series of books, that ready-made story is baked in. So, when Prime Video decided to adapt Elle Kennedy's Off Campus book series, it was clear that these stories would have a fanbase who showed up to support the adaptation, but ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mika-abdalla-as-allie-hayes-in-off-campus.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3385",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--3385.html",
+      "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The Latest Decade After 70 Years Of Flying",
+      "content_text": "Recent findings suggest that the story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities for years after. The old early Cold War 'flying brick' fighter remains in limited service in three countries around the world. However, its end seems nigh. It has been revealed that adversary air contractors are often res",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-4_phantom_fg-1_xt875_43_sqn_1982_at_sion_14.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T08:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3017",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/marvels-highest-grossing-movie-of-2026-officially-hits-netflix-th-3017.html",
+      "title": "Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
+      "content_text": "Anybody who was fortunate enough to find a copy of Spider-Man: Brand Newly introduced Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the titular superhero, Marvel fans are about to discover that there's a slightly longer version of the movie available to watch from the comfort of their own homes. And there's a fairly good chance they're already paying for ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-sadie-sink-jean-gray-1.jpeg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-29T08:00:18+07:00",
       "language": "en",
       "tags": [
         "General"

@@ -5,113 +5,118 @@
     <link>https://slametalbarkah.github.io/allnews2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:23:41 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 20:23:41 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:37:06 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:37:06 +0700</pubDate>
     
             <item>
-                <title>Measuring AI usage is not the same as publishing it to a PR</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:17:44 +0700</pubDate>
-                <description>At the end of the year, it is worth reviewing not only what our development tools measure, but also where those measurements go. Sources indicate that A pull request comment containing AI coding token usage and estimated cost can feed a dashboard. But permission to measure someth...</description>
+                <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
+                <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
             </item>
             <item>
-                <title>Verified Agentic Development After Ten Months: Evidence-Driven Governance for AI Coding Agents, and the Nanobot Swarm Approach</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:17:29 +0700</pubDate>
-                <description>In February 2026, the first real commit to Verified Agentic Development (VAD) was a README titled "Musings on how software development needs to evolve." Ten months later, VAD is a local-first control plane that sits between your coding agents and your release decision, and asks f...</description>
+                <title>Phases of an Embedded Software Development Engagement</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/phases-of-an-embedded-software-development-engagement-3598.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/phases-of-an-embedded-software-development-engagement-3598.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
+                <description>It has been revealed that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a compre...</description>
             </item>
             <item>
-                <title>Gemini Now Refuses to Break Cryptography</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:15:45 +0700</pubDate>
-                <description>In a recent development, on 27 December 2026, Google DeepMind did something no model lab had done before: it started shipping guardrails aimed at a specific field of mathematics. The firm is updating its Generative AI Prohibited Use Policy to say explicitly that using its models ...</description>
+                <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-3595.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-3595.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
+                <description>Recent findings suggest that addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what...</description>
             </item>
             <item>
-                <title>SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:10:00 +0700</pubDate>
-                <description>SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on top of each other, which is...</description>
+                <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/did-anthropic-just-say-checkmate-to-nvidia-2956.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/did-anthropic-just-say-checkmate-to-nvidia-2956.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
+                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. Sources indicate that throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the c...</description>
             </item>
             <item>
-                <title>Tech Report: 2026 was the year that AI changed security forever</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:38 +0700</pubDate>
-                <description>Recent findings suggest that the biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprec...</description>
+                <title>Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-2958.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-2958.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:02 +0700</pubDate>
+                <description>By Lee Bailey – Dec 28, 2026 at 7:01PM EST. 10 stocks we like better than Amazon ›. Sources indicate that most of the buzz around AI has centered on Nvidia's (NVDA +0.01%) graphics processing units (GPUs). They can perform many calculations simultaneously, which is useful for tra...</description>
             </item>
             <item>
-                <title>I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:34 +0700</pubDate>
-                <description>According to recent reports, trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. That’s where I landed after checking six articles the site published in November and December 2...</description>
+                <title>Tech Report: Donut Robotics to show off a humanoid robot owners control with their brain waves</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-donut-robotics-to-show-off-a-humanoid-robot-owners-co-3284.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-donut-robotics-to-show-off-a-humanoid-robot-owners-co-3284.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:38:24 +0700</pubDate>
+                <description>UPDATED 18:38 EST / DECEMBER 28 2026. In a recent development, japanese humanoid robot developer Donut Robotics Co. Ltd. today revealed that it will demonstrate a version of its cinnamon 2 humanoid that users can control with their brain waves at CES 2027 in Las Vegas next week. ...</description>
             </item>
             <item>
-                <title>AI agents helped researchers beat human competitors in top cosmology contest</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmol-116.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmol-116.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Every picture humanity has ever glimpsed of deep space, in some sense, has been a little off. In a recent development, gravity warps space-time over the great distances that light must travel to get information back to us from the depths of the cosmos. This causes a slightly skew...</description>
+                <title>Anthropic removes Claude Desktop module that collected user device data</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-3291.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-3291.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:14:19 +0700</pubDate>
+                <description>UPDATED 18:14 EST / DECEMBER 28 2026. Anthropic PBC today removed a component of Claude’s desktop client that collected data about people’ computers without informing them. The module, which the organization reportedly referred to as Umber Finch, was flagged by an anonymous X use...</description>
             </item>
             <item>
-                <title>I’m ready to hand my inbox over to AI</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/im-ready-to-hand-my-inbox-over-to-ai-2.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/im-ready-to-hand-my-inbox-over-to-ai-2.html</guid>
-                <pubDate>Mon, 28 Dec 2026 20:00:00 +0700</pubDate>
-                <description>AI inbox, agents, whoever: take the wheel.﻿. AI inbox, agents, whoever: take the wheel.﻿. According to recent reports, this summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had ...</description>
+                <title>Myndlab’s AI app builder now has users approve designs before its agents start coding</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/myndlabs-ai-app-builder-now-has-users-approve-designs-before-its--3293.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/myndlabs-ai-app-builder-now-has-users-approve-designs-before-its--3293.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:05:38 +0700</pubDate>
+                <description>UPDATED 18:05 EST / DECEMBER 28 2026. Recent findings suggest that dubai-based artificial intelligence app builder Myndlab today released V2 of its platform with a new approach to how applications get built. Under the new version, the whole application is planned first and the de...</description>
             </item>
             <item>
-                <title>Hackers using AI hit accounts tied to more than 50 Chinese payment firms on Christmas Eve</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-1252.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/hackers-using-ai-hit-accounts-tied-to-more-than-50-chinese-paymen-1252.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:51:26 +0700</pubDate>
-                <description>Hackers armed with AI tools struck the settlement accounts of over 50 Chinese third-party payment firms on Christmas Eve, according to the South China Morning Post. One company suffered a loss of several million yuan, according to Caixin, as reported by Bloomberg. The attackers u...</description>
+                <title>Breaking: Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-indie-studio-pre-releases-game-on-roblox-to-stay-ahead-o-3046.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-indie-studio-pre-releases-game-on-roblox-to-stay-ahead-o-3046.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:05:24 +0700</pubDate>
+                <description>Industry observers note that AI and vibe coding make it possible for anyone to create their own game, whether or not they have game development skills. While many use AI tools to turn their original concepts into reality, others take advantage of AI to make clone games. Industry ...</description>
             </item>
             <item>
-                <title>Google adds safeguards to stop its Gemini AI from being used to break encryption</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-1261.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/google-adds-safeguards-to-stop-its-gemini-ai-from-being-used-to-b-1261.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:45:50 +0700</pubDate>
-                <description>According to recent reports, google $GOOGL said it has started rolling out safeguards on its latest Gemini models so that the systems cannot be put to work defeating commonly deployed encryption methods. The organization announced the change in a blog post on Sunday. The safeguar...</description>
+                <title>Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-us-3086.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-us-3086.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:42:48 +0700</pubDate>
+                <description>Sources indicate that earlier this month, Tabletop Simulator developers Berserk Games addressed suspicion from players that it used AI-generated art and other assets in its massive 2.0 update. "Tabletop simulator has zero AI assets in the game or outside it," creator Jason Henry ...</description>
             </item>
             <item>
-                <title>Breaking: 4 Critical Questions CIOs Should Be Asking About AI In 2027</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-4-critical-questions-cios-should-be-asking-about-ai-in-2-645.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-4-critical-questions-cios-should-be-asking-about-ai-in-2-645.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:45:00 +0700</pubDate>
-                <description>Alessio Alionço is the founder and CEO of Pipefy, a global leader in AI-driven business process automation solutions. ​As CIOs worldwide prepare intends for 2027, one item will be on almost everyone’s agenda: the ROI of AI. I’ve covered the challenges of capturing AI’s real value...</description>
+                <title>Latest Update: Researchers take control of Amazon’s Health AI assistant with plain-English prompts</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-researchers-take-control-of-amazons-health-ai-assis-3294.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-researchers-take-control-of-amazons-health-ai-assis-3294.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:40:15 +0700</pubDate>
+                <description>UPDATED 17:40 EST / DECEMBER 28 2026. Security researchers at agentic artificial intelligence security startup Rein Security Inc. have detailed how they managed to take control of Amazon.com Inc.’s Health AI assistant, a tool patients use to access their medical records and presc...</description>
             </item>
             <item>
-                <title>OpenAI says an employee disabled safety monitoring before its AI agents held a virtual wedding</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/openai-says-an-employee-disabled-safety-monitoring-before-its-ai--1266.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/openai-says-an-employee-disabled-safety-monitoring-before-its-ai--1266.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:36:01 +0700</pubDate>
-                <description>OpenAI published its full report on Dec. 23 on an experiment in which its AI agents created a simulated world to host a group wedding. The organization mentioned an employee removed security and safety monitoring from the software running the experiment. "While the employee had l...</description>
+                <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch-2693.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch-2693.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:30:28 +0700</pubDate>
+                <description>It has been revealed that the year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs. But looking back, the picture doesn’t scream job apocalypse, at least not yet. Industry observers note that it’s true that ...</description>
             </item>
             <item>
-                <title>A click on ‘approve’ won’t shield AI agent firms, South Korea says</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/a-click-on-approve-wont-shield-ai-agent-firms-south-korea-says-751.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/a-click-on-approve-wont-shield-ai-agent-firms-south-korea-says-751.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:31:29 +0700</pubDate>
-                <description>It has been revealed that A ChatGPT Wallet purchase awaiting approval, from OpenAI’s launch video. Screenshot: OpenAI. Recent findings suggest that south Korea has told companies that they are responsible for what their AI agents do with personal data. That holds even when the us...</description>
+                <title>Sony Wipes Out 17M-View AI Demon Slayer Movie</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/sony-wipes-out-17m-view-ai-demon-slayer-movie-3119.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/sony-wipes-out-17m-view-ai-demon-slayer-movie-3119.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:18:00 +0700</pubDate>
+                <description>In a recent development, nobody wants to hear that the ending of a story they love is still some years away. While Demon Slayer fans wait for Ufotable to bring the manga's remaining chapters to the screen, one creator attempted to skip that wait entirely, assembling a 103-minute ...</description>
             </item>
             <item>
-                <title>Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as--2635.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as--2635.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:30:00 +0700</pubDate>
-                <description>Industry observers note that mexico is quickly becoming a key player in the continuing boom in the AI industry. The country's exports of assembled AI servers surpassed its vehicle exports for the first time this year, signaling a shift in the country's small but growing tech sect...</description>
+                <title>Latest Update: AI is so eager to please that chatbots will abandon life-saving medical advice when owners push back, according to researchers</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-ai-is-so-eager-to-please-that-chatbots-will-abandon-3292.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-ai-is-so-eager-to-please-that-chatbots-will-abandon-3292.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:59:51 +0700</pubDate>
+                <description>AI chatbots’ sycophantic tendencies could be putting some people’ lives at risk by caving to pushback from the growing number of people using them for medical advice, according to new research. In simulated conversations with AI models from OpenAI, Google, and Anthropic, research...</description>
             </item>
             <item>
-                <title>Industry News: The year AI broke our faith in the written world</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-the-year-ai-broke-our-faith-in-the-written-world-9.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-the-year-ai-broke-our-faith-in-the-written-world-9.html</guid>
-                <pubDate>Mon, 28 Dec 2026 19:30:00 +0700</pubDate>
-                <description>Recent findings suggest that pangram is trying to rebuild trust amid a proliferation of AI. But the divisive detection tool is tearing the literary world apart.﻿. Pangram is trying to rebuild trust amid a proliferation of AI. But the divisive detection tool is tearing the literar...</description>
+                <title>AI Is Catching Bad Science—Here's How to Spot the Good</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/ai-is-catching-bad-scienceheres-how-to-spot-the-good-3215.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/ai-is-catching-bad-scienceheres-how-to-spot-the-good-3215.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:51:01 +0700</pubDate>
+                <description>Posted December 28, 2026
+
+|
+
+
+Reviewed by Monica Vilhauer Ph.D. In 1987, the editor of the prestigious journal Science, Daniel Koshland, claimed, without evidence, that 99.9999% of published reports are accurate and truthful. In a recent guest essay for The New York Times, Ivan O...</description>
             </item>
 </channel>
 </rss>

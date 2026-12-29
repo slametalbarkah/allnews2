@@ -3,221 +3,227 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnews2/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnews2/"/>
-  <updated>2026-12-28T13:23:44Z</updated>
+  <updated>2026-12-29T01:37:11Z</updated>
   <id>https://slametalbarkah.github.io/allnews2/</id>
   <entry>
-    <title>Practical Vulnerability Patterns for TCS HackQuest Round 2 &amp; Secure Coding</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/practical-vulnerability-patterns-for-tcs-hackquest-round-2-secure-2493.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/practical-vulnerability-patterns-for-tcs-hackquest-round-2-secure-2493.html</id>
-    <updated>2026-12-28T13:21:28Z</updated>
-    <summary>Preparing for TCS HackQuest Season 11 Round 2? Instead of memorising dozens of cybersecurity tools, focus on understanding how vulnerabilities work, how to investigate them, and how developers can fix them. A suspicious network packet, an invisible Unicode character, or a QR code...</summary>
+    <title>Tech Report: The 5 Most Advanced Military Drones In Service Today</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-the-5-most-advanced-military-drones-in-service-today-3378.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-the-5-most-advanced-military-drones-in-service-today-3378.html</id>
+    <updated>2026-12-29T01:33:57Z</updated>
+    <summary>Industry observers note that uncrewed Aircraft, or drones, have been steadily growing larger and more capable for decades. Today, there is a wide range of Unmanned Combat Air Vehicles, (UCAVs) that range in size and complexity to accomplish a long list of missions for militaries ...</summary>
   </entry>
   <entry>
-    <title>Measuring AI usage is not the same as publishing it to a PR</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/measuring-ai-usage-is-not-the-same-as-publishing-it-to-a-pr-2495.html</id>
-    <updated>2026-12-28T13:21:28Z</updated>
-    <summary>At the end of the year, it is worth reviewing not only what our development tools measure, but also where those measurements go. Sources indicate that A pull request comment containing AI coding token usage and estimated cost can feed a dashboard. But permission to measure someth...</summary>
+    <title>12-Episode 'Band Of Brothers But Better' Series Now On Netflix Deserves Its Masterpiece Status</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/12-episode-band-of-brothers-but-better-series-now-on-netflix-dese-3028.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/12-episode-band-of-brothers-but-better-series-now-on-netflix-dese-3028.html</id>
+    <updated>2026-12-29T01:30:43Z</updated>
+    <summary>Recent findings suggest that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psycho...</summary>
   </entry>
   <entry>
-    <title>Verified Agentic Development After Ten Months: Evidence-Driven Governance for AI Coding Agents, and the Nanobot Swarm Approach</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/verified-agentic-development-after-ten-months-evidence-driven-gov-2500.html</id>
-    <updated>2026-12-28T13:21:28Z</updated>
-    <summary>In February 2026, the first real commit to Verified Agentic Development (VAD) was a README titled "Musings on how software development needs to evolve." Ten months later, VAD is a local-first control plane that sits between your coding agents and your release decision, and asks f...</summary>
+    <title>5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/5-best-new-apple-tv-series-to-binge-watch-this-week-dec-28jan-1-3022.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/5-best-new-apple-tv-series-to-binge-watch-this-week-dec-28jan-1-3022.html</id>
+    <updated>2026-12-29T01:30:42Z</updated>
+    <summary>According to recent reports, the 5 best Apple TV indicates to binge-watch this week, December 28, 2026–January 1, 2027, include two gripping crime thrillers and a hit sports comedy. Apple TV has delivered a fantastic slate of fresh releases this year, including hit new series lik...</summary>
   </entry>
   <entry>
-    <title>A merged pull request is not a local completion record</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/a-merged-pull-request-is-not-a-local-completion-record-2509.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/a-merged-pull-request-is-not-a-local-completion-record-2509.html</id>
-    <updated>2026-12-28T13:21:29Z</updated>
-    <summary>Merge a pull request in the GitHub browser and close the tab. The code is now on the target branch. According to recent reports, but a coding-agent workflow may still have some local housekeeping to do: collecting usage from session logs, recording the end of the task, or prepari...</summary>
+    <title>A maintainer asked what evidence I had that my change was better. I had none</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--3588.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--3588.html</id>
+    <updated>2026-12-29T01:34:59Z</updated>
+    <summary>In a recent development, in August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that retur...</summary>
   </entry>
   <entry>
-    <title>I matched 675 "identical" cars on two German sites. My first answer was wrong</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/i-matched-675-identical-cars-on-two-german-sites-my-first-answer--2512.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/i-matched-675-identical-cars-on-two-german-sites-my-first-answer--2512.html</id>
-    <updated>2026-12-28T13:21:30Z</updated>
-    <summary>Industry observers note that I wanted to know which German car site is cheaper. So I took ads for the same cars from two of them, mobile.de and AutoScout24, and compared the prices. Industry observers note that first result: 22% of the "same" cars had different prices. One Volksw...</summary>
+    <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3586.html</id>
+    <updated>2026-12-29T01:34:59Z</updated>
+    <summary>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</summary>
   </entry>
   <entry>
-    <title>Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-2517.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-2517.html</id>
-    <updated>2026-12-28T13:21:30Z</updated>
-    <summary>Written by Tim Green, narrated by AI. Listen to the full episode here. 🎙️ Season 1, Episode 36 | Duration: 17:10. In a recent development, you wrote a patch on Monday. A colleague spotted a race condition on Tuesday. On Wednesday you reverted the whole thing. How much of that wee...</summary>
+    <title>Quebec Winter Carnival for Less – Go the First Weekend and Stay Outside Downtown</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/quebec-winter-carnival-for-less-go-the-first-weekend-and-stay-out-3531.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/quebec-winter-carnival-for-less-go-the-first-weekend-and-stay-out-3531.html</id>
+    <updated>2026-12-29T01:34:40Z</updated>
+    <summary>In a recent development, for the Quebec Winter Carnival, book a room outside downtown, since hotels on Quebec City’s west side average about a third less in February. Go the first weekend for a night parade and the ice canoe race, both free. Each of you 13 or older needs the Effi...</summary>
   </entry>
   <entry>
-    <title>Gemini Now Refuses to Break Cryptography</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/gemini-now-refuses-to-break-cryptography-2527.html</id>
-    <updated>2026-12-28T13:21:31Z</updated>
-    <summary>In a recent development, on 27 December 2026, Google DeepMind did something no model lab had done before: it started shipping guardrails aimed at a specific field of mathematics. The firm is updating its Generative AI Prohibited Use Policy to say explicitly that using its models ...</summary>
+    <title>How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-3593.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-3593.html</id>
+    <updated>2026-12-29T01:35:00Z</updated>
+    <summary>Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exp...</summary>
   </entry>
   <entry>
-    <title>How to Build a Reusable DAX User-Defined Function in Power BI</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/how-to-build-a-reusable-dax-user-defined-function-in-power-bi-2533.html</id>
-    <updated>2026-12-28T13:21:31Z</updated>
-    <summary>Recent findings suggest that copying the same business rule into a dozen DAX measures is one of the fastest ways to introduce drift: change a tax rate, margin formula, or rounding rule in one measure, miss another, and two visuals start disagreeing. DAX User-Defined Functions (UD...</summary>
+    <title>Industry News: Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-fixing-youdao-dictionary-wordbook-encoding-gb18030u-3597.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-fixing-youdao-dictionary-wordbook-encoding-gb18030u-3597.html</id>
+    <updated>2026-12-29T01:35:00Z</updated>
+    <summary>If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency ...</summary>
   </entry>
   <entry>
-    <title>Arsenal Make Bid for Vasco Defender Breno Sales in £13m Deal</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/arsenal-make-bid-for-vasco-defender-breno-sales-in-13m-deal-278.html</id>
-    <updated>2026-12-28T13:15:18Z</updated>
-    <summary>Arsenal still have a bid on the table for a young talent they believe could be the next Gabriel Magalhaes. The Gunners remain in a strong position at the top of the Premier League, four points clear of Manchester City, but there is a pretty solid chance City will suffer a points ...</summary>
+    <title>Phases of an Embedded Software Development Engagement</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/phases-of-an-embedded-software-development-engagement-3598.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/phases-of-an-embedded-software-development-engagement-3598.html</id>
+    <updated>2026-12-29T01:35:00Z</updated>
+    <summary>It has been revealed that managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. The first phase begins with a compre...</summary>
   </entry>
   <entry>
-    <title>Deal Off: Romano Provides Update on Man Utd's Move For Calvin Bassey</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/deal-off-romano-provides-update-on-man-utds-move-for-calvin-basse-276.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/deal-off-romano-provides-update-on-man-utds-move-for-calvin-basse-276.html</id>
-    <updated>2026-12-28T13:15:18Z</updated>
-    <summary>Manchester United are intent on signing an experienced defender in the January transfer window to aid Mauricio Pochettino's side in their pursuit of safety. The Red Devils finally kept their first clean sheet of the Premier League season on Sunday when they overcame Nottingham Fo...</summary>
+    <title>Bill Gates has a upcoming $10B nonprofit with more leeway than the Gates Foundation</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/bill-gates-has-a-upcoming-10b-nonprofit-with-more-leeway-than-the-3263.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/bill-gates-has-a-upcoming-10b-nonprofit-with-more-leeway-than-the-3263.html</id>
+    <updated>2026-12-29T01:31:18Z</updated>
+    <summary>by Todd Bishop on Dec 28, 2026 at 5:28 pmDecember 28, 2026 at 5:28 pm. Bill Gates put $10.2 billion last year into a latest, little-noticed nonprofit with more freedom than the Gates Foundation to lobby on behalf of the causes he cares about. Recent findings suggest that the New ...</summary>
   </entry>
   <entry>
-    <title>Worse than Merino: Tzolis Was Awful For Arsenal Against Crystal Palace</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/worse-than-merino-tzolis-was-awful-for-arsenal-against-crystal-pa-275.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/worse-than-merino-tzolis-was-awful-for-arsenal-against-crystal-pa-275.html</id>
-    <updated>2026-12-28T13:15:18Z</updated>
-    <summary>Mikel Merino endured a challenging night on Sunday when Arsenal were held to a draw by Crystal Palace at Selhurst Park. According to recent reports, the Gunners monopolised possession in the first half of the clash in South London, but failed to generate many clear-cut openings f...</summary>
+    <title>Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/giants-vs-lions-live-updates-inactives-where-to-watch-detroit-new-2935.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/giants-vs-lions-live-updates-inactives-where-to-watch-detroit-new-2935.html</id>
+    <updated>2026-12-29T01:30:29Z</updated>
+    <summary>The New York Giants and Detroit Lions will close out Week 16 with an NFC showdown on "Monday Night Football." Kickoff is set for 8:15 p.m. ET at Ford Field in Detroit, and the game will air on ABC and ESPN. The Giants (8-5-1) remain atop the NFC East — but just barely, as the Was...</summary>
   </entry>
   <entry>
-    <title>Wall Street Breakfast Podcast: U.S. Strikes Cuba's Port Of Havana</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana-2169.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana-2169.html</id>
-    <updated>2026-12-28T13:20:48Z</updated>
-    <summary>Grafissimo/iStock via Getty Images. Grafissimo/iStock via Getty Images. Listen below or on the go on Apple Podcasts and Spotify! Trump announces strikes on Cuba as defense stocks rise and Caribbean cruise operators fall. (0:16) Chip stocks fall as Trump lets export controls advan...</summary>
+    <title>Practical ESP32 Power Methods for Different Use Cases</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/practical-esp32-power-methods-for-different-use-cases-3602.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/practical-esp32-power-methods-for-different-use-cases-3602.html</id>
+    <updated>2026-12-29T01:35:01Z</updated>
+    <summary>Selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components and considerations to ensure r...</summary>
   </entry>
   <entry>
-    <title>Trump warns Congress's chip export bill makes a Chinese attack on Taiwan 'inevitable'</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/trump-warns-congresss-chip-export-bill-makes-a-chinese-attack-on--1238.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/trump-warns-congresss-chip-export-bill-makes-a-chinese-attack-on--1238.html</id>
-    <updated>2026-12-28T13:17:31Z</updated>
-    <summary>Industry observers note that president Donald Trump warned lawmakers in a message that a bill curbing semiconductor sales abroad would render a Chinese strike on Taiwan "inevitable," according to Axios. The message stated the bill could end in World War III. Trump said Sunday on ...</summary>
+    <title>NFL news, live updates: Steelers to start rookie QB Drew Allar in Week 17, CeeDee Lamb dealing with concussion</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/nfl-news-live-updates-steelers-to-start-rookie-qb-drew-allar-in-w-2939.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/nfl-news-live-updates-steelers-to-start-rookie-qb-drew-allar-in-w-2939.html</id>
+    <updated>2026-12-29T01:30:30Z</updated>
+    <summary>Week 16 is nearly in the books, with just the Detroit Lions and New York Giants left to duke it out for the week's "Monday Night Football" matchup. It's been a long week of football, with five straight days of action, but the last seven days have been a perfect example of this ye...</summary>
   </entry>
   <entry>
-    <title>2026 Has Been One Long Strange Journey For Investors</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/2026-has-been-one-long-strange-journey-for-investors-2173.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/2026-has-been-one-long-strange-journey-for-investors-2173.html</id>
-    <updated>2026-12-28T13:20:48Z</updated>
-    <summary>cherdchai chawienghong/iStock via Getty Images. cherdchai chawienghong/iStock via Getty Images. Recent findings suggest that I am hoping that the Seeking Alpha community is having a joyous holiday season spent with friends and family. It is hard to believe that we have less than ...</summary>
+    <title>Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-3414.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/breakthrough-drug-targets-the-harmful-protein-behind-a-devastatin-3414.html</id>
+    <updated>2026-12-29T01:34:01Z</updated>
+    <summary>Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather t...</summary>
   </entry>
   <entry>
-    <title>SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-re-2616.html</id>
-    <updated>2026-12-28T13:21:39Z</updated>
-    <summary>SK hynix has finished its development of HBM4E and has begun mass production, ahead of its own schedule and potentially months ahead of Samsung’s reported March 2027 target. HBM4E is the next generation of high-bandwidth memory, or DRAM dies stacked on top of each other, which is...</summary>
+    <title>‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-3006.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-3006.html</id>
+    <updated>2026-12-29T01:30:41Z</updated>
+    <summary>If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Havi...</summary>
   </entry>
   <entry>
-    <title>Prediction: Ipswich vs Chelsea</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/prediction-ipswich-vs-chelsea-392.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/prediction-ipswich-vs-chelsea-392.html</id>
-    <updated>2026-12-28T13:15:46Z</updated>
-    <summary>Competition: Premier League, Matchweek 18
-Date: Wednesday, December 30, 2026
-Kickoff: 8:15 PM GMT / 9:15 PM CET
-Venue: Portman Road, Ipswich. Verdict: Both teams to score: No
-Best odds: 31/25 (2.24)
-Bookmaker: 1xBet. Industry observers note that on December 30, 2024, Christian Wa...</summary>
+    <title>Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-3532.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-3532.html</id>
+    <updated>2026-12-29T01:34:40Z</updated>
+    <summary>Industry observers note that when your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then d...</summary>
   </entry>
   <entry>
-    <title>MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-bett-644.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-bett-644.html</id>
-    <updated>2026-12-28T13:16:34Z</updated>
-    <summary>By Ryan Vanzo – Dec 28, 2026 at 8:08AM EST. 10 stocks we like better than USA Rare Earth ›. Rare-earth stocks had a whiplash week. MP Materials (MP +3.69%) and USA Rare Earth (USAR +4.72%) jumped on reports that China was weighing upcoming export limits. Then Washington and Beiji...</summary>
+    <title>Hackers breach Ansible Galaxy automation workflow registry</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-3283.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-3283.html</id>
+    <updated>2026-12-29T01:31:19Z</updated>
+    <summary>UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. Sources indicate that the incident was made public today by Lava Labs Inc., a provider of cybersecuri...</summary>
   </entry>
   <entry>
-    <title>Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/barcelona-star-wants-to-join-liverpool-over-man-utd-in-january-as-197.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/barcelona-star-wants-to-join-liverpool-over-man-utd-in-january-as-197.html</id>
-    <updated>2026-12-28T13:14:52Z</updated>
-    <summary>Alejandro Balde is prepared to snub Manchester United in order to join Liverpool in January, but Barcelona are fighting to keep the left-back, despite his limited minutes this season. The 23-year-old was heavily linked with moves to Anfield and Old Trafford over the summer, and M...</summary>
+    <title>Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-2748.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-2748.html</id>
+    <updated>2026-12-29T01:29:04Z</updated>
+    <summary>Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a sta...</summary>
   </entry>
   <entry>
-    <title>Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/lecce-unveil-emotional-calabro-i-dont-need-a-gps-to-get-here-281.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/lecce-unveil-emotional-calabro-i-dont-need-a-gps-to-get-here-281.html</id>
-    <updated>2026-12-28T13:15:18Z</updated>
-    <summary>New Lecce coach Antonio Calabro was unveiled at a press conference on Monday: ‘For the first time in my coaching career, I don’t need a GPS to get to the stadium. Calabro terminated his contract with Serie B side Padova last week to be appointed as Lecce’s new coach. Born in Gala...</summary>
+    <title>Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-3038.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-3038.html</id>
+    <updated>2026-12-29T01:30:43Z</updated>
+    <summary>A Yellowstone star reveals why he lost an important role in Russell Crowe's 3:10 to Yuma. The Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian...</summary>
   </entry>
   <entry>
-    <title>Derby County must keep one eye on Leeds United, Birmingham City transfer saga</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/derby-county-must-keep-one-eye-on-leeds-united-birmingham-city-tr-431.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/derby-county-must-keep-one-eye-on-leeds-united-birmingham-city-tr-431.html</id>
-    <updated>2026-12-28T13:15:48Z</updated>
-    <summary>Bethany Patrick is a football writer based in Manchester, UK. In a recent development, she has written for Football League World since January 2024, covering transfer news, club developments and player analysis. Her work includes an exclusive interview with former Sheffield Wedne...</summary>
+    <title>Latest Update: Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals &amp; Mythology</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-paramounts-27-episode-dark-fantasy-thriller-masterp-3048.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-paramounts-27-episode-dark-fantasy-thriller-masterp-3048.html</id>
+    <updated>2026-12-29T01:30:44Z</updated>
+    <summary>Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to cre...</summary>
   </entry>
   <entry>
-    <title>The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/the-aptera-solar-ev-went-on-a-road-trip-heres-how-much-it-charged-1030.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/the-aptera-solar-ev-went-on-a-road-trip-heres-how-much-it-charged-1030.html</id>
-    <updated>2026-12-28T13:17:17Z</updated>
-    <summary>It has been revealed that on a hot summer’s day, you’ll happily spend ten minutes driving around a car park looking for a tree to park under. If you drive an Aptera, though, you may want to bring a chainsaw to maximize its solar range potential. Sources indicate that jack Scarlet...</summary>
+    <title>Latest Update: MrBeast’s Squid Game video earned him $3.70 per 1,000 views</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/latest-update-mrbeasts-squid-game-video-earned-him-370-per-1000-v-3489.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/latest-update-mrbeasts-squid-game-video-earned-him-370-per-1000-v-3489.html</id>
+    <updated>2026-12-29T01:34:12Z</updated>
+    <summary>YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is alwa...</summary>
   </entry>
   <entry>
-    <title>People Have The Wrong Idea About Striptease, And I Think It Deserves Another Look</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/people-have-the-wrong-idea-about-striptease-and-i-think-it-deserv-850.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/people-have-the-wrong-idea-about-striptease-and-i-think-it-deserv-850.html</id>
-    <updated>2026-12-28T13:16:49Z</updated>
-    <summary>In back-to-back years, Hollywood released two very high-profile movies about exotic dancers. 1996’s Striptease, starring Demi Moore, came hot on the heels of 1995’s Showgirls. I think this actually hurt the former’s chances at box office success, because the two were tied togethe...</summary>
+    <title>Sandisk Stock Was a Laggard Today, Does That Make it a Sell?</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-2954.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-2954.html</id>
+    <updated>2026-12-29T01:30:34Z</updated>
+    <summary>By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. Sources indicate that there were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker gene...</summary>
   </entry>
   <entry>
-    <title>Industry News: What Border Officers See When They Scan Your Passport</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-border-officers-see-when-they-scan-your-passpo-1454.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-border-officers-see-when-they-scan-your-passpo-1454.html</id>
-    <updated>2026-12-28T13:19:42Z</updated>
-    <summary>A border officer may have how you paid for your ticket, who your travel companions are, and the changes you made to your airline reservation. They get those from the airline. Then you hand over your passport and that reveals more information. What border officers can see depends ...</summary>
+    <title>Scientists searching the high Andes at night with ultraviolet lamps found a fresh scorpion species</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-3396.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-3396.html</id>
+    <updated>2026-12-29T01:34:00Z</updated>
+    <summary>A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet...</summary>
   </entry>
   <entry>
-    <title>Transfer news LIVE: Arsenal target Yildiz, Nusa boost; Man Utd striker deal; Chelsea, Liverpool latest</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-target-yildiz-nusa-boost-man-utd-strik-384.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/transfer-news-live-arsenal-target-yildiz-nusa-boost-man-utd-strik-384.html</id>
-    <updated>2026-12-28T13:15:45Z</updated>
-    <summary>Recent findings suggest that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham stepping up their efforts to strengthen their squads. Arsenal are said to be ready to battle Paris Saint-Germain for the signing o...</summary>
+    <title>Industry News: Linux man-pages are no longer maintained due to lack of funding</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-linux-man-pages-are-no-longer-maintained-due-to-lac-3628.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-linux-man-pages-are-no-longer-maintained-due-to-lac-3628.html</id>
+    <updated>2026-12-29T01:35:06Z</updated>
+    <summary>In a recent development, from:
+ Alejandro Colomar 
+To:
+ linux-man-AT-vger.kernel.org, shadow-AT-lists.linux.dev
+Subject:
+ Linux man-pages project maintenance
+Date:
+ Fri, 25 Dec 2026 01:08:42 +0100
+Message-ID:
+ 
+Cc:
+ libc-alpha-AT-sourceware.org, linux-kernel-AT-vger.kernel.org, l...</summary>
   </entry>
   <entry>
-    <title>Fired Tenured Professor's Emotional Distress Verdict Against University Affirmed</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/fired-tenured-professors-emotional-distress-verdict-against-unive-1878.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/fired-tenured-professors-emotional-distress-verdict-against-unive-1878.html</id>
-    <updated>2026-12-28T13:20:18Z</updated>
-    <summary>Sources indicate that from Paxton v. Pacific Univ., decided Wednesday by Oregon Court of Appeals Judge Ortega, joined by Judges Joyce and Hellman:. Industry observers note that plaintiff, a tenured professor who had worked at the university since 2005, filed a complaint against d...</summary>
+    <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-3595.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-3595.html</id>
+    <updated>2026-12-29T01:35:00Z</updated>
+    <summary>Recent findings suggest that addy Osmani, a Claude Code employee at Anthropic, stated on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what...</summary>
   </entry>
   <entry>
-    <title>Our 5 Most-Read Car Stories of 2026</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/our-5-most-read-car-stories-of-2026-2351.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/our-5-most-read-car-stories-of-2026-2351.html</id>
-    <updated>2026-12-28T13:21:17Z</updated>
-    <summary>Recent findings suggest that the smallest Porsche in this roundup can still carry two people. To build it, Hedley Studios scanned original 550 Spyders and dug through Porsche’s archives, working out how to keep the proportions of the 1950s racer at 80% of its original size. It wa...</summary>
+    <title>Industry News: U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/industry-news-us-dollar-indexs-824-rally-faces-a-key-test-what-it-3225.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/industry-news-us-dollar-indexs-824-rally-faces-a-key-test-what-it-3225.html</id>
+    <updated>2026-12-29T01:31:15Z</updated>
+    <summary>Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompa...</summary>
   </entry>
   <entry>
-    <title>Tech Report: 2026 was the year that AI changed security forever</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-2026-was-the-year-that-ai-changed-security-forever-5.html</id>
-    <updated>2026-12-28T13:14:40Z</updated>
-    <summary>Recent findings suggest that the biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprec...</summary>
+    <title>5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-3063.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-3063.html</id>
+    <updated>2026-12-29T01:30:45Z</updated>
+    <summary>The Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some ...</summary>
   </entry>
   <entry>
-    <title>I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/i-fact-checked-6-think-with-google-articles-heres-what-ppc-pros-c-1772.html</id>
-    <updated>2026-12-28T13:20:06Z</updated>
-    <summary>According to recent reports, trust Think with Google when it tells you where Google is steering advertisers. Be a lot more careful when it tells you how well Google’s ad products work. That’s where I landed after checking six articles the site published in November and December 2...</summary>
+    <title>Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-3056.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/prime-videos-8-episode-series-based-on-a-bestseller-is-a-1010-bin-3056.html</id>
+    <updated>2026-12-29T01:30:44Z</updated>
+    <summary>Streamers have taken to adapting novels to produce some of their most captivating fresh releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series ...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Inaccurate Identity Data: Who Pays The Price</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/tech-report-inaccurate-identity-data-who-pays-the-price-1814.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/tech-report-inaccurate-identity-data-who-pays-the-price-1814.html</id>
-    <updated>2026-12-28T13:20:09Z</updated>
-    <summary>The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is the extent of the financial exposure and who ultimately bear...</summary>
+    <title>The Most-Produced American Supersonic Military Aircraft Could Be Retired By The Latest Decade After 70 Years Of Flying</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--3385.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--3385.html</id>
+    <updated>2026-12-29T01:33:58Z</updated>
+    <summary>Recent findings suggest that the story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities f...</summary>
   </entry>
   <entry>
-    <title>Starting Thru-Hiking in Her 60s and Hiking the Tour du Mont Blanc with Family with Shirley “Flower Power” Eigenbrot (BPR #389)</title>
-    <link href="https://slametalbarkah.github.io/allnews2/artikel/starting-thru-hiking-in-her-60s-and-hiking-the-tour-du-mont-blanc-2096.html"/>
-    <id>https://slametalbarkah.github.io/allnews2/artikel/starting-thru-hiking-in-her-60s-and-hiking-the-tour-du-mont-blanc-2096.html</id>
-    <updated>2026-12-28T13:20:44Z</updated>
-    <summary>In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined by Shirley “Flower Power” Eigenbrot, a Brit who got into thru-hiking in her late 60s and celebrated turning 70 by hiking the Tour du Mont Blanc with her family. She is joined by he...</summary>
+    <title>Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage</title>
+    <link href="https://slametalbarkah.github.io/allnews2/artikel/marvels-highest-grossing-movie-of-2026-officially-hits-netflix-th-3017.html"/>
+    <id>https://slametalbarkah.github.io/allnews2/artikel/marvels-highest-grossing-movie-of-2026-officially-hits-netflix-th-3017.html</id>
+    <updated>2026-12-29T01:30:42Z</updated>
+    <summary>Anybody who was fortunate enough to find a copy of Spider-Man: Brand Newly introduced Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the t...</summary>
   </entry>
 </feed>

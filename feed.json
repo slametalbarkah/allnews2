@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews2/feed.json",
   "items": [
     {
-      "id": "7906",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-why-2026-was-the-year-of-branded-entertainment-7906.html",
-      "title": "Industry News: Why 2026 was the year of branded entertainment",
-      "content_text": "Use code SAVE2027 on all passes to save. Ends Dec. 31. While AI dominated much of the conversation in 2026, marketers also had their eyes on another investment strategy: branded entertainment. This year, more brands rolled out branded podcasts, microseries and films — whether as an attempt to rival Hollywood for people’s attention or to convince shoppers that brands could be part of culture, rather than just paying to advertise around it. According to recent reports, in the first half of the yea",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2025/03/short-form-digiday.jpg",
-      "date_published": "2026-12-31T12:01:00+07:00",
+      "id": "9094",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/gwangju-biennale-foundation-dismisses-president-over-taiwan-pavil-9094.html",
+      "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion, Looted Artworks Found in Ukraine, and More: Morning Links for December 31, 2026",
+      "content_text": "According to recent reports, WHAT’S IN A NAME? The Gwangju Biennale Foundation in South Korea dismissed its president, Yoon Beom-mo, in a closed-door meeting Wednesday after the show changed the Taiwan Pavilion’s name without enough consultation, reports ARTnews. This year’s Gwangju Biennale, which opened September 5, was criticized for first renaming the Taiwanese exhibition from “Taiwan Pavilion” to the “NTMoFA Pavilion,” after its commissioning institution. The organizers were accused of “pol",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-1214090918.jpg?w=1024",
+      "date_published": "2026-12-31T20:57:03+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "7905",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madiso-7905.html",
-      "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
-      "content_text": "Industry observers note that use code SAVE2027 on all passes to save. Ends Dec. 31. While hardly an overnight success, there’s a school of thought that 2027 will be the year AppLovin — a company whose management concedes that its name sounds like a “goofy, cheap domain name” — underlines its credentials as a major player in the media industry. Few companies in the sector can match AppLovin’s financial performance over the past 12 months. Its expansion beyond mobile gaming, the escalating dispute",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2024/10/mobile-ads-digiday.gif",
-      "date_published": "2026-12-31T12:01:00+07:00",
+      "id": "9116",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-hugging-face-asmrsplatfw-canary-02-subprocess-run-p-9116.html",
+      "title": "Industry News: Hugging Face `asmrsplat/fw-canary-02-subprocess-run`: pickle weights that hand `subprocess.run` a base64 stage at model load",
+      "content_text": "A public Hugging Face repository named asmrsplat/fw-canary-02-subprocess-run presents as a causal language model. It is not one. The config.json is the stock HuggingFaceM4/tiny-random-LlamaForCausalLM placeholder, sixteen hidden units and two layers. There is no model card, there is no README, and nothing in the repository discloses what it does. The one substantive file is pytorch_model.bin, and that file is a pickle whose payload executes when the weights are deserialized. This post covers wha",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdpzic9fig4djmynu1pf3.png",
+      "date_published": "2026-12-31T20:56:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8367",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/newly-introduced-ai-job-roles-in-india-llmops-ai-governance-forwa-8367.html",
-      "title": "Newly introduced AI Job Roles in India — LLMOps, AI Governance, Forward Deployed Engineer",
-      "content_text": "AI is not just creating \"AI engineer\" jobs. Job-ad studies published in December 2026 show latest kinds of roles growing fast in India: LLMOps (running AI systems in production), AI governance (keeping AI safe and legal), AI evaluation (testing AI output), and forward deployed engineering (building AI solutions on-site with customers). Most of these roles want some experience, but each has an entry path that a fresher can start on now with software, testing, cloud or communication skills. Two An",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fskills101.in%2Fblog-covers%2Fnew-ai-job-roles-llmops-ai-governance.webp",
-      "date_published": "2026-12-31T12:00:02+07:00",
+      "id": "9120",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/starting-small-with-a-software-factory-zero-servers-zero-secrets--9120.html",
+      "title": "Starting Small with a Software Factory: Zero Servers, Zero Secrets, and an Agent Harness",
+      "content_text": "Industry observers note that once AI coding agents write code faster than anyone can read it, the bottleneck moves fast in both team engineering and solo development. At work, human code review is rapidly becoming the primary constraint as AI-generated pull requests pile up faster than reviewers can evaluate them carefully. In solo projects, you pay that same review tax on top of weekend maintenance for whatever custom agent infrastructure you built to keep the loop running. After studying publi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxbx2nd5vq5pvq71l19gv.jpg",
+      "date_published": "2026-12-31T20:56:58+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "8373",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/breaking-why-file-integrity-verification-matters-8373.html",
-      "title": "Breaking: ## Why File Integrity Verification Matters",
-      "content_text": "It has been revealed that have you ever wondered whether a critical config file, build artifact, or backup directory was silently modified, corrupted, or replaced? Simple timestamps are easy to spoof, and loading multi-gigabyte files into RAM just to check a hash doesn't scale. To solve this cleanly without pulling in heavy third-party packages, I built fiv (File Integrity Verification) — a lightweight, zero-dependency Python 3.10+ CLI tool that generates cryptographic file manifests, signs base",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjn7gjia0vu1bhh7cjs96.png",
-      "date_published": "2026-12-31T11:59:43+07:00",
+      "id": "9128",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-art-of-ordinary-museum-of-time-i-turned-my-2026-into-a-museum-9128.html",
+      "title": "THE ART OF ORDINARY — Museum of Time: I Turned My 2026 Into a Museum You Can Walk Through",
+      "content_text": "DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive prompt. THE ART OF ORDINARY — Museum of Time （拾光博物馆） is an interactive museum of an ordinary year. Not every year comes with a highlight reel. Mine was made of ordinary days — and I decided ordinary days deserve a museum too. So instead of a dashboard of numbers, I built a place you can walk through: twelve monthly rooms, each one a small art space with its own playable mini-ga",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2mulknfi7t3ukbkp8lb6.png",
+      "date_published": "2026-12-31T20:55:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8375",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/building-a-typescript-jlpt-sectional-cutoff-cefr-2025-japan-hsp-v-8375.html",
-      "title": "Building a TypeScript JLPT Sectional Cutoff, CEFR (2025+) & Japan HSP Visa Points Calculator",
-      "content_text": "If you are a software engineer eyeing Japan's Highly Skilled Professional (HSP / 高度専門職) visa—where hitting 70 points unlocks 3-year Permanent Residency and 80 points unlocks 1-year Permanent Residency—passing JLPT N1 (+15 points) is often the cleanest way to close the gap. Sources indicate that yet every December and July, dozens of applicants post confused screenshots of N1 score reports showing 110 / 180... marked FAIL. Why? Because the JLPT enforces strict sectional minimum cutoffs (19/60 per",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flwgm3e0tkdejtprx0j82.png",
-      "date_published": "2026-12-31T11:58:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8378",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/my-developer-journey-2026-building-digital-products-for-real-peop-8378.html",
-      "title": "My Developer Journey 2026 Building Digital Products for Real People in Tajikistan",
-      "content_text": "2026 was a year of building, experimenting, learning, and turning ideas into real digital products. Throughout the year, I worked on different projects under my independent development brand, Neuronit. My goal was to create useful digital solutions for everyday problems and bring technology closer to people in Tajikistan. Instead of focusing on just one area of software development, I explored several fields, including education, local search, food delivery, mobile applications, financial tools,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8n3qbv461ljppglbxz6x.png",
-      "date_published": "2026-12-31T11:57:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8380",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/breaking-git-and-github-everything-i-wish-i-knew-as-a-beginner-8380.html",
-      "title": "Breaking: Git and GitHub: Everything I Wish I Knew as a Beginner",
-      "content_text": "It has been revealed that imagine spending hours writing code, making one small change, and suddenly your entire project stops working. You try to undo everything, but you cannot remember exactly what you changed. This is where Git and GitHub come into the picture. Whether you are a computer science student, an aspiring software developer or someone building their first website, understanding these tools can make your coding journey significantly easier. Git is a distributed version control syst",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fen6hqawie67zpoi3igw9.png",
-      "date_published": "2026-12-31T11:56:56+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8384",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-introduction-to-the-cia-triad-the-foundation-of-cyb-8384.html",
-      "title": "Latest Update: Introduction to the CIA Triad: The Foundation of Cybersecurity",
-      "content_text": "The CIA Triad standing for Confidentiality, Integrity and Availability are foundational model in cybersecurity, guiding organizations in protecting their data and systems from a wide range of threats. Let us explore what the CIA Triad is, why and when it should be used, and identify some real-world scenarios. The CIA Triad is a framework that outlines three main principles essential for securing information. Here are the main three principles that were mentioned earlier. Confidentiality: This me",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftg6oe9xgf9n1jo2iiieu.png",
-      "date_published": "2026-12-31T11:56:52+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7753",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/76ers-vj-edgecombe-leaves-loss-to-suns-early-after-hard-scary-fou-7753.html",
-      "title": "76ers' VJ Edgecombe leaves loss to Suns early after hard, scary foul from Devin Booker",
-      "content_text": "VJ Edgecombe couldn't play through a scary fall in Phoenix on Wednesday night after all. The Philadelphia 76ers guard left their 123-117 loss to the Suns early after going down in a brutal foul in the fourth quarter on Wednesday night. He walked off the floor at the Mortgage Matchup Center moving very slowly while holding his lower back. Edgecombe is now dealing with a back injury, coach Nick Nurse confirmed after the game, but further specifics are not yet known. Edgecombe underwent X-rays, and",
-      "image": "https://s.yimg.com/lo/mysterio/api/79b6ca7f11fa13fe0c2d24916f5e5a20b02d77776e6f1f5ff3c21bbec8eb74d3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5373b8ec-9e3a-4114-a237-f2db65b98b9e",
-      "date_published": "2026-12-31T11:56:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8387",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/industry-news-my-email-automation-said-it-sent-nine-of-ten-never--8387.html",
-      "title": "Industry News: My email automation said it sent. Nine of ten never left.",
-      "content_text": "Yesterday I sent ten cold emails from a webmail account I drive through a browser. Four of the first attempts came back looking successful. One of them was real. I found that out by opening the Sent folder, not by reading the success from my script. The webmail reuses an open compose window instead of opening a latest one. My automation clicked \"New Mail\", typed a recipient, set a subject, inserted a body, clicked Send, and read back something that looked like success. What actually happened is ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcwktz4dfmgisiowhef4c.png",
-      "date_published": "2026-12-31T11:56:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8392",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-charted-22-things-i-started-in-2026-building-was-the-easy-part-8392.html",
-      "title": "I charted 22 things I started in 2026. Building was the easy part.",
-      "content_text": "DEV Newly introduced Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. Everything I Started is a timeline of 22 projects from my 2026. Each one is a line. It starts the day the project did, gets thicker in the weeks I was working on it, and ends where I finished it, parked it or shut it off. Click a line and it tells you what happened. It has been revealed that I've worked in IT for more than 20 years, and I build things on the side.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs1rkak2agsjy1etsesn0.png",
-      "date_published": "2026-12-31T11:56:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8395",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/zigzag-a-native-mac-browser-built-by-a-student-after-arc-shut-dow-8395.html",
-      "title": "Zigzag, a native Mac browser built by a student after Arc shut down",
-      "content_text": "It has been revealed that the Browser Organization will shut down Arc on December 22. A high school student in Shanghai named Zigao, who used Arc daily, found the news devastating. He built Zigzag over three weeks as a free native Mac alternative. It avoids the top tab row and skips both Chromium and AI integration. Zigzag is a native macOS application written in Swift. It does not use Chromium or WebKit as its rendering engine. Instead, it relies on WKWebView for page layout and a custom overla",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F415yxzwi0ymosdwxh6v2.png",
-      "date_published": "2026-12-31T11:55:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7750",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/pro-bowl-snubs-travis-kelce-jordan-love-among-players-to-feel-sti-7750.html",
-      "title": "Pro Bowl snubs: Travis Kelce, Jordan Love among players to feel sting of roster limits",
-      "content_text": "The NFL revealed its 2026 Pro Bowl rosters Wednesday night, with 88 players selected for game that will exist only as a name. Recent findings suggest that there may be no actual Pro Bowl to be played in a month or so, but it still maintains its most key function of identifying the best players in football. Naturally, snubs are inevitable. Sources indicate that there were only so many spots to go around — wide receiver was a particular logjam — but there are still players who would have had good ",
-      "image": "https://s.yimg.com/lo/mysterio/api/6646a2d591f03efd04dcf4eaed329f8cf5da44cfba9303a2fdb114926b431a14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F846d4f9c-930b-463d-810a-75737cc6343e",
-      "date_published": "2026-12-31T11:55:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7781",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/scarlett-johanssons-sci-fi-noir-officially-surges-on-netflix-7781.html",
-      "title": "Scarlett Johansson's Sci-Fi Noir Officially Surges on Netflix",
-      "content_text": "These days, it feels like theatrical animation can be a real hit-or-miss, depending on the creatives involved. For those looking for an animated feature akin to The Iron Giant or The Incredibles in terms of intelligence and sophisticated themes (despite skewing toward younger audiences), then our advice is to head over to Netflix and give Ray Gunn a shot. Brad Bird's sci-fi noir flick is right now #5 in Movies on the streaming platform, proving that the director's attempts to get the film made s",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/img_5830-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:54:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7836",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accep-7836.html",
-      "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-      "content_text": "A proposed change to Ethereum accounts could allow wallets to adopt quantum-resistant security while retaining spending permissions granted to third-party applications, including games. Sources indicate that ethereum co-founder Vitalik Buterin outlined a revised proposal on Dec. 30 that would give people greater control over how their accounts authorize and execute transactions. It has been revealed that A separate Dec. 24 proposal by Kushal Babel and Jan Camenisch, EIP-8586, identifies a potent",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp",
-      "date_published": "2026-12-31T11:50:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7782",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-32-years-later-one-calvin-and-hobbes-winter-comic-is--7782.html",
-      "title": "Tech Report: 32 Years Later, One Calvin And Hobbes' Winter Comic Is Darker Than Ever",
-      "content_text": "Newspaper comic strips generally depended on mass readership, which meant that, while occasional risks could be taken, pushing the envelope was not always a great idea. Gary Larson definitely ran into some trouble with his \"Cow Tools\" strip from The Far Side, not even for anything offensive, but just because readers couldn't really grasp the humor. Further still, Larson's work and that of others, like Bill Watterson's Calvin and Hobbes, were successful enough to hazard the odd dark joke now and ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/calvin-and-hobbes-in-the-winter-cd15dcf08f71b926214d16cab4835a52.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:46:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7788",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/19-episode-sci-fi-thriller-delivers-a-masterclass-in-time-travel--7788.html",
-      "title": "19-Episode Sci-Fi Thriller Delivers A Masterclass In Time-Travel Storytelling",
-      "content_text": "Some of the greatest time travel demonstrates slowly establish the rules of their sci-fi devices in their opening moments. Only when these basic rules are out of the way do they unfold their twisty and loopy time travel stories. One 19-episode sci-fi thriller, however, does not allow viewers to gradually settle into its time travel drama. In a recent development, the show in question, Odyssey 5, begins with a hard-hitting tragedy that perfectly sets the stage for its compelling drama. Picture a ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/9450d4cb-e6e3-4931-b32d-a6d71de72676-53c81f9cf9eba307bc24e48b1f51a689.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:45:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7755",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-aviats-q1-bookings-rise-75-to-over-150-million-7755.html",
-      "title": "Tech Report: Aviat's Q1 Bookings Rise 75% to Over $150 Million",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:43PM EST. 10 stocks we like better than Aviat Networks ›. Sources indicate that on its first quarter of fiscal 2027 earnings call, held on Nov. 10, 2026, Aviat (AVNW -2.93%) reported record first-quarter bookings of over $150 million. Revenue fell 5% year over year to $102.0 million, and gross margin slipped to 29.6% amid component shortages. Three takeaways from management stand out. It has been revealed that aviat will remove about $25 million to $3",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5031f1bace40bc504d9f9d97ba2bc6a6fe63050a-4000x2023.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:43:55+07:00",
+      "id": "9063",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/why-china-is-closing-its-mountains-a-special-report-9063.html",
+      "title": "Why China Is Closing Its Mountains: A Special Report",
+      "content_text": "Recent findings suggest that china seems to be undergoing its most significant contraction in mountaineering access in decades. This has been going on for some time but it deteriorated sharply in 2026. It has affected everything from relatively accessible 5,000m mountains in Sichuan to technical 6,000m peaks to the Tibetan sides of some of the world’s 8,000’ers. Some closures, which China calls a safety problem, take place mainly in winter. But other developments are making it harder for alpinis",
+      "image": "https://explorersweb.com/wp-content/uploads/2026/12/shutterstock_1909295494.jpg",
+      "date_published": "2026-12-31T20:55:29+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "7828",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/wuthering-waves-upcoming-tune-concord-gameplay-is-revealed-by-geo-7828.html",
-      "title": "Wuthering Waves Upcoming Tune Concord Gameplay Is Revealed By Geoff Keighley",
-      "content_text": "Right before anyone can celebrate the newly introduced year, Wuthering Waves collaborates with Geoff Keighley to give players their first-ever look at the new gameplay that’s expected to drop in Version 4.1. In a recent development, wuthering Waves has only just come out with its latest update, “Homebound in Twilight, Scars And All”, featuring the fresh characters, Anna and Lucielle, Rover’s first glimpse at the New Federation region in Sierra Buffalo, and the amazingly robust and aerodynamic St",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-amethyst-summoning-infinity-loop-or-mobius-strip-04c600be287d1285fb2c4c0000559ffc.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:31:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7793",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/cate-blanchetts-7-part-psychological-thriller-based-on-a-bestsell-7793.html",
-      "title": "Cate Blanchett’s 7-Part Psychological Thriller Based On A Bestseller Is A 10/10 Visual Masterpiece",
-      "content_text": "Cate Blanchett stars in a 7-part Apple TV psychological thriller based on a bestseller that showcases Alfonso Cuarón’s mastery of visual storytelling. This star-studded limited series is led by Blanchett (Carol), Sacha Baron Cohen (The Spy), Lesley Manville (Phantom Thread), Hoyeon (Squid Game), and more, boasting one of the best ensemble casts on Apple TV. This thriller also marks the very first television series written and directed entirely by Cuarón, the 4-time Oscar-winning filmmaker, and i",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cate-blanchett-as-catherine-ravenscroft-in-disclaimer-57783e33fc825681eb8fd57ffaee8882.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:30:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7757",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/gilats-defense-revenue-jumps-53-in-q3-7757.html",
-      "title": "Gilat's Defense Revenue Jumps 53% in Q3",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:27PM EST. 10 stocks we like better than Gilat Satellite Networks ›. It has been revealed that on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gilat Satellite Networks (GILT +0.00%) lowered its full-year revenue outlook to between $455 million and $475 million and narrowed its adjusted EBITDA guidance to $61 million to $63 million. Satellite launch delays and slower in-flight connectivity orders pushed some expected revenue into 2027",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F71c43e364d0a948f28d64eb1c0a907097dfbe1bb-4096x2160.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:27:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7758",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/bristow-3-things-long-term-investors-should-know-7758.html",
-      "title": "Bristow: 3 Things Long-Term Investors Should Know",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:26PM EST. 10 stocks we like better than Bristow Group ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Bristow (VTOL -0.78%) reaffirmed the midpoint of its full-year 2026 Adjusted EBITDA guidance, which measures adjusted earnings before interest, taxes, depreciation, and amortization, at $310 million. The organization's ability to maintain its full-year outlook while navigating broad aerospace supply delays highlights the operational ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F245f32c21e8e1fc5380c916f0f9a160abfd650a7-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:26:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7865",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/hochul-mamdani-announce-19m-push-to-challenge-ice-detentions-in-f-7865.html",
-      "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
-      "content_text": "Newly introduced York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul declared $1.9 million Wednesday to train volunteer lawyers to challenge ICE detentions in federal court. New York City Mayor Zohran Mamdani and Gov. Kathy Hochul unveiled a joint investment in the New York Habeas Project, which the mayor's office valued at $1.9 million joint push Wednesday to train volunteer lawyers to fight U.S. Immigration and Customs Enforcement (ICE) detentions in federal court, escalating the state’",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/kathy-hochul-zohran-mamdani.jpeg",
-      "date_published": "2026-12-31T11:24:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7799",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/netflixs-28-episode-fantasy-series-has-one-of-fictions-best-magic-7799.html",
-      "title": "Netflix's 28-Episode Fantasy Series Has One Of Fiction's Best Magic Systems",
-      "content_text": "The difference between a good and great fantasy TV series often comes down to its magic system. Every installment in the genre must have one, but precisely how it is structured is limited only by the imagination of the author or screenwriter. A truly excellent fantasy TV show can certainly have a simple or \"soft\" magic system, like Game of Thrones. There are also very poor projects with highly complex or \"hard\" magic systems (we will avoid examples for that one). When it really comes down to it,",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/locke-key_t9xsmb-1-4c1cc77a98e99fb0de102a944b0d0732.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7785",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/bridgerton-is-quietly-returning-to-its-best-formula-for-season-5-7785.html",
-      "title": "‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5",
-      "content_text": "Bridgerton has become one of Netflix's most prominent shows. Since 2020, the Regency romance has released four seasons adapting Julia Quinn's eight-book series, exploring the various drama-filled entanglements of the Bridgerton siblings. The show quickly grew into a franchise, with Queen Charlotte: A Bridgerton Story marking its first spin-off, and a recently announced series about the Bridgertons' matriarch Violet (Ruth Gemmell) in her younger years is set to follow. This undeniable success mea",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bridgerton-season-5-e75a02dbae5733c33a1f833d51f454f2.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-31T11:15:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7759",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/summit-midstream-raises-its-2026-ebitda-guidance-7759.html",
-      "title": "Summit Midstream Raises Its 2026 EBITDA Guidance",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:11PM EST. 10 stocks we like better than Summit Midstream ›. Recent findings suggest that on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Summit Midstream (SMC +1.54%) raised its full-year adjusted EBITDA--earnings before interest, taxes, depreciation, and amortization, adjusted for non-cash items--guidance to a range of $250 million to $260 million, up from $235 million to $255 million. The midstream gathering operator also stated f",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa164a62defd5c9a1298e91210a3e6bae2fa85dfa-2119x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:11:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "7745",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/draymond-green-landing-spots-ranking-best-fits-for-four-time-nba--7745.html",
-      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "content_text": "The Washington Wizards are looking to expand the Anthony Davis trade to include three or even four teams, according to ESPN's Shams Charania, and Marc Stein reports that the \"working expectation\" is that the Golden State Warriors are willing to give Washington until Thursday to make it happen. Sources indicate that this means the Wizards are trying to find a \"newly introduced home\" for Green, per Charania. In the aftermath of the trade, Jake Fischer and ESPN's Brian Windhorst both reported that ",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/d80e24cb-abd5-43ad-a4e0-346366040300/thumbnail/1200x675/94374e200f67ba4208c9006a95b8e245/draymond-landing-spots-getty.png",
-      "date_published": "2026-12-31T11:08:55+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "7761",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-7761.html",
-      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-      "content_text": "By Daniel Sparks – Dec 30, 2026 at 11:08PM EST. 10 stocks we like better than Alphabet ›. When Alphabet (GOOGL -1.23%)(GOOG -1.19%) subsidiary Google introduced Gemini 4 Carbon on Oct. 28, it was the company's most capable artificial intelligence (AI) model. Just three weeks later, Google introduced Gemini 4 Neon, which has since outscored Carbon on a series of independent tests. Why bring this up? On Tuesday, Alphabet disclosed that an attacker had obtained copies of code from versions of two o",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:08:02+07:00",
+      "id": "9135",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/breaking-safe-retries-for-ai-agents-idempotency-keys-dry-runs-and-9135.html",
+      "title": "Breaking: Safe Retries for AI Agents: Idempotency Keys, Dry Runs, and the 'Outcome Unknown' Status",
+      "content_text": "According to recent reports, every AI agent I've ever put into production has hit a timeout. Not most of them. All of them. According to recent reports, A billing system takes eleven seconds instead of two. A connection drops halfway through a request. An API returns a 502 that may or may not mean the work happened. Sooner or later, the agent sends an action, never gets a clean answer back, and has to decide what to do next. The instinct, for people and for models, is to try again. Usually that'",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxe0vuau1h1fwq061p7l3.png",
+      "date_published": "2026-12-31T20:55:17+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "7756",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc--7756.html",
-      "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC",
-      "content_text": "The NFL declared its Pro Bowl rosters Wednesday night, kicking off the latest era for the now-defunct game. After years of gimmicky Pro Bowl activities and a flag football competition that replaced the actual tackle football game, there will be no competition this season among Pro Bowl honorees. It marks the first time since the introduction of the Pro Bowl in 1951 that there's no Pro Bowl competition of any kind. It has been revealed that pro Bowl rosters are now in place strictly to honor the ",
-      "image": "https://s.yimg.com/lo/mysterio/api/cce0778448156d18c215638e4e8e810be28840abe1825e63ffcdbe6125c98b86/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F415b3280-5b37-4aff-a0ec-ae83d479a48f",
-      "date_published": "2026-12-31T11:06:31+07:00",
+      "id": "9137",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/breaking-an-n8n-production-readiness-checklist-errors-retries-app-9137.html",
+      "title": "Breaking: An n8n Production Readiness Checklist: Errors, Retries, Approvals and Monitoring",
+      "content_text": "According to recent reports, disclosure: This article was drafted with AI assistance and reviewed against the official n8n documentation linked in the References. It is a checklist drawn from those docs, not a report of tested results or client work. n8n changes quickly, so check the linked pages for your version. According to recent reports, A workflow that runs once in the editor is not the same as a workflow that runs unattended every day. Production adds expired credentials, rate limits, out",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F39d5b0wo8yv0m3wm3p8u.png",
+      "date_published": "2026-12-31T20:54:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "7688",
-      "url": "https://slametalbarkah.github.io/allnews2/artikel/margaret-cho-says-she-turned-down-a-1-million-offer-from-a-very-f-7688.html",
-      "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
-      "content_text": "Comedian Margaret Cho states she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” remarked Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.”. Industry observers note that cho didn’t name the producer or say when she received the offer. She did, though, joke that maybe she should’ve accepted the money. “And I feel like, you know, the economy is n",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2288080265.jpg?w=1000&h=563&crop=1",
-      "date_published": "2026-12-31T11:06:03+07:00",
+      "id": "9075",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/ihak-the-hidden-winner-of-the-hyperscalers-capex-boom-9075.html",
+      "title": "IHAK: The Hidden Winner Of The Hyperscalers' Capex Boom",
+      "content_text": "Richard Drury/DigitalVision via Getty Images. Richard Drury/DigitalVision via Getty Images. In a recent development, we had already talked about this paradox in mid-2026 ... I said that something we didn't yet know about was about to happen, because, with no obvious reasons yet, the S&P 500 was falling and cybersecurity was. In a recent development, analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no aims to initiate any suc",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2219277415/image_2219277415.jpg?io=getty-c-og",
+      "date_published": "2026-12-31T20:53:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8914",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/postalannex-owner-in-san-ysidro-ca-celebrates-30-years-serving-th-8914.html",
+      "title": "PostalAnnex Owner in San Ysidro, CA Celebrates 30 Years Serving the Local Community",
+      "content_text": "In a recent development, annex Brands, Inc. Celebrates Franchisee Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. According to recent reports, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 30-year anniversary of Nancy Rasor, PostalAnnex owner in San Ysidro, CA. Since opening in 1985, the location has served as a resource for local residents and",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:53:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8870",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100--8870.html",
+      "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+      "content_text": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch to EV is saving them nearly €20 for every 100 km driven. Transbernal is showing everyone what heavy trucking looks like when people stop talking about electrification and start putting significant BEVs on the road by putting seven Mercedes-Benz eActros 600 electric tractor units to work hauling heavy loads and live animals on routes between",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ditching-diesel.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T20:52:56+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "8918",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-postalannex-in-novato-ca-celebrates-30-years-serving--8918.html",
+      "title": "Tech Report: PostalAnnex in Novato, CA Celebrates 30 Years Serving the Local Community with Long-time Owners",
+      "content_text": "Industry observers note that annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. In a recent development, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 30-year anniversary of PostalAnnex in Novato, CA with Joe Forouzeh and Abbas and Faati Maroofi serving as owners. Since opening in 1996, the location has serv",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:52:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8920",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/navis-pack-ship-in-woodbridge-on-celebrates-25-years-serving-the--8920.html",
+      "title": "Navis Pack & Ship in Woodbridge, ON Celebrates 25 Years Serving the Local Community with Long-time Owner",
+      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint. In a recent development, SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 25-year anniversary of Navis Pack & Ship in Woodbridge, ON with Raymond Friedman serving as owner for the past 20 years. Since opening in 2001, the location has served as a reso",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:51:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8725",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/sandisk-soared-this-year-before-dropping-70-heres-why-it-could-st-8725.html",
+      "title": "Sandisk Soared This Year Before Dropping 70%. Here’s Why It Could Start Climbing Again in 2027.",
+      "content_text": "By Adam Levy – Dec 31, 2026 at 8:50AM EST. 10 stocks we like better than Sandisk ›. It has been revealed that sandisk (SNDK -1.12%) was the market's AI darling, until it wasn't. The company specializes in NAND memory chips used in flash storage, which has become a key commodity in the AI build-out. But any indications of a potential slowdown in AI spending have had a massive impact on Sandisk's stock price. That's made for quite a volatile year. Shares climbed 884% from the start of the year to ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd51daf71331412c99dc960114301091d7806b1e5-1290x860.png&w=1200&op=resize",
+      "date_published": "2026-12-31T20:50:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9070",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/13-ways-to-succeed-as-a-freelancer-start-with-your-rate-9070.html",
+      "title": "13 Ways to Succeed as a Freelancer – Start With Your Rate",
+      "content_text": "It has been revealed that when you freelance, you’re running a business, even if you’re the only one in it. Set a rate that covers your costs and your unpaid hours. Sign a contract before each job, take a deposit on major ones, and save part of every payment for taxes and slow months before you spend any of it. Recent findings suggest that good work gets you hired, but making a living takes a steady supply of clients and payments, and that’s where many freelancers struggle. In the Federal Reserv",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/freelancer-wearing-stack-of-hats-at-laptop.webp",
+      "date_published": "2026-12-31T20:50:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9054",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/the-best-budget-mid-priced-and-splurge-ski-pants-and-bibs-9054.html",
+      "title": "The Best Budget, Mid-Priced, and Splurge Ski Pants and Bibs",
+      "content_text": "It has been revealed that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. Mountain Hardwear Mythogen GTX Bib. Helly Hansen Women’s Sogn Shell Ski Pants (Women's). Strafe Summit 2L Insulated Pant (Men's). REI First Chair GTX Bibs (Women's). REI Powderbound Cargo Snow Pants (Men's). A century ago, skiers wore baggy wool trousers and wool skirts to slide downhill, d",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/budget-mid-priced-splurge-ski-pants-bibs_h.jpg",
+      "date_published": "2026-12-31T20:48:33+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8922",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-aim-mail-center-in-baton-rouge-la-celebrates-20-yea-8922.html",
+      "title": "Latest Update: AIM Mail Center in Baton Rouge, LA Celebrates 20 Years Serving the Local Community with Long-time Owners",
+      "content_text": "In a recent development, annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. Sources indicate that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 20-year anniversary of AIM Mail Center in Baton Rouge, LA with Mark and Christine Bounds serving as owners. Since opening in 2006, the location has served as a resou",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:48:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8771",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-pride-and-prejudice-meets-sherlock-holmes-in-prime--8771.html",
+      "title": "Latest Update: 'Pride and Prejudice' Meets Sherlock Holmes in Prime Video's 7-Part British Crime Drama",
+      "content_text": "British television has long mastered the art of the detective drama, especially when it comes to pairing sharp mysteries with irresistible character dynamics. From Sherlock to Broadchurch to Line of Duty, the genre thrives not just on clever cases, but on the chemistry between detectives navigating the professional and personal tensions of their partnerships. That character-first approach is one reason British crime dramas consistently stand out. And while many of these stories are rooted in the",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/miss-scarlet-and-the-duke-spoiler-free-review.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-31T20:46:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8791",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/i-had-to-ask-star-wars-megafan-david-corenswet-if-he-added-that-o-8791.html",
+      "title": "I Had To Ask Star Wars Megafan David Corenswet If He Added THAT Obi-Wan Quote To Mr. Irrelevant",
+      "content_text": "It has been revealed that I'm already so invested in David Corenswet continuing to be our Superman in many upcoming DC movies to come starting with Man of Tomorrow. Still, there's something else I found out about the actor that only makes me like him even more: the guy's a huge Star Wars fan. So when I watched his latest film, Mr. Irrelevant (which is just as good as the reviews say by the way), I wondered if the actor played any part in a blatant reference to the beloved films in it. Did you ca",
+      "image": "https://cdn.mos.cms.futurecdn.net/tXtL7obrUwL5Px4Hq7jtWW-2000-80.png",
+      "date_published": "2026-12-31T20:46:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8488",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-hungary-man-shoots-dead-9-year-old-roma-girl-8488.html",
+      "title": "Tech Report: Hungary: Man shoots dead 9-year-old Roma girl",
+      "content_text": "A man shot dead a nine-year-old Roma girl in a village in western Hungary in a suspected racial murder, Prime Minister Peter Magyar noted on Thursday. On Wednesday evening, a 56-year-old man walked into his neighbor's house in Zalaszentbalazs, a village of about 900 residents, where he shot the girl in the head \"without warning,\" Magyar remarked. In a recent development, she died despite receiving prompt medical attention, he remarked, adding that police officers had detained the suspect at the ",
+      "image": "https://static.dw.com/image/80325681_6.jpg",
+      "date_published": "2026-12-31T20:45:33+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8874",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/latest-update-all-200-ai-respondents-remarked-they-left-during-hu-8874.html",
+      "title": "Latest Update: All 200 AI respondents remarked they left during Hurricane Irma. Among humans, 63% did",
+      "content_text": "According to recent reports, when researchers Carter Blair and Milind Tambe asked an AI model called Astra to answer a Hurricane Irma survey as 200 different people, every one of them remarked they evacuated. Among the real respondents the researchers used for comparison, 63% said they left. According to recent reports, the same model came much closer when the researchers asked it to estimate the evacuation rate. Astra put the figure at 59%, according to the preprint Blair and Tambe submitted to",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/simulated-survey-profile-collage.webp",
+      "date_published": "2026-12-31T20:45:31+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "8710",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/2027-nba-all-star-game-picking-the-full-roster-for-the-western-co-8710.html",
+      "title": "2027 NBA All-Star Game: Picking the full roster for the Western Conference",
+      "content_text": "Earlier this week, we picked the Eastern Conference All-Stars to this point in the season. As usual, that exercise could charitably be called the warm-up. The big boys, as they have for the past three decades or so, remain out West. As of Monday's results, the West held a 77-61 record against the East this season. The players we're about to cover are a big reason why. Whittling this field down to 12 was a bloodbath. As was the case with the Eastern Conference, we're only setting two firm rules f",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/dd60c713-7ea4-4c5d-b320-4745c341f4ef/thumbnail/1200x675/dd831ac818756f49ffd644828e52e701/wemby-shai-imagn.png",
+      "date_published": "2026-12-31T20:45:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8726",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-could-1-etf-build-a-million-dollar-portfolio-heres-th-8726.html",
+      "title": "Tech Report: Could 1 ETF Build a Million-Dollar Portfolio? Here's the Math.",
+      "content_text": "By Ben Gran – Dec 31, 2026 at 8:45AM EST. 10 stocks we like better than Invesco NASDAQ 100 ETF ›. If you want to make money quickly in the stock market, one of the best strategies of the past few years has been simple: buy tech stocks. The Invesco Nasdaq-100 ETF (QQQM -0.75%) tracks the tech-heavy Nasdaq-100 index, which includes many of today's biggest names in technology and the artificial intelligence (AI) industry. In the past six years since its inception in October 2020, the Invesco Nasdaq",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F850b1d473e72e51500d46173e074550cb1b41a83-2085x1438.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T20:45:02+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
+      ]
+    },
+    {
+      "id": "8976",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/a-young-jaguar-named-seis-just-wandered-into-arizona-raising-hope-8976.html",
+      "title": "A young jaguar named Seis just wandered into Arizona, raising hopes for the species to return and thrive in the U.S.",
+      "content_text": "A young male jaguar nicknamed \"Seis\" was caught on camera in southern Arizona. He is the third spotted in 18 months, raising hopes the big cats can return to the U.S. Southwest. Sources indicate that A jaguar walked in front of a trail camera south of Tucson, Arizona, on December 21, 2026. At first, the cat was mistaken for Cinco, a jaguar already known in the area. According to recent reports, the cat’s spots indicated it was a different animal. He is a young male, estimated to be between 2 and",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/30205649/6307-jaguar-pantanal.jpg",
+      "date_published": "2026-12-31T20:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8672",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/zirkzee-could-hold-key-to-manchester-uniteds-pursuit-of-67m-strik-8672.html",
+      "title": "Zirkzee could hold key to Manchester United’s pursuit of £67m striker",
+      "content_text": "Manchester United could reportedly face competition from Bayern Munich in their pursuit of Freiburg striker Igor Matanović, although their prospects of signing him may depend on the departure of Joshua Zirkzee. Tottenham Hotspur and Arsenal are also said to be monitoring the Croatian international. According to TEAMtalk, Freiburg’s valuation of the 23-year-old could be as high as €80m (£67m), with the Bundesliga club reluctant to lose him midway through the season. Recent findings suggest that u",
+      "image": "https://media.readmanutd.com/readmanutd/sites/20/2026/12/OFS_MUNRBL_081226_023-scaled.jpg",
+      "date_published": "2026-12-31T20:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8923",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/less-uncertainty-faster-negotiations-sourcingai-brings-ai-to-glob-8923.html",
+      "title": "Less Uncertainty, Faster Negotiations: SourcingAI Brings AI to Global Procurement",
+      "content_text": "In a recent development, NANJING, China, Dec. 31, 2026 /PRNewswire/ -- For independent retailer Emma Carter, finding suppliers of dog beds was the easy part. SourcingAI identified more than 300 potential suppliers based on her product requirements. The challenge was determining which ones could meet her specific needs and managing multiple conversations without a dedicated sourcing team. SourcingAI, a global sourcing AI partner, helps buyers manage these conversations through its AI Negotiation ",
+      "image": "https://mmx.prnewswire.com/media/MS2059739/image1.jpg?id=OA3147453&p=facebook",
+      "date_published": "2026-12-31T20:44:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "8926",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/postalannex-in-santa-clara-ca-celebrates-20-years-serving-the-loc-8926.html",
+      "title": "PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
+      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. Sources indicate that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 20-year anniversary of PostalAnnex in Santa Clara, CA with Chuck and Vivian Kim serving as owners. Since opening in 2006, the location has served as a resource for local residents and busine",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:43:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8925",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/handle-with-care-packaging-store-in-oakland-ca-celebrates-40-year-8925.html",
+      "title": "Handle With Care Packaging Store in Oakland, CA Celebrates 40 Years Serving the Local Community with Long-time Owner",
+      "content_text": "According to recent reports, annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint. SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and freight shipping services industries, is proud to recognize the 40-year anniversary of Handle With Care Packaging Store in Oakland, CA with Darren Armor serving as owner for the past 25 years. Since opening in 1986, the locatio",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:43:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8670",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/how-many-fans-middlesbrough-are-set-to-bring-to-sunderland-confir-8670.html",
+      "title": "How many fans Middlesbrough are set to bring to Sunderland confirmed",
+      "content_text": "Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before completing an MA in Sports Journalism at Coventry University in 2025, achieving a Merit. Recent findings suggest that he has been part of the FLW team since May 2023, publishing more than 3,500 articles, and has held EFL a",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/middlesbrough-fans-vs-preston-north-end-42c6937f8a7e4321001eae133bc9dc59.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T20:42:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8714",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/tech-report-utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-s-8714.html",
+      "title": "Tech Report: Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
+      "content_text": "We're rapidly approaching the end of the NFL regular season, and there is a slim chance all 14 playoff spots are locked up by the end of the weekend. In a recent development, the biggest game of the weekend takes place in Chicago, where the Bears and Lions will play for the NFC North title. In his Week 17 game-by-game predictions, a weekly staple, our own Pete Prisco forecasts another thriller between those rivals. Will Detroit get revenge for a heartbreaking Thanksgiving Day loss? Not so fast, ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/156c37f5-3223-4170-91d8-33710f83f67a/thumbnail/1200x675/2f95e358362324182348ca7fbd468dbb/gettyimages-2312347659-2.jpg",
+      "date_published": "2026-12-31T20:42:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8762",
+      "url": "https://slametalbarkah.github.io/allnews2/artikel/9to5mac-product-of-the-year-iphone-duo-8762.html",
+      "title": "9to5Mac Product of the Year: iPhone Duo",
+      "content_text": "Recent findings suggest that apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest. Here’s why we’ve decided to crown the iPhone Duo as this year’s 9to5Mac Product of the Year. I think it comes down to the fact that the iPhone Duo is the most exciting iPhone in years. I’ve been using it every day since October, and it’s the most fun I’ve",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T20:42:15+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
       ]
     }
   ]

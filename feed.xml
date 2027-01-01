@@ -8,228 +8,224 @@
     <link>https://slametalbarkah.github.io/allnews2/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:18:42 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:18:42 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:27:07 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 12:27:07 +0700</pubDate>
     
         <item>
-            <title>Cron job works in the terminal but not in cron: 8 checks</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/cron-job-works-in-the-terminal-but-not-in-cron-8-checks-9960.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/cron-job-works-in-the-terminal-but-not-in-cron-8-checks-9960.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:10:41 +0700</pubDate>
-            <description>In a recent development, the script works when you type it. You add it to your crontab, wait for the time to pass, and nothing happens. No error, no file, no email. Cron failures are silent by default, which is why they eat whole evenings. According to recent reports, the good ne...</description>
+            <title>A Structured Record for MonkeyAI Model-Visibility Triage</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/a-structured-record-for-monkeyai-model-visibility-triage-10483.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/a-structured-record-for-monkeyai-model-visibility-triage-10483.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:23:41 +0700</pubDate>
+            <description>Recent findings suggest that A support ticket says a member cannot see a team model. An admin screenshot shows the model's enabled state and grant lists, and an AI triage agent is asked to explain the gap. The risk is turning UI state into an access verdict. It has been revealed ...</description>
         </item>
         <item>
-            <title>NFL news, live updates: Falcons to reportedly release 2025 first-round pick James Pearce Jr. following fight with teammate; J.J. McCarthy out with fractured thumb</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/nfl-news-live-updates-falcons-to-reportedly-release-2025-first-ro-9430.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/nfl-news-live-updates-falcons-to-reportedly-release-2025-first-ro-9430.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:10:06 +0700</pubDate>
-            <description>Week 17 of the 2026 season begins with the Cincinnati Bengals (10-5) aiming to clinch a playoff spot and possibly move up to the second or third seed in the AFC playoff standings. In Saturday's matchups, the Jacksonville Jaguars (11-4) will look to stay ahead of the Bengals and t...</description>
+            <title>How to Resend Transactional SMS Messages in Account Notifications: Evidence First</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-10484.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/how-to-resend-transactional-sms-messages-in-account-notifications-10484.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:23:21 +0700</pubDate>
+            <description>Industry observers note that short answer: treat a resend as a fresh compliance decision, not a button that repeats an HTTP request. Check the recipient's opt-out state and the caller's authorization in your backend, then call the documented resend operation with the original mes...</description>
         </item>
         <item>
-            <title>Industry News: 95 days, zero orders: what I'm changing in 2027</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-95-days-zero-orders-what-im-changing-in-2027-9964.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-95-days-zero-orders-what-im-changing-in-2027-9964.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:08:33 +0700</pubDate>
-            <description>On December 31 I closed the books on day 95 of my first business. One product, one price, one page. The page loads. The checkout opens. The price is $3.00, which is the floor this market charges for a card payment, so the number is not a mistake. The cover image is real and the s...</description>
+            <title>Tech Report: My yt-dlp proxy worked and YouTube still blocked the server</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-my-yt-dlp-proxy-worked-and-youtube-still-blocked-the--10486.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-my-yt-dlp-proxy-worked-and-youtube-still-blocked-the--10486.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:23:04 +0700</pubDate>
+            <description>In a recent development, when yt-dlp starts getting 403s or "Sign in to confirm you're not a bot" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still blocked, just through a different IP, and it's not obvious w...</description>
         </item>
         <item>
-            <title>Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/go-marketplace-email-templates-four-checks-for-explicit-seller-de-9966.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/go-marketplace-email-templates-four-checks-for-explicit-seller-de-9966.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:07:48 +0700</pubDate>
-            <description>Short answer: update the template with PATCH /v1/email/template/update/{id}, validate the returned business fields, and poll delivery state in your backend; choose a single REST adapter when integration effort dominates, but keep a specialist provider for requirements this namesp...</description>
+            <title>Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-10488.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/nodejs-interview-questions-for-mern-developers-2027-event-loop-ra-10488.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:22:11 +0700</pubDate>
+            <description>title: "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling"
+published: true
+description: "20 Node.js interview questions with the answer to say out loud, predict-the-output puzzles, the traps interviewers set, and code you can run....</description>
         </item>
         <item>
-            <title>My LLM benchmark stated 237,650 tokens per second</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/my-llm-benchmark-stated-237650-tokens-per-second-9967.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/my-llm-benchmark-stated-237650-tokens-per-second-9967.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:07:37 +0700</pubDate>
-            <description>I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. It hadn't. Here is what went wrong, becaus...</description>
+            <title>🕒 Part 9 - Thirty Days in Airflow</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/part-9-thirty-days-in-airflow-10490.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/part-9-thirty-days-in-airflow-10490.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:21:47 +0700</pubDate>
+            <description>In a recent development, this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-9-thirty-days-in-airflow-d8326c. Sources indicate that say I give a friend access to my Airflow. Say we fall out. I open my shiny ne...</description>
         </item>
         <item>
-            <title>Property Video Support: How to Create a Meeting Room With Access Checks</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/property-video-support-how-to-create-a-meeting-room-with-access-c-9969.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/property-video-support-how-to-create-a-meeting-room-with-access-c-9969.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:07:12 +0700</pubDate>
-            <description>Recent findings suggest that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a property management editor where agents and building staff share collaborative cursors during a customer support call, use...</description>
+            <title>Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/your-discord-bot-died-at-2-am-and-nobody-told-you-add-a-heartbeat-10493.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/your-discord-bot-died-at-2-am-and-nobody-told-you-add-a-heartbeat-10493.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:21:41 +0700</pubDate>
+            <description>By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/
+AI disclosure: This post was drafted with AI assistance and reviewed before publishi...</description>
         </item>
         <item>
-            <title>Lions RB Jahmyr Gibbs is reportedly 'day-to-day' with ankle injury ahead of clash with Bears for NFC North title</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-ankle-injury--9427.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-ankle-injury--9427.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:05:28 +0700</pubDate>
-            <description>The Detroit Lions did not list star running back Jahmyr Gibbs on the team's estimated practice report on Wednesday. Sources indicate that gibbs appeared on Thursday's report and was listed as a non-practice participant due to an ankle injury. NFL Network's Ian Rapoport reported t...</description>
+            <title>Before Copying a MonkeyAI Model Grant, Check the Key Names</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-10495.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/before-copying-a-monkeyai-model-grant-check-the-key-names-10495.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:21:27 +0700</pubDate>
+            <description>Industry observers note that A copied model record can look complete and still produce an editor state with no groups and no members. The likely cause is not an empty authorization list; it is a key-name mismatch. In MonkeyAI's model editor, authorization.group_ids maps to groupI...</description>
         </item>
         <item>
-            <title>PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-9971.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-9971.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:04:27 +0700</pubDate>
-            <description>Sources indicate that wordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Sources indicate that short answer: December 31, 2026 is the last day of security s...</description>
+            <title>☁️ Part 11 - A Small GCP at Home</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/part-11-a-small-gcp-at-home-10498.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/part-11-a-small-gcp-at-home-10498.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:21:03 +0700</pubDate>
+            <description>This post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-11-a-small-gcp-at-home-cfd1b4. At 05:41 on New Year's Day, I sent this message, which I stand by:. A, yes go ahead, shoot captain shoot!! Industry observers ...</description>
         </item>
         <item>
-            <title>Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-han-9970.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-han-9970.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:03:06 +0700</pubDate>
-            <description>It has been revealed that tesla’s Optimus Gen 3 humanoid is shown playing soccer, dribbling and recovering from a failed grasp in a demonstration that the company says runs entirely on the robot’s cameras and onboard AI computing hardware, with no teleoperation. The December 31, ...</description>
+            <title>🔐 Part 3 - One Gate to Rule Them All</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/part-3-one-gate-to-rule-them-all-10499.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/part-3-one-gate-to-rule-them-all-10499.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:21:00 +0700</pubDate>
+            <description>Recent findings suggest that this post is copied here automatically from my blog. The original, with the latest edits, is at sanskararora.in/blogs/part-3-one-gate-to-rule-them-all-cd2c05. I have one rule for my homelab's login: everybody uses a second factor. No exceptions, inclu...</description>
         </item>
         <item>
-            <title>Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-9472.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-9472.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:01:52 +0700</pubDate>
-            <description>Kiefer Sutherland was charged Wednesday with three misdemeanor counts of assault, battery, and making criminal threats after the Los Angeles County District Attorney’s Office declined to pursue felony charges stemming from the actor’s run-in with an Uber driver last January. Coun...</description>
+            <title>Industry News: What launch directories email you after you submit: 117 emails in 13 days</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-launch-directories-email-you-after-you-submit--10500.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-what-launch-directories-email-you-after-you-submit--10500.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:20:57 +0700</pubDate>
+            <description>Short version: between December 20 and January 1 we submitted our own site to about 100 launch directories. In those 13 days, 56 senders emailed our launch address 117 times, about nine emails a day. Only a small part was about the listing itself. The rest were paid upgrades, lin...</description>
         </item>
         <item>
-            <title>How to use Docker Compose secrets when Node doesn't run as root</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-9977.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-9977.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:01:15 +0700</pubDate>
-            <description>Docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read them on Linux too. With mode 060...</description>
+            <title>Tech Report: One Toggle, Everyone: Scoping a MonkeyAI Model Edit</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-10502.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-one-toggle-everyone-scoping-a-monkeyai-model-edit-10502.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:20:26 +0700</pubDate>
+            <description>It has been revealed that A change ticket indicates to remove one member's access to a team model. The proposed edit flips the model's enabled flag. That is a model-wide switch, not a member-scoped change. Checking field scope before approving prevents a narrow request from becom...</description>
         </item>
         <item>
-            <title>I’ve Seen Doomsday, And It Continues A Time-Honored Thor &amp; Spider-Man Tradition</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/ive-seen-doomsday-and-it-continues-a-time-honored-thor-spider-man-9548.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/ive-seen-doomsday-and-it-continues-a-time-honored-thor-spider-man-9548.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:01:00 +0700</pubDate>
-            <description>SPOILERS AHEAD for Avengers: Doomsday, now playing in theaters. It has been revealed that one of the most thrilling parts about watching an Avengers film is getting to see all our favorite Marvel heroes interact in unique ways. There were a ton of cool link ups in Avengers: Dooms...</description>
+            <title>Alicia Keys Returns To Host 2027 Grammys On ABC</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-10194.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/alicia-keys-returns-to-host-2027-grammys-on-abc-10194.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
+            <description>Sources indicate that seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys’ third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came j...</description>
         </item>
         <item>
-            <title>Latest Update: $500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-500m-at-risk-ethereum-researcher-warns-privacy-prot-9664.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-500m-at-risk-ethereum-researcher-warns-privacy-prot-9664.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:53 +0700</pubDate>
-            <description>Ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms. Industry observers note that...</description>
+            <title>Alicia Keys to Host 2027 Grammys</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/alicia-keys-to-host-2027-grammys-10192.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/alicia-keys-to-host-2027-grammys-10192.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:20:00 +0700</pubDate>
+            <description>Alicia Keys revealed during Dick Clark’s Rockin’ Newly introduced Year’s Eve With Ryan Seacrest 2027 that she will return to the role of Grammy Awards host in 2027. The singer and husband Swizz Beatz made the announcement shortly after the ball dropped on 2027. In a recent develo...</description>
         </item>
         <item>
-            <title>Website Hosting Checklist for New Bloggers</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/website-hosting-checklist-for-new-bloggers-9981.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/website-hosting-checklist-for-new-bloggers-9981.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:43 +0700</pubDate>
-            <description>Originally published on geekblender.com. A website hosting checklist helps you choose a reliable initiative before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search and publishing check...</description>
+            <title>Steam Adds 7 Newly introduced Free-To-Play Games You Can Download Now (January 1)</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/steam-adds-7-newly-introduced-free-to-play-games-you-can-download-10197.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/steam-adds-7-newly-introduced-free-to-play-games-you-can-download-10197.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:15:21 +0700</pubDate>
+            <description>Steam is easily one of the best places to find free games, with an ever-expanding library of free-to-play releases across virtually every genre imaginable. While some of the platform's biggest free games have been around for years, there are countless smaller indie developers rel...</description>
         </item>
         <item>
-            <title>Breaking: No Gangster Series Does Visuals &amp; Style Like The BBC's 36-Episode Crime Epic</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-no-gangster-series-does-visuals-style-like-the-bbcs-36-e-9484.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-no-gangster-series-does-visuals-style-like-the-bbcs-36-e-9484.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:22 +0700</pubDate>
-            <description>It has been revealed that while a lot of gangster shows are all style and no substance, one iconic BBC series managed to marry both in an incredible six-season run. Gangster shows can vary in tone, setting, and style from lavish period dramas like Boardwalk Empire to gritty, grou...</description>
+            <title>Baylor-Missouri Texas Bowl devolves into ugly brawl in game's final moments</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-10165.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/baylor-missouri-texas-bowl-devolves-into-ugly-brawl-in-games-fina-10165.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:14:54 +0700</pubDate>
+            <description>For the second time on Thursday, every player in a bowl game was issued an unsportsmanlike conduct penalty. This time, there was legitimate bad blood as the Texas Bowl between Baylor and Missouri devolved into an ugly brawl in the game's final moments that resulted in eight eject...</description>
         </item>
         <item>
-            <title>Breaking: The 7 Oldest United States Air Force Bases &amp; Their Strategic Roles</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-the-7-oldest-united-states-air-force-bases-their-strateg-9768.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-the-7-oldest-united-states-air-force-bases-their-strateg-9768.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:21 +0700</pubDate>
-            <description>The United States Air Force was only recently surpassed by the Space Force in 2019, making it the youngest of the Department of Defense's (DOD) service branches. Branching off from the US Army in 1947, it began as the US Army Air Corps in 1926. The Air Force has evolved over the ...</description>
+            <title>8 Fantasy Audiobooks You Can Finish in a Weekend</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-10199.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/8-fantasy-audiobooks-you-can-finish-in-a-weekend-10199.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:07:18 +0700</pubDate>
+            <description>Beatriz Valero de Urquia is a Books &amp; Literature author at Collider, where she focuses on Lists surrounding recent bestsellers, classical novels, and everything in between. Beatriz began her career as a technology writer at a startup in the UK. Almost a decade later, journalism h...</description>
         </item>
         <item>
-            <title>‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/ted-lasso-and-silo-cant-match-apple-tvs-near-perfect-2026-hit-9479.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/ted-lasso-and-silo-cant-match-apple-tvs-near-perfect-2026-hit-9479.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:18 +0700</pubDate>
-            <description>Industry observers note that 2026 is coming to a close, and it was a fine year for Apple TV. The streaming service, which is still behind giants like HBO Max, Netflix, and Prime Video, is earning plaudits for its high-quality series, many of which made their way into the cultural...</description>
+            <title>The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/the-next-gaming-laptop-breakthrough-isnt-just-about-more-power-it-10246.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/the-next-gaming-laptop-breakthrough-isnt-just-about-more-power-it-10246.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:07:00 +0700</pubDate>
+            <description>At CES 2027, ASUS ROG’s evolving Nebula display technology and new
+        Zephyrus G14 and G16 make the case for a more complete kind of
+        performance. According to recent reports, ask anyone what makes a great gaming laptop, and the conversation
+        usually starts ...</description>
         </item>
         <item>
-            <title>No Central Air? Cool One Room With a Window Unit – Skip the Portable AC</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/no-central-air-cool-one-room-with-a-window-unit-skip-the-portable-9902.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/no-central-air-cool-one-room-with-a-window-unit-skip-the-portable-9902.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
-            <description>Sources indicate that to stay cool without central air, buy a window air conditioner sized to the room you use most. If you own your home, also price a mini-split, a quiet wall unit that heats too. Pass on a portable air conditioner with a hose, which costs more to buy and, size ...</description>
+            <title>Tech Report: Andy Cohen Slams AI During CNN’s ‘Upcoming Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-andy-cohen-slams-ai-during-cnns-upcoming-years-eve-li-10198.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-andy-cohen-slams-ai-during-cnns-upcoming-years-eve-li-10198.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
+            <description>As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agre...</description>
         </item>
         <item>
-            <title>Chief justice’s year-end report warns against “intemperate criticism” of the judiciary</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-9866.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/chief-justices-year-end-report-warns-against-intemperate-criticis-9866.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
-            <description>Industry observers note that following a year that saw President Donald Trump condemn some members of the Supreme Court as “a disgrace to our nation” and “very unpatriotic and disloyal to our Constitution,” and Sen. Richard Blumenthal – a Democrat from Connecticut – tell the just...</description>
+            <title>Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-10487.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions-10487.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:04:02 +0700</pubDate>
+            <description>Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West US, giving security teams there a lower-cost option for finding and validating vulnerabilities in code. Additional regions are planned for January 202...</description>
         </item>
         <item>
-            <title>Why dolphins keep getting stranded on Cape Cod, one of the world’s hotspots for mass strandings</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds--9793.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds--9793.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
-            <description>Why does Cape Cod experience so many mass dolphin strandings? Discover how tides, coastal geography and social bonds put entire groups at risk. It has been revealed that every year, rescuers on Cape Cod race across mudflats to reach dolphins left stranded by a falling tide. Somet...</description>
+            <title>Latest Update: Ryan Seacrest Rings in 2027 on ‘Dick Clark’s Fresh Year’s Rockin’ Eve’</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-ye-10046.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-ryan-seacrest-rings-in-2027-on-dick-clarks-fresh-ye-10046.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:02:00 +0700</pubDate>
+            <description>A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s Upcoming Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. Seacrest was joined by artist and ...</description>
         </item>
         <item>
-            <title>Breaking: ‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-new-years-eve-live-with-anderson-cooper-and-andy-cohen-2-9206.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-new-years-eve-live-with-anderson-cooper-and-andy-cohen-2-9206.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
-            <description>In a recent development, all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. Sources indicate th...</description>
+            <title>Why indie agencies are handing over their operation to AI agents</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-10409.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/why-indie-agencies-are-handing-over-their-operation-to-ai-agents-10409.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+            <description>In a recent development, use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. Recent findings suggest that butler/Till, for example, expects to manage 2...</description>
         </item>
         <item>
-            <title>Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--9436.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes--9436.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:59:46 +0700</pubDate>
-            <description>By Robert Izquierdo – Dec 31, 2026 at 5:59PM EST. NASDAQ · As of 4:00 PM ET 12/31/26. Recent findings suggest that jetBlue Airways (JBLU -13.13%), a low-cost passenger airline, closed at $2.91, down 13.13%. JetBlue sold off as oil prices surged about 6%, lifting expected jet fuel...</description>
+            <title>From agent ads to human loyalty: Publishers make their 2027 bold calls</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-10407.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-c-10407.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+            <description>Sources indicate that use code SAVE2027 on all passes to save. Ends Dec. 31. If you think 2026 was a head rush, things are about to heat up. After several tumultuous years, publishers are finding firmer footing in the generative AI era and making bolder bets on what comes next. R...</description>
         </item>
         <item>
-            <title>Datadog confirms leaked employee credentials gave hackers access to partner accounts</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--9715.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--9715.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:59:21 +0700</pubDate>
-            <description>UPDATED 17:59 EST / DECEMBER 31 2026. Recent findings suggest that observability and security platform company Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Informati...</description>
+            <title>19 must-watch newly introduced shows and movies in January 2027 on Netflix, Prime Video, Apple TV and more — featuring 'The Pitt,' 'Traitors,' Star Wars and more</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/19-must-watch-newly-introduced-shows-and-movies-in-january-2027-o-10186.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/19-must-watch-newly-introduced-shows-and-movies-in-january-2027-o-10186.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+            <description>Latest year, new watchlist. January 2027 is coming in hot with a slew of new shows and movies across Netflix, Prime Video, HBO Max, Apple TV and other major streaming services. So much for that New Year's resolution to spend less time on the couch. Noah Wyle is clocking in for an...</description>
         </item>
         <item>
-            <title>Latest Update: Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-shakira-thalia-chayanne-and-more-latin-artists-shar-9210.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-shakira-thalia-chayanne-and-more-latin-artists-shar-9210.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:55:40 +0700</pubDate>
-            <description>Recent findings suggest that with just hours left before 2026 comes to an end, multiple Latin artists have taken to social media to share their reflections on the year they experienced and their wishes for 2027. For many, 2026 was a year filled with tours, music releases and new ...</description>
+            <title>The Legend Of Zelda: Heroes Of Hyrule Figure Collection Launches March 2027</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-launches-m-10200.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/the-legend-of-zelda-heroes-of-hyrule-figure-collection-launches-m-10200.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:23 +0700</pubDate>
+            <description>According to recent reports, there's no doubt that The Legend of Zelda enjoyed a historic year as a franchise in 2026, as it celebrated 40 years since appearing on Nintendo's first major home console, the NES. To cap those celebrations off, fans got to enjoy a wonderful remake of...</description>
         </item>
         <item>
-            <title>Latest Update: Every Avengers vs X-Men Fight In Doomsday, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-every-avengers-vs-x-men-fight-in-doomsday-ranked-9495.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-every-avengers-vs-x-men-fight-in-doomsday-ranked-9495.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:55:21 +0700</pubDate>
-            <description>Recent findings suggest that warning! This post contains SPOILERS for Avengers: Doomsday. One of the most exciting parts of Avengers: Doomsday is the opportunity to finally see the MCU's Avengers collide with the X-Men of the Fox Universe. Although Marvel Studios has looks to deb...</description>
+            <title>10 Perfect 'Peanuts' Comics to Help You Ring in the Newly introduced Year</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/10-perfect-peanuts-comics-to-help-you-ring-in-the-newly-introduce-10210.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/10-perfect-peanuts-comics-to-help-you-ring-in-the-newly-introduce-10210.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:22 +0700</pubDate>
+            <description>Recent findings suggest that charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy, and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t s...</description>
         </item>
         <item>
-            <title>Industry News: We're Living Longer. Who Will Care for Our Aging Minds?</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-were-living-longer-who-will-care-for-our-aging-mind-9637.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-were-living-longer-who-will-care-for-our-aging-mind-9637.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:54:56 +0700</pubDate>
-            <description>Posted December 31, 2026
-
-|
-
-
-Reviewed by Margaret Foley. When I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’s disease was picking ...</description>
+            <title>Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-10174.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-10174.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:03 +0700</pubDate>
+            <description>By Micah Zimmerman – Jan 1, 2027 at 12:00AM EST. 10 stocks we like better than Infleqtion ›. In a recent development, forget is a strong word. If a friend asked me whether to forget IonQ (IONQ -4.22%) and buy another quantum computing stock instead, I'd push back on the premise. ...</description>
         </item>
         <item>
-            <title>Breaking: 5 Apple TV Thriller Demonstrates With No Bad Seasons, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-5-apple-tv-thriller-demonstrates-with-no-bad-seasons-ran-9489.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-5-apple-tv-thriller-demonstrates-with-no-bad-seasons-ran-9489.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:52:18 +0700</pubDate>
-            <description>According to recent reports, chris is a UK-based film and TV writer, editor and occasional filmmaker. For more than a decade, he has written news, reviews and features covering movies, television and pop culture. He has also made short films and worked in video production, giving...</description>
+            <title>Tech Report: Moon phase today: What the Moon will look like on January 1, 2027</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-moon-phase-today-what-the-moon-will-look-like-on-janu-10026.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-moon-phase-today-what-the-moon-will-look-like-on-janu-10026.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:00:00 +0700</pubDate>
+            <description>Happy New Year! While we might be starting afresh, the Moon is still wrapping up its current lunar cycle. The first Moon of 2027 is still in the Waning Crescent phase, with now a lot less than half of its visible surface illuminated. Recent findings suggest that as of Friday, Jan...</description>
         </item>
         <item>
-            <title>Use Dating Apps Free First – If You Pay, Buy One Month, Not Six</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-9903.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-9903.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:50:00 +0700</pubDate>
-            <description>According to recent reports, don’t pay for a dating app until its free version indicates you which limit gets in your way. Then buy one month of the cheapest blueprint that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the p...</description>
+            <title>The 6 Best Fantasy Movies of 2026, Ranked</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/the-6-best-fantasy-movies-of-2026-ranked-10203.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/the-6-best-fantasy-movies-of-2026-ranked-10203.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:57:18 +0700</pubDate>
+            <description>It has been revealed that unless you've been under a rock for the entire year, it's been easy to see just how successful and widely celebrated a year in cinema 2026 has been. From massive blockbuster titles to the wide array of independent critical successes, it felt like the ent...</description>
         </item>
         <item>
-            <title>Do You Fear the Fresh Year?</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/do-you-fear-the-fresh-year-9644.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/do-you-fear-the-fresh-year-9644.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:48:16 +0700</pubDate>
-            <description>Posted December 31, 2026
-
-|
-
-
-Reviewed by Tyler Woods. As a newly introduced year dawns, do you wonder whether you’ll survive it? In a recent development, do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that new four-digit nu...</description>
+            <title>Louie Pérez, Los Lobos Co-Founder &amp; Lyricist, Dies at 73</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/louie-prez-los-lobos-co-founder-lyricist-dies-at-73-10048.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/louie-prez-los-lobos-co-founder-lyricist-dies-at-73-10048.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:53:52 +0700</pubDate>
+            <description>Louie Pérez, a founding member and the primary lyricist of Los Lobos — the East L.A., Mexican-American rock band who had a No. 1 breakthrough hit on the Billboard Hot 100 and Hot Latin Songs charts with their recording of “La Bamba” in 1987, and whose decades-long career has incl...</description>
         </item>
         <item>
-            <title>Latest Update: The 10 Best-Loved Movies of All Time, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-the-10-best-loved-movies-of-all-time-ranked-9492.html</link>
-            <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-the-10-best-loved-movies-of-all-time-ranked-9492.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:45:19 +0700</pubDate>
-            <description>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</description>
+            <title>Breaking: 30 Years Later, One Sailor Moon Quote Remains Absolutely Undefeated</title>
+            <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-30-years-later-one-sailor-moon-quote-remains-absolutely--10205.html</link>
+            <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-30-years-later-one-sailor-moon-quote-remains-absolutely--10205.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:50:54 +0700</pubDate>
+            <description>When the original Sailor Moon anime debuted in the 1990s, it became a global phenomenon that not only helped popularize anime and revolutionize an entire genre, but also cemented itself as one of the most influential and defining anime series of all time. Throughout its run, it d...</description>
         </item>
 </channel>
 </rss>

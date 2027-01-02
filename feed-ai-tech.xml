@@ -5,113 +5,118 @@
     <link>https://slametalbarkah.github.io/allnews2/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:56:39 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 11:56:39 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:08:20 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 20:08:20 +0700</pubDate>
     
             <item>
-                <title>Task Attic for macOS: 9.5 MB Native launchd Automation With AI Script Review</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-12268.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-scri-12268.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:44:48 +0700</pubDate>
-                <description>My Mac mini M4 is where I keep the automation I actually rely on. It runs a local API, stays reachable over Tailscale, and hosts the AI agents I test. Writing the scripts that look after it is easy. Keeping track of when each runs, with which arguments, under which account, and w...</description>
+                <title>Latest Update: How I added a local voice companion to my coding agents without trusting the LLM with safety</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-how-i-added-a-local-voice-companion-to-my-coding-ag-12656.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-how-i-added-a-local-voice-companion-to-my-coding-ag-12656.html</guid>
+                <pubDate>Sat, 02 Jan 2027 20:04:27 +0700</pubDate>
+                <description>A few days ago I wrote here about building Artibind, a desktop app that runs Claude Code, Codex, Gemini, Cursor CLI, OpenCode, and local models in one chat using the subscriptions you already pay for. Since then I shipped 1.3.0 with three things I had been putting off because the...</description>
             </item>
             <item>
-                <title>Tech Report: FineRich 8B vs Gemini 3.6: Gemini Leads by 1.04 Points</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-finerich-8b-vs-gemini-36-gemini-leads-by-104-points-12269.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-finerich-8b-vs-gemini-36-gemini-leads-by-104-points-12269.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:44:44 +0700</pubDate>
-                <description>It has been revealed that gemini 3.6 still wins on document reading, but only just. On FRBench, the authors' own benchmark, Gemini 3.6 scores 72.75 and FineRich 8B scores 71.71, a gap of 1.04 points (arXiv 2612.11339, Table 1, self-reported). FineRich 8B is the strongest document...</description>
+                <title>Tech Report: Italian energy firm A2A indicates hackers used AI to steal customer data</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/tech-report-italian-energy-firm-a2a-indicates-hackers-used-ai-to--12489.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/tech-report-italian-energy-firm-a2a-indicates-hackers-used-ai-to--12489.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:54:39 +0700</pubDate>
+                <description>In a recent development, hackers used artificial intelligence to steal personal data from customers of A2A, one of Italy’s largest energy companies. A2A publicly confirmed the theft in a statement on Friday, eight days after it detected the attack. Its website, customer area, and...</description>
             </item>
             <item>
-                <title>Latest Update: Why Isn't My Software Showing Up in ChatGPT? 6 Causes and Fixes</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-why-isnt-my-software-showing-up-in-chatgpt-6-causes-12270.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-why-isnt-my-software-showing-up-in-chatgpt-6-causes-12270.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:44:32 +0700</pubDate>
-                <description>It has been revealed that chatGPT leaves your software out for one of six reasons. It can't open your site, it can't read your pages, or no page answers the question. Or it can't tell what you do, no one else mentions you, or the question is too broad. Work down the list in order...</description>
+                <title>How Gen Z Can Thrive in the Age of AI</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/how-gen-z-can-thrive-in-the-age-of-ai-12564.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/how-gen-z-can-thrive-in-the-age-of-ai-12564.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:29:29 +0700</pubDate>
+                <description>Posted January 2, 2027
+
+|
+
+
+Reviewed by Gary Drevitch. Imagine you’re 22. You’ve spent your life preparing for a career and now find that AI can do some of the very things you were trained to do. Housing is increasingly out of reach, entry-level jobs are changing, and the career ...</description>
             </item>
             <item>
-                <title>Altermagnetic Materials: KAIST's Two-AI Funnel Finds 8 of 51,200</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/altermagnetic-materials-kaists-two-ai-funnel-finds-8-of-51200-12275.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/altermagnetic-materials-kaists-two-ai-funnel-finds-8-of-51200-12275.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:44:04 +0700</pubDate>
-                <description>In a recent development, on December 20, 2026, KAIST in Daejeon announced that a team led by Professor Myung Joon Han had identified eight new candidates for altermagnetic materials, starting from 51,200 AI-generated crystal structures (KAIST release via EurekAlert). Neither of t...</description>
+                <title>AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/ai-data-center-firms-dangle-10000-per-household-payouts-and-10-ye-12669.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/ai-data-center-firms-dangle-10000-per-household-payouts-and-10-ye-12669.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:20:00 +0700</pubDate>
+                <description>Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comprehensive defeat that AI data centers faced during the U.S. midterm elections. H...</description>
             </item>
             <item>
-                <title>Calling the Microsoft Store purchase API from a Python desktop app (PySide6 / PyQt6) without losing your mind</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-12276.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/calling-the-microsoft-store-purchase-api-from-a-python-desktop-ap-12276.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:43:11 +0700</pubDate>
-                <description>Most Store purchase samples are C#/UWP. If you ship a Win32 Python app with PySide6 or PyQt6, you are on your own. Here is the working shape, plus the three failure modes that do not raise anything. If the app is not packaged, get_default() still works as long as the process has ...</description>
+                <title>Xbox CEO Asha Sharma Claims AI Will Make Hardware “More Affordable”</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/xbox-ceo-asha-sharma-claims-ai-will-make-hardware-more-affordable-12541.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/xbox-ceo-asha-sharma-claims-ai-will-make-hardware-more-affordable-12541.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:13:10 +0700</pubDate>
+                <description>Xbox CEO Asha Sharma claims in a newly introduced Twitter post that AI could see the price of hardware become "more affordable," despite the ongoing global memory shortage causing the exact opposite. According to recent reports, project Helix is reportedly expected to cost somewh...</description>
             </item>
             <item>
-                <title>Claude Code 2.1.354 Makes Opus 5.6 Default: What Changes</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/claude-code-21354-makes-opus-56-default-what-changes-12277.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/claude-code-21354-makes-opus-56-default-what-changes-12277.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:43:03 +0700</pubDate>
-                <description>In a recent development, claude Code 2.1.354 makes Claude Opus 5.6 the default Opus model and Claude Sonnet 5.6 the default Sonnet model on most prepares and providers. The verdict for most individual and Team users: upgrade to 5.6, but re-set your effort level on the first run, ...</description>
+                <title>AI racks are outgrowing data centre wiring, so 800-volt power is coming</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/ai-racks-are-outgrowing-data-centre-wiring-so-800-volt-power-is-c-12501.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/ai-racks-are-outgrowing-data-centre-wiring-so-800-volt-power-is-c-12501.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:07:27 +0700</pubDate>
+                <description>Recent findings suggest that some data centre operators are planning AI racks that will use 1 megawatt of power each, The Register reports. A traditional server rack needs 10 kilowatts or less. Today’s data centre wiring was not built for that, so the industry is getting ready to...</description>
             </item>
             <item>
-                <title>Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/your-one-person-business-might-not-need-more-leads-in-2027-heres--12076.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/your-one-person-business-might-not-need-more-leads-in-2027-heres--12076.html</guid>
-                <pubDate>Sat, 02 Jan 2027 10:00:00 +0700</pubDate>
-                <description>Opinions expressed by Entrepreneur contributors are their own. According to recent reports, the danger of AI in 2027 isn’t just bad work. It’s getting the wrong work done brilliantly. Recent findings suggest that AI can produce a month’s worth of content before lunch. Every task ...</description>
+                <title>PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-12671.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-12671.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:30:00 +0700</pubDate>
+                <description>Sources indicate that on Dec. 31, PewDiePie, the popular YouTuber, released Ajax, a free and uncensored AI model that will run on a normal PC. He first demonstrated it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model...</description>
             </item>
             <item>
-                <title>Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-tu-12098.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-tu-12098.html</guid>
-                <pubDate>Sat, 02 Jan 2027 09:59:00 +0700</pubDate>
-                <description>BEIJING, Jan. 1, 2027 /PRNewswire/ -- Wind and sand are a daily reality in Dubai. Every morning, fine dust slips through window gaps and settles on living-room floors â a detail Icey Bin, head of global branding at a Shenzhen-based cleaning robotics company, zeroed in on when s...</description>
+                <title>Industry News: Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-linux-kernel-dev-revives-his-47-year-old-sun-3-work-12672.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-linux-kernel-dev-revives-his-47-year-old-sun-3-work-12672.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:00:00 +0700</pubDate>
+                <description>According to recent reports, the Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in pe...</description>
             </item>
             <item>
-                <title>Breaking: TIM's Billing AI Cuts Call Handling Time by 86%</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-tims-billing-ai-cuts-call-handling-time-by-86-11888.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-tims-billing-ai-cuts-call-handling-time-by-86-11888.html</guid>
-                <pubDate>Sat, 02 Jan 2027 09:04:25 +0700</pubDate>
-                <description>By The Motley Fool Team – Jan 1, 2027 at 9:04PM EST. 10 stocks we like better than TIM Participações ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, TIM (TIMB -0.32%) reported a 5.3% year-over-year increase in quarterly service revenue. Expanding profit marg...</description>
+                <title>Breaking: EU looks copyright changes to help creators get paid by AI companies</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-eu-looks-copyright-changes-to-help-creators-get-paid-by--12519.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-eu-looks-copyright-changes-to-help-creators-get-paid-by--12519.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:57:12 +0700</pubDate>
+                <description>The Berlaymont building in Brussels, home of the European Commission. In a recent development, EU rules let companies copy and analyse work if they have legal access to it and the owner has not refused. AI companies rely on that rule to train their models. It dates from 2019, mor...</description>
             </item>
             <item>
-                <title>Ecer.com Advances E-E-A-T Strategies Following Google's December Core Revision</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/ecercom-advances-e-e-a-t-strategies-following-googles-december-co-12100.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/ecercom-advances-e-e-a-t-strategies-following-googles-december-co-12100.html</guid>
-                <pubDate>Sat, 02 Jan 2027 08:30:00 +0700</pubDate>
-                <description>According to recent reports, BEIJING, Jan. 1, 2027 /PRNewswire/ -- Google advanced its December 2026 Core Update through its Search Status Dashboard, continuing to improve how its search systems understand longer, more complex queries while placing greater emphasis on high-qualit...</description>
+                <title>United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--12583.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--12583.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:29:00 +0700</pubDate>
+                <description>As AI reshapes the workplace and layoffs mount, finding ways to stand out has become increasingly critical. But those looking to get ahead should think twice before leaning on ChatGPT for their reading, United Airlines CEO Scott Kirby says. The 59-year-old airline executive indic...</description>
             </item>
             <item>
-                <title>Industry News: Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-noah-labs-brings-offline-ai-coding-agents-to-legacy-12272.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-noah-labs-brings-offline-ai-coding-agents-to-legacy-12272.html</guid>
-                <pubDate>Sat, 02 Jan 2027 07:10:00 +0700</pubDate>
-                <description>For many software teams, bringing AI into the development environment is as simple as connecting a coding assistant to a repository. For organizations that cannot send their source code outside their own infrastructure, the same decision is considerably more complicated. Those re...</description>
+                <title>How to Use Gemini to Save the Location of Anything in Google Find Hub</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-12298.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-12298.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:00:00 +0700</pubDate>
+                <description>Industry observers note that google’s Find Hub is available on the web, on Android, and on Wear OS, and it lets you rapidly see the location of all your phones, tablets, earbuds, smartwatches, and anything else with a Google-compatible tracker. You can even use the feature to tra...</description>
             </item>
             <item>
-                <title>Industry News: Claude Code and Codex notifications on a Mac, and four reasons yours never show up</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/industry-news-claude-code-and-codex-notifications-on-a-mac-and-fo-11753.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/industry-news-claude-code-and-codex-notifications-on-a-mac-and-fo-11753.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:15:47 +0700</pubDate>
-                <description>You start an agent, switch to another window, and come back twenty minutes later to find it has been waiting for a yes since the first minute. Both Claude Code and Codex can tap you on the shoulder instead. The setup is short. The trouble is that when it's wrong, nothing tells yo...</description>
+                <title>Franklin Templeton Predicts AI Could Expose Bitcoin Creator in 2027</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/franklin-templeton-predicts-ai-could-expose-bitcoin-creator-in-20-12572.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/franklin-templeton-predicts-ai-could-expose-bitcoin-creator-in-20-12572.html</guid>
+                <pubDate>Sat, 02 Jan 2027 15:02:29 +0700</pubDate>
+                <description>Franklin Templeton expects AI to uncover Satoshi Nakamoto's identity through historical data analysis. AI could examine Satoshi's old messages, Bitcoin code and early blockchain activity. Franklin Templeton expects Bitcoin to introduce optional quantum-resistant addresses in 2027...</description>
             </item>
             <item>
-                <title>Can ChatGPT make a phone call in Italy? How we wired a real phone line into a chat</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone--11754.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/can-chatgpt-make-a-phone-call-in-italy-how-we-wired-a-real-phone--11754.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:15:09 +0700</pubDate>
-                <description>Recent findings suggest that on its own, ChatGPT does not make phone calls. It can write the script for one, but the dialling is still yours. It has been revealed that I run a small firm in Modena, Italy, RUDI S.R.L.S., and we built LOCIFRA Call to close that gap. With our connec...</description>
+                <title>5 Claude settings you should change right now to protect your privacy</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/5-claude-settings-you-should-change-right-now-to-protect-your-pri-12483.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/5-claude-settings-you-should-change-right-now-to-protect-your-pri-12483.html</guid>
+                <pubDate>Sat, 02 Jan 2027 15:00:00 +0700</pubDate>
+                <description>In a recent development, anthropic states it is committed to protecting your privacy but that doesn’t mean you should jump straight in and use Claude without considering further measures. After all, you could be sharing personal information so you’ll want to ensure your conversat...</description>
             </item>
             <item>
-                <title>Latest Update: What If You Could Program How an AI Agent Learns, Reasons, and Plans — Not Just What It Does?</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-what-if-you-could-program-how-an-ai-agent-learns-re-11764.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-what-if-you-could-program-how-an-ai-agent-learns-re-11764.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:11:08 +0700</pubDate>
-                <description>Most AI development focuses on programming what an intelligent system should do. But what if we could program the mechanisms through which it learns, reasons, explores, adapts, and makes decisions? That is the direction behind IX-AGI-Lang, an open-source cognitive programming lan...</description>
+                <title>Latest Update: I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/latest-update-i-asked-gemini-and-chatgpt-to-help-me-improve-my-be-12488.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/latest-update-i-asked-gemini-and-chatgpt-to-help-me-improve-my-be-12488.html</guid>
+                <pubDate>Sat, 02 Jan 2027 13:30:00 +0700</pubDate>
+                <description>Industry observers note that call it my ego, but I don't like the idea of ChatGPT and Gemini taking the expert position when it comes to exercising at home, in the gym, or anywhere else, for that matter. As a personal trainer, I'm quite protective of the human experience of train...</description>
             </item>
             <item>
-                <title>Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/hochul-gives-openai-google-and-musks-spacex-72-hours-to-report-ai-12097.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/hochul-gives-openai-google-and-musks-spacex-72-hours-to-report-ai-12097.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:37:00 +0700</pubDate>
-                <description>According to recent reports, as of Friday, the companies building the world’s most powerful AI have 72 hours to tell Fresh York when something goes badly wrong. The catch is what counts as badly wrong: Three of the law’s four triggers require the damage to be done already. Accord...</description>
+                <title>Domain experts: How industry experience can help you land your dream AI job</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-12458.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-12458.html</guid>
+                <pubDate>Sat, 02 Jan 2027 12:01:01 +0700</pubDate>
+                <description>For some startups, the most vital artificial intelligence hire right now isn't a software engineer — it's a domain expert. London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't ...</description>
             </item>
 </channel>
 </rss>

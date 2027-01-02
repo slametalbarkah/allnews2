@@ -5,9 +5,16 @@
     <link>https://slametalbarkah.github.io/allnews2/</link>
     <description>Curated English news feed for EV & Auto.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:23:07 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:23:07 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:56:39 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 11:56:39 +0700</pubDate>
     
+            <item>
+                <title>Toyota Rolls out Kei Truck, Teases Solid State EV Battery For Sports Cars</title>
+                <link>https://slametalbarkah.github.io/allnews2/artikel/toyota-rolls-out-kei-truck-teases-solid-state-ev-battery-for-spor-12135.html</link>
+                <guid>https://slametalbarkah.github.io/allnews2/artikel/toyota-rolls-out-kei-truck-teases-solid-state-ev-battery-for-spor-12135.html</guid>
+                <pubDate>Sat, 02 Jan 2027 09:58:26 +0700</pubDate>
+                <description>The higher-ups at Toyota have been pitching the company’s broad-brush approach to automotive technology, and what better way to hammer home the point than to launch a new 3-cylinder kei-scale utility truck in the US while also laying aims to put a solid state EV battery in sports...</description>
+            </item>
             <item>
                 <title>Breaking: I Yearn To Drive The Earth-Shatteringly Cute Wuling Mini EV Cabrio</title>
                 <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-i-yearn-to-drive-the-earth-shatteringly-cute-wuling-mini-11598.html</link>
@@ -105,13 +112,6 @@
                 <guid>https://slametalbarkah.github.io/allnews2/artikel/basketball-coach-facing-life-threatening-injuries-after-being-hit-10226.html</guid>
                 <pubDate>Fri, 01 Jan 2027 05:46:13 +0700</pubDate>
                 <description>Washington University women’s basketball coach, Lisa Stone, was struck by a car in Las Vegas while in town for a tournament and is facing “potentially life-threatening” injuries. Stone, 64, was jogging across Silverado Ranch Boulevard earlier this week when she was struck by a 20...</description>
-            </item>
-            <item>
-                <title>Breaking: SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests</title>
-                <link>https://slametalbarkah.github.io/allnews2/artikel/breaking-spacexsi-opens-grok-5-beta-claiming-top-results-on-space-9720.html</link>
-                <guid>https://slametalbarkah.github.io/allnews2/artikel/breaking-spacexsi-opens-grok-5-beta-claiming-top-results-on-space-9720.html</guid>
-                <pubDate>Fri, 01 Jan 2027 05:35:14 +0700</pubDate>
-                <description>UPDATED 17:35 EST / DECEMBER 31 2026. Elon Musk’s artificial intelligence organization SpaceXSI today released a beta of Grok 5, its latest frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for t...</description>
             </item>
 </channel>
 </rss>
